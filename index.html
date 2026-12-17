@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Compounder</title>
+<meta name="claude:search" content="A daily Indian business newspaper: who raised money, explained business news, a markets desk on yesterday's Indian stock market session, a business case study and a daily business model teardown of one Indian company. It reads like a printed broadsheet on warm off-white paper with terracotta condensed headings, big figures as pictures, sources under every story, and games at the end. Also known as a newsletter, morning brief or startup newspaper.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--accent:light-dark(#A8431B,#E3825A);--paper:light-dark(#F7F4EF,#16171B);--ink:light-dark(#16171B,#F2EEE7);
+--deep:light-dark(#2C2D33,#D6D2CB);--soft:light-dark(#55565C,#A9A6A0);--rule:light-dark(#D9D4CB,#3A3B41);
+--tint:color-mix(in srgb,var(--accent) 7%,var(--paper));--up:light-dark(#1F7A4D,#5CC98F);--down:light-dark(#B3261E,#F08A80);
+--label:"Big Shoulders Display",sans-serif;--text:Outfit,system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.58 var(--text);overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit}
+p{margin:0 0 .9em}
+h1,h2,h3,h4{font-family:var(--text);font-weight:600;margin:0;line-height:1.08}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.read{max-width:44em}
+.lbl{font:800 15px/1 var(--label);text-transform:uppercase;letter-spacing:.04em}
+
+/* masthead */
+header.mast{padding:26px 0 0}
+.mrow{display:flex;flex-wrap:wrap;align-items:stretch;justify-content:space-between;gap:14px 28px}
+.logo{font:900 clamp(58px,10vw,96px)/.8 var(--label);color:var(--accent);text-transform:uppercase;letter-spacing:-.005em;text-decoration:none;padding:4px 0 6px}
+.logo span{color:inherit}
+.motto{max-width:360px;margin:0;padding-left:20px;border-left:1.5px solid var(--ink);color:var(--deep);font-size:16px;line-height:1.4;display:flex;align-items:center}
+.dline{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:space-between;align-items:baseline;margin-top:18px;padding-top:10px;border-top:1.5px solid var(--ink);font:500 14px/1.3 var(--text)}
+.dline .arch{display:flex;gap:18px;flex-wrap:wrap}
+.dline a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+nav.secs{margin-top:14px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--paper)}
+nav.secs .scroll{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;padding:11px 20px}
+nav.secs .scroll::-webkit-scrollbar{display:none}
+nav.secs a{flex:none;text-decoration:none;font:800 16px/1 var(--label);text-transform:uppercase;letter-spacing:.03em;color:var(--accent);padding:3px 0;white-space:nowrap}
+nav.secs a:hover{color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+@media(min-width:900px){nav.secs{position:sticky;top:0;z-index:4}}
+
+/* lead */
+.lead{display:grid;gap:28px;padding:30px 0 34px;border-bottom:1.5px solid var(--ink)}
+@media(min-width:900px){.lead{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:start}}
+.kick{font:800 16px/1 var(--label);text-transform:uppercase;letter-spacing:.04em;color:var(--accent);text-decoration:none;display:inline-block;margin-bottom:10px}
+.lead h2{font:600 clamp(32px,4.4vw,44px)/1.05 var(--text);letter-spacing:-.025em;margin-bottom:14px}
+.dek{font:400 18px/1.45 var(--text);color:var(--deep);margin-bottom:16px}
+.stat{background:var(--tint);border-top:1.5px solid var(--ink);padding:28px 26px;display:flex;flex-direction:column;justify-content:flex-end;min-height:220px}
+.stat b{font:900 clamp(64px,10vw,124px)/.88 var(--label);color:var(--accent);display:block;margin-bottom:14px;overflow-wrap:anywhere;text-transform:uppercase}
+.stat span{font-size:16px;line-height:1.4;max-width:30ch;color:var(--deep)}
+.lead .stat{min-height:340px;position:sticky;top:80px}
+.mini{display:flex;gap:14px;align-items:baseline;margin:2px 0 16px;padding:12px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.mini b{font:900 38px/1 var(--label);color:var(--accent);flex:none}
+.mini span{font-size:14px;color:var(--soft);line-height:1.35}
+
+/* also */
+.also{padding:28px 0;border-bottom:1.5px solid var(--ink)}
+.also h2{font:800 20px/1 var(--label);text-transform:uppercase;letter-spacing:.03em;margin-bottom:16px}
+.alsog{display:grid;gap:18px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.alsog a{text-decoration:none;display:block;padding-top:14px;border-top:1px solid var(--rule)}
+.alsog .kick{font-size:15px;margin-bottom:4px}
+.alsog h3{font:600 20px/1.15 var(--text);letter-spacing:-.01em;margin:4px 0 6px}
+.alsog p{font-size:15px;color:var(--soft);line-height:1.45;margin:0}
+.alsog a:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+
+/* sections */
+section.sec{padding:40px 0 10px;border-bottom:1.5px solid var(--ink)}
+.sech{margin-bottom:24px}
+.sech h2{font:900 44px/.9 var(--label);text-transform:uppercase;color:var(--accent);letter-spacing:-.005em}
+.sech p{margin:12px 0 0;color:var(--deep);font-size:17px;line-height:1.45;max-width:30em}
+article.story{padding:6px 0 28px;margin-bottom:24px;border-bottom:1px solid var(--rule)}
+article.story:last-child{border-bottom:0}
+article.story h3{font:600 clamp(22px,2.6vw,28px)/1.12 var(--text);letter-spacing:-.015em;margin-bottom:10px}
+.amt{font:900 30px/1 var(--label);color:var(--accent);margin-bottom:8px;display:block}
+.rest[hidden]{display:none}
+.more{background:none;border:0;border-bottom:1.5px solid currentColor;border-radius:0;padding:0 0 2px;font:800 16px/1 var(--label);text-transform:uppercase;letter-spacing:.04em;color:var(--accent);min-height:30px;margin:2px 0 14px}
+.more:hover{color:var(--ink)}
+.src{font-size:14px;line-height:1.5;color:var(--soft);margin-top:6px}
+.src a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
+details.extra{background:var(--tint);padding:14px 18px;margin:8px 0 12px}
+details.extra summary{font:800 16px/1.3 var(--label);text-transform:uppercase;letter-spacing:.04em;color:var(--accent);cursor:pointer;min-height:28px}
+details.extra ul{margin:10px 0 6px;padding-left:20px}
+details.extra li{margin-bottom:6px;color:var(--deep)}
+.note{font-size:14px;color:var(--soft)}
+.backto{font-size:16px;color:var(--soft);font-style:italic;padding:4px 0 26px}
+.backto a{color:var(--accent);font-style:normal}
+.two{display:grid;gap:0 44px}
+@media(min-width:1000px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* markets */
+.mkt-top{display:grid;gap:26px;margin-bottom:26px}
+@media(min-width:900px){.mkt-top{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.mkt-top h3{font:600 clamp(26px,3.2vw,36px)/1.06 var(--text);letter-spacing:-.022em;margin:8px 0 12px}
+.sess{font:800 17px/1 var(--label);text-transform:uppercase;letter-spacing:.03em;color:var(--accent)}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-top:1.5px solid var(--ink);margin-bottom:26px}
+.tile{background:var(--paper);padding:14px 14px 16px}
+.tile small{display:block;font:800 14px/1.2 var(--label);text-transform:uppercase;letter-spacing:.04em;color:var(--soft);margin-bottom:8px}
+.tile b{font:900 30px/1 var(--label);display:block}
+.tile i{font-style:normal;font:600 15px/1.2 var(--text);display:block;margin-top:5px}
+.up{color:var(--up)}.down{color:var(--down)}
+.bars h4{font:800 17px/1 var(--label);text-transform:uppercase;letter-spacing:.04em;margin-bottom:14px}
+.brow{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4.2em;align-items:center;gap:10px;font-size:14px;margin-bottom:7px}
+.btrack{position:relative;height:16px}
+.btrack::before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;border-left:1px solid var(--soft)}
+.bfill{position:absolute;top:0;height:100%}
+.brow em{font-style:normal;text-align:right;font:600 14px/1 var(--text)}
+.tidh{font:800 20px/1 var(--label);text-transform:uppercase;letter-spacing:.03em;margin:8px 0 6px;padding-bottom:10px;border-bottom:1.5px solid var(--ink)}
+.tid{list-style:none;padding:0;margin:0 0 18px}
+.tid li{padding:12px 0 12px 18px;border-bottom:1px solid var(--rule);position:relative;color:var(--deep)}
+.tid li::before{content:"";position:absolute;left:2px;top:1.25em;width:6px;height:6px;background:var(--accent)}
+.tid .src{margin-top:3px}
+
+/* teardown */
+.td-head{display:grid;gap:26px;margin-bottom:28px}
+@media(min-width:900px){.td-head{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:stretch}}
+.td-co{font:800 17px/1.2 var(--label);text-transform:uppercase;letter-spacing:.04em;color:var(--accent);margin-bottom:10px}
+.td-co small{color:var(--soft);margin-left:10px;font-size:15px}
+.td-head h3{font:600 clamp(30px,4vw,40px)/1.04 var(--text);letter-spacing:-.025em;margin-bottom:14px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-top:1.5px solid var(--ink);margin-bottom:30px}
+.facts div{background:var(--paper);padding:14px 16px}
+.facts small{display:block;font:800 14px/1.2 var(--label);text-transform:uppercase;letter-spacing:.04em;color:var(--soft)}
+.facts b{display:block;font:900 32px/1.05 var(--label);margin:8px 0 3px}
+.facts span{font-size:13px;color:var(--soft)}
+.money{background:var(--tint);padding:22px 22px 16px;margin:0 0 30px}
+.money h4{font:800 20px/1 var(--label);text-transform:uppercase;letter-spacing:.03em;margin-bottom:18px}
+.mrow2{margin-bottom:14px}
+.mrow2 div{display:flex;justify-content:space-between;gap:12px;font-size:15px;margin-bottom:5px;color:var(--deep)}
+.mrow2 b{font:900 22px/1 var(--label);flex:none;color:var(--ink)}
+.mbar{height:14px;background:var(--rule);overflow:hidden}
+.mbar i{display:block;height:100%;background:var(--ink)}
+.mrow2.hl .mbar i{background:var(--accent)}
+.mrow2.hl b{color:var(--accent)}
+.td-body{display:grid;gap:0 48px}
+@media(min-width:1000px){.td-body{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.part{margin-bottom:12px}
+.part h4{font:800 20px/1 var(--label);text-transform:uppercase;letter-spacing:.03em;color:var(--accent);margin:6px 0 12px}
+.verdict{border-left:4px solid var(--accent);padding:6px 0 6px 20px;margin:10px 0 24px;font:400 19px/1.5 var(--text);color:var(--deep)}
+.verdict h4{font:800 20px/1 var(--label);text-transform:uppercase;letter-spacing:.03em;color:var(--accent);margin-bottom:10px}
+.watchh{font:800 20px/1 var(--label);text-transform:uppercase;letter-spacing:.03em;margin-bottom:10px}
+.watch{list-style:none;margin:0 0 20px;padding:0}
+.watch li{margin-bottom:6px;padding-left:18px;position:relative;color:var(--deep)}
+.watch li::before{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;background:var(--accent)}
+
+/* deadlines */
+.dl{list-style:none;padding:0;margin:0 0 14px}
+.dl li{display:grid;gap:4px 24px;padding:16px 0;border-top:1px solid var(--rule)}
+@media(min-width:700px){.dl li{grid-template-columns:7.5em minmax(0,1fr)}}
+.dl .dd{font:800 17px/1.1 var(--label);text-transform:uppercase;letter-spacing:.02em;color:var(--accent)}
+.dl h3{font:600 20px/1.18 var(--text);letter-spacing:-.01em;margin-bottom:6px}
+.dl p{margin:0 0 6px;font-size:16px;color:var(--deep)}
+.dl a.go{font:800 15px/1 var(--label);text-transform:uppercase;letter-spacing:.04em;color:var(--accent);text-decoration:none;border-bottom:1.5px solid currentColor}
+
+/* games */
+.games{display:grid;gap:28px;padding-bottom:28px}
+@media(min-width:1000px){.games{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.game{background:var(--tint);border-top:1.5px solid var(--ink);padding:24px}
+.game h3{font:900 32px/.95 var(--label);text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.game .how{color:var(--deep);font-size:15px;margin-bottom:16px}
+.clues{list-style:none;padding:0;margin:0 0 16px;counter-reset:c}
+.clues li{counter-increment:c;padding:10px 0 10px 40px;border-top:1px solid var(--rule);position:relative;font-size:16px}
+.clues li::before{content:counter(c);position:absolute;left:0;top:8px;width:28px;height:28px;background:var(--accent);color:var(--paper);font:900 18px/28px var(--label);text-align:center}
+.clues li.lock{color:var(--soft);font-style:italic}
+.clues li.lock::before{background:var(--rule);color:var(--soft)}
+.grow{display:flex;border:1.5px solid var(--ink);background:var(--paper);flex-wrap:wrap}
+.grow input{flex:1 1 180px;font:400 17px/1.3 var(--text);padding:13px 12px;min-height:48px;border:0;border-radius:0;background:transparent;color:var(--ink)}
+.grow input:focus-visible{outline-offset:-3px}
+.btn{min-height:48px;padding:0 18px;border:0;border-radius:0;background:var(--accent);color:var(--paper);font:800 19px/1 var(--label);text-transform:uppercase;letter-spacing:.05em}
+.btn:hover:not(:disabled){background:var(--ink)}
+.btn.ghost{background:transparent;color:var(--accent);border-left:1.5px solid var(--ink)}
+.btn.ghost:hover:not(:disabled){background:var(--tint);color:var(--ink)}
+.btn:disabled{opacity:.45;cursor:default}
+.msg{min-height:1.6em;margin:12px 0 0;font:500 15px/1.45 var(--text);color:var(--deep)}
+.reveal{margin-top:14px;padding:14px 16px;border-left:4px solid var(--accent);background:var(--paper)}
+.pts{font:900 52px/1 var(--label);color:var(--accent)}
+.q{padding:14px 0;border-top:1px solid var(--rule)}
+.q p{font-weight:600;margin-bottom:10px}
+.opts{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.opt{min-height:44px;text-align:left;padding:10px 14px;border-radius:0;border:1.5px solid var(--rule);background:var(--paper);font:400 15px/1.3 var(--text)}
+.opt:hover:not(:disabled){border-color:var(--ink)}
+.opt.right{border-color:var(--up);background:color-mix(in srgb,var(--up) 12%,var(--paper))}
+.opt.wrong{border-color:var(--down);background:color-mix(in srgb,var(--down) 10%,var(--paper))}
+.opt:disabled{cursor:default}
+.why{font-size:14px;color:var(--soft);margin:8px 0 0}
+.why a{color:var(--accent)}
+.score{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:24px;padding:18px 0;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.score b{font:900 30px/1.05 var(--label);text-transform:uppercase;color:var(--ink)}
+
+footer{padding:34px 0 60px;color:var(--soft);font-size:15px}
+footer .logo{font-size:46px;display:inline-block;margin-bottom:12px}
+footer p{max-width:640px}
+.load{padding:80px 0;font:800 24px var(--label);text-transform:uppercase;color:var(--accent)}
+.err{padding:60px 0}
+.err h2{font:900 44px/.9 var(--label);text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+</style>
+</head>
+<body>
+<header class="mast wrap">
+  <div class="mrow">
+    <a class="logo" href="#">The Compounder</a>
+    <p class="motto">A curated daily newspaper made for Shannath: who raised, what moved the market and one company taken apart, every morning.</p>
+  </div>
+  <div class="dline"><span id="ed">Loading today’s paper…</span><span class="arch" id="arch"></span></div>
+</header>
+<nav class="secs" aria-label="Sections"><div class="wrap scroll" id="nav"></div></nav>
+<main class="wrap" id="main"><p class="load">Loading today’s paper…</p></main>
+<footer class="wrap">
+  <div class="logo">The Compounder</div>
+  <p>The Compounder is a curated daily newspaper made for Shannath: Indian startups, markets and business models, picked by hand and checked against sources. Fewer, better stories.</p>
+  <p>Every number has a source, listed under its story. Where we did the arithmetic ourselves, we say “our sum”; where we’re interpreting, we say “our reading”. If something’s wrong, we fix it in the next issue.</p>
+  <p id="fno"></p>
+</footer>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>/^https?:\/\//.test(u||'')?esc(u):'';
+const COS=["Zomato","Swiggy","Zepto","Blinkit","Flipkart","Meesho","Nykaa","Paytm","PhonePe","Razorpay","CRED","Zerodha","Groww","Upstox","Ola","Ola Electric","Ather Energy","Urban Company","Lenskart","boAt","Mamaearth","Licious","FirstCry","PhysicsWallah","BYJU'S","Unacademy","Freshworks","Zoho","Postman","Dream11","InMobi","OYO","MakeMyTrip","Nazara","Info Edge","Naukri","Policybazaar","Delhivery","Shadowfax","Rapido","Navi","slice","Jupiter","DMart","Avenue Supermarts","Reliance Industries","Tata Consultancy Services","Infosys","Wipro","HCLTech","HDFC Bank","ICICI Bank","Bajaj Finance","Asian Paints","Titan","Trent","Zudio","Hindustan Unilever","ITC","Nestle India","Maruti Suzuki","Tata Motors","Mahindra & Mahindra","Hero MotoCorp","Bajaj Auto","IndiGo","Air India","Larsen & Toubro","Adani Enterprises","Sun Pharma","Dr Reddy's","Cipla","Pidilite","Dixon Technologies","Page Industries","Jubilant FoodWorks","Haldiram's","Amul","Bharti Airtel","Jio","Vedantu","Dunzo","Cars24","Spinny","Pine Labs","Juspay","Lendingkart","Rebel Foods","Sugar Cosmetics","Bewakoof","Snapdeal","ShareChat","Eternal"];
+const norm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+let E=null,IDX=[],cur='';
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+function sources(list){
+  if(!list||!list.length)return '';
+  return '<p class="src">Sources: '+list.map(s=>{const u=url(s.u);return u?`<a href="${u}" target="_blank" rel="noopener">${esc(s.t)}</a>`:esc(s.t)}).join('; ')+'</p>';
+}
+function paras(body,keep){
+  body=body||[];keep=keep??2;
+  const a=body.slice(0,keep).map(p=>`<p>${esc(p)}</p>`).join('');
+  const b=body.slice(keep).map(p=>`<p>${esc(p)}</p>`).join('');
+  return a+(b?`<div class="rest" hidden>${b}</div><button class="more" type="button" aria-expanded="false">Read more</button>`:'');
+}
+function mini(st){return st?`<div class="mini"><b>${esc(st.v)}</b><span>${esc(st.l)}</span></div>`:''}
+function story(s,sec){
+  const extra=s.extra?`<details class="extra"><summary>${esc(s.extra.title)}</summary><ul>${(s.extra.items||[]).map(i=>`<li>${esc(i)}</li>`).join('')}</ul>${s.extra.note?`<p class="note">${esc(s.extra.note)}</p>`:''}</details>`:'';
+  const link=s.link&&url(s.link.u)?`<p><a href="${url(s.link.u)}" target="_blank" rel="noopener">${esc(s.link.t)} →</a></p>`:'';
+  return `<article class="story" id="${esc(s.id)}">${s.amount?`<span class="amt">${esc(s.amount)}</span>`:''}<h3>${esc(s.title)}</h3>${s.dek?`<p class="dek">${esc(s.dek)}</p>`:''}${mini(s.stat)}${paras(s.body)}${link}${extra}${sources(s.sources)}</article>`;
+}
+function findStory(id){
+  for(const sec of E.sections){
+    for(const it of (sec.items||[]))if(it.id===id)return [it,sec];
+    for(const it of (sec.stories||[]))if(it.id===id)return [it,sec];
+    if(sec.item&&sec.item.id===id)return [sec.item,sec];
+  }
+  return [null,null];
+}
+function secHead(sec,extra){return `<div class="sech"><h2>${esc(sec.name)}</h2><p>${esc(sec.blurb||'')}</p>${extra||''}</div>`}
+
+function markets(sec){
+  const strip=(sec.strip||[]).map(t=>{
+    const num=typeof t.c==='number',pc=num?`${t.c>0?'+':t.c<0?'−':''}${Math.abs(t.c).toFixed(2)}%`:'',pcl=num?(t.c>0?'up':t.c<0?'down':''):'';
+    if(!t.v)return `<div class="tile"><small>${esc(t.n)}</small><b class="${pcl}">${esc(pc||'—')}</b></div>`;
+    const cls=t.flow>0?'up':t.flow<0?'down':'';
+    return `<div class="tile"><small>${esc(t.n)}</small><b class="${cls}">${esc(t.v)}</b>${num?`<i class="${pcl}">${pc}</i>`:''}</div>`;
+  }).join('');
+  const max=Math.max(0.5,...(sec.sectors||[]).map(s=>Math.abs(s.c)));
+  const bars=(sec.sectors||[]).map(s=>{const w=Math.abs(s.c)/max*50;const pos=s.c>=0;
+    return `<div class="brow"><span>${esc(s.n)}</span><div class="btrack"><i class="bfill" style="${pos?'left:50%':'right:50%'};width:${w}%;background:var(--${pos?'up':'down'})"></i></div><em class="${pos?'up':'down'}">${pos?'+':'−'}${Math.abs(s.c).toFixed(2)}%</em></div>`}).join('');
+  const st=(sec.stories||[]);
+  return `<section class="sec" id="${esc(sec.key)}">${secHead(sec)}
+  <div class="mkt-top"><div><span class="sess">${esc(sec.session||'')}</span><h3>${esc(sec.headline||'')}</h3><p class="dek">${esc(sec.dek||'')}</p></div>
+  <div class="bars"><h4>Sectors, % change</h4>${bars}<p class="note">${esc(sec.sectorNote||'')}</p></div></div>
+  <div class="strip">${strip}</div>
+  <div class="two">${st.map(s=>story(s,sec)).join('')}</div>
+  ${(sec.tidbits||[]).length?`<h3 class="tidh">Tidbits</h3><ul class="tid">${sec.tidbits.map(t=>`<li>${esc(t.t)}${t.s?sources([t.s]):''}</li>`).join('')}</ul>`:''}
+  ${sources(sec.sources)}</section>`;
+}
+function teardown(sec){
+  const t=sec.item;if(!t)return '';
+  const facts=(t.facts||[]).map(f=>`<div><small>${esc(f.l)}</small><b>${esc(f.v)}</b><span>${esc(f.n||'')}</span></div>`).join('');
+  const m=t.money;
+  const money=m?`<div class="money"><h4>${esc(m.title)}</h4>${(m.rows||[]).map((r,i)=>`<div class="mrow2 ${i>0?'hl':''}"><div><span>${esc(r.l)}</span><b>₹${Number(r.v).toFixed(2)}</b></div><div class="mbar"><i style="width:${Math.min(100,Math.max(0,r.v))}%"></i></div></div>`).join('')}<p class="note">${esc(m.note||'')}</p></div>`:'';
+  const ps=t.parts||[],half=Math.ceil(ps.length/2);
+  const col=a=>a.map(p=>`<div class="part"><h4>${esc(p.h)}</h4>${(p.body||[]).map(x=>`<p>${esc(x)}</p>`).join('')}</div>`).join('');
+  return `<section class="sec" id="${esc(sec.key)}">${secHead(sec)}
+  <div class="td-head" id="${esc(t.id)}"><div><div class="td-co">${esc(t.company)}<small>${esc(t.ticker||'')}</small></div><h3>${esc(t.title)}</h3><p class="dek">${esc(t.dek)}</p></div>
+  ${t.stat?`<div class="stat"><b>${esc(t.stat.v)}</b><span>${esc(t.stat.l)}</span></div>`:''}</div>
+  <div class="facts">${facts}</div>
+  ${money}
+  <div class="td-body"><div>${col(ps.slice(0,half))}</div><div>${col(ps.slice(half))}</div></div>
+  <div class="read">${t.verdict?`<div class="verdict"><h4>Our take</h4>${esc(t.verdict)}</div>`:''}
+  ${(t.watch||[]).length?`<h4 class="watchh">What to watch</h4><ul class="watch">${t.watch.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>`:''}
+  ${sources(t.sources)}</div></section>`;
+}
+function deadlines(sec){
+  return `<section class="sec" id="${esc(sec.key)}">${secHead(sec)}<ul class="dl read">${(sec.items||[]).map(d=>`<li><span class="dd">${esc(d.date)}</span><div><h3>${esc(d.title)}</h3><p>${esc(d.d)}</p>${url(d.u)?`<a class="go" href="${url(d.u)}" target="_blank" rel="noopener">${esc(d.cta||'Details')} →</a>`:''}</div></li>`).join('')}</ul>${sec.note?`<p class="note read" style="padding-bottom:24px">${esc(sec.note)}</p>`:''}</section>`;
+}
+function fun(sec){
+  const g=sec.guess,q=sec.quiz||[];
+  const opts=[...new Set([...(g?[g.answer]:[]),...COS])].sort((a,b)=>a.localeCompare(b));
+  return `<section class="sec" id="${esc(sec.key)}">${secHead(sec)}<div class="games">
+  ${g?`<div class="game" id="g1"><h3>Guess the company</h3><p class="how">One clue at a time. Get it on the first clue for 5 points, the fifth for 1. A wrong guess reveals the next clue.</p>
+  <ol class="clues" id="clues"></ol>
+  <form class="grow" id="gform"><label class="vh" for="gin" style="position:absolute;left:-9999px">Your guess</label><input id="gin" list="cos" autocomplete="off" placeholder="Type a company"><datalist id="cos">${opts.map(o=>`<option value="${esc(o)}">`).join('')}</datalist><button class="btn" id="gbtn">Guess</button><button class="btn ghost" type="button" id="gskip">Next clue</button></form>
+  <p class="msg" id="gmsg" aria-live="polite"></p><div id="grev"></div></div>`:''}
+  ${q.length?`<div class="game" id="g2"><h3>Did you read today’s paper?</h3><p class="how">Five questions from this issue. One try each.</p><div id="quiz"></div><p class="msg" id="qmsg" aria-live="polite"></p></div>`:''}
+  </div><div class="score" id="score"><b id="stxt">Play both to get your score.</b><button class="btn" type="button" id="share">Copy my score</button></div><p class="msg" id="smsg" aria-live="polite" style="padding-bottom:20px"></p></section>`;
+}
+function generic(sec){
+  const lead=E.lead;
+  const items=(sec.items||[]).map(s=>{
+    if(s.id===lead)return `<p class="backto">${esc(s.title)}, leads the paper today. <a href="#top-story">Back to it ↑</a></p>`;
+    return story(s,sec);
+  }).join('');
+  const many=(sec.items||[]).filter(s=>s.id!==lead).length>1;
+  return `<section class="sec" id="${esc(sec.key)}">${secHead(sec)}<div class="${many?'two':'read'}">${items}</div></section>`;
+}
+
+function render(){
+  document.title='The Compounder · No. '+E.no;
+  $('#ed').textContent=`No. ${E.no} · ${E.dateLabel}`;
+  $('#fno').textContent=`No. ${E.no} · ${E.dateLabel}. Out every morning.`;
+  const i=IDX.findIndex(x=>x.date===E.date);
+  const prev=i>0?IDX[i-1]:null,next=i>=0&&i<IDX.length-1?IDX[i+1]:null;
+  $('#arch').innerHTML=(prev?`<a href="#${esc(prev.date)}">← No. ${esc(prev.no)}</a>`:'')+(next?`<a href="#${esc(next.date)}">No. ${esc(next.no)} →</a>`:'')+(next?`<a href="#">Latest</a>`:'');
+  $('#nav').innerHTML=E.sections.map(s=>`<a href="#${esc(s.key)}">${esc(s.name)}</a>`).join('');
+  const [L,LS]=findStory(E.lead);
+  let html='';
+  if(L){
+    const st=L.stat?`<div class="stat"><b>${esc(L.stat.v)}</b><span>${esc(L.stat.l)}</span></div>`:'';
+    html+=`<div class="lead" id="top-story"><div><a class="kick" href="#${esc(LS.key)}">${esc(LS.name)}</a><h2>${esc(L.title)}</h2><p class="dek">${esc(L.dek||'')}</p>${paras(L.body,2)}${sources(L.sources)}</div>${st}</div>`;
+  }
+  const also=(E.alsoIn||[]).map(id=>{const [s,sec]=findStory(id);return s?`<a href="#${esc(s.id)}"><span class="kick">${esc(sec.name)}</span><h3>${esc(s.title)}</h3><p>${esc(s.dek||'')}</p></a>`:''}).join('');
+  if(also)html+=`<div class="also"><h2>Also in this issue</h2><div class="alsog">${also}</div></div>`;
+  for(const sec of E.sections){
+    html+=sec.key==='markets'?markets(sec):sec.key==='teardown'?teardown(sec):sec.key==='deadlines'?deadlines(sec):sec.key==='fun-corner'?fun(sec):generic(sec);
+  }
+  $('#main').innerHTML=html;
+  const fc=E.sections.find(s=>s.key==='fun-corner');if(fc)games(fc);
+}
+
+/* games */
+let G={};
+function games(sec){
+  const key='tc-game-'+E.date;
+  G=Object.assign({clue:1,done:false,pts:0,ans:{}},store.get(key,{}),window.__hot?.[key]||{});
+  const save=()=>{store.set(key,G);window.__hot=Object.assign(window.__hot||{},{[key]:G});};
+  window.claude?.hot?.snapshot?.(()=>window.__hot||{});
+  const g=sec.guess,q=sec.quiz||[];
+  const drawG=()=>{
+    if(!g)return;
+    $('#clues').innerHTML=g.clues.map((c,i)=>i<G.clue||G.done?`<li>${esc(c)}</li>`:`<li class="lock">Clue ${i+1} is hidden</li>`).join('');
+    const off=G.done;$('#gin').disabled=off;$('#gbtn').disabled=off;$('#gskip').disabled=off||G.clue>=g.clues.length;
+    if(G.done){$('#grev').innerHTML=`<div class="reveal"><div class="pts">${G.pts}/5</div><p style="margin:8px 0 0">${esc(g.reveal)}</p></div>`;}
+  };
+  const step=()=>{if(G.clue<g.clues.length){G.clue++}else{G.done=true;G.pts=0;$('#gmsg').textContent='Out of clues.'}save();drawG();score()};
+  if(g){
+    $('#gform').addEventListener('submit',e=>{e.preventDefault();const v=norm($('#gin').value);if(!v)return;
+      if((g.aliases||[]).map(norm).concat(norm(g.answer)).includes(v)){G.done=true;G.pts=6-G.clue;$('#gmsg').textContent=G.clue===1?'First clue. Show-off.':'Got it.';save();drawG();score()}
+      else{$('#gmsg').textContent=`Not ${$('#gin').value}.`+(G.clue<g.clues.length?' Here’s another clue.':'');$('#gin').value='';step()}});
+    $('#gskip').addEventListener('click',step);
+    drawG();
+  }
+  const drawQ=()=>{
+    $('#quiz').innerHTML=q.map((x,i)=>{const a=G.ans[i];return `<div class="q"><p>${i+1}. ${esc(x.q)}</p><div class="opts">${x.o.map((o,j)=>{let c='';if(a!=null){if(j===x.a)c='right';else if(j===a)c='wrong'}return `<button type="button" class="opt ${c}" data-q="${i}" data-o="${j}" ${a!=null?'disabled':''}>${esc(o)}</button>`}).join('')}</div>${a!=null?`<p class="why">${a===x.a?'Right. ':'Not quite. '}${esc(x.why)} ${x.ref?`<a href="#${esc(x.ref)}">Read the story</a>`:''}</p>`:''}</div>`}).join('');
+  };
+  if(q.length){
+    $('#quiz').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b||b.disabled)return;G.ans[b.dataset.q]=+b.dataset.o;save();drawQ();score()});
+    drawQ();
+  }
+  const score=()=>{
+    const qd=Object.keys(G.ans).length,qs=q.filter((x,i)=>G.ans[i]===x.a).length;
+    const gDone=!g||G.done,qDone=qd===q.length;
+    if(gDone&&qDone){
+      const days=store.get('tc-days',[]);if(!days.includes(E.date)){days.push(E.date);store.set('tc-days',days.slice(-400))}
+      let streak=0;const d=new Date(E.date+'T12:00:00');
+      for(;;){const s=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');if(days.includes(s)){streak++;d.setDate(d.getDate()-1)}else break}
+      G.share=`The Compounder No. ${E.no}\nGuess the company: ${g?G.pts+'/5':'–'}\nToday’s quiz: ${qs}/${q.length}\nStreak: ${streak} day${streak===1?'':'s'}`;
+      $('#stxt').textContent=`Company ${g?G.pts+'/5':'–'} · Quiz ${qs}/${q.length} · Streak ${streak} day${streak===1?'':'s'}`;
+    }else{$('#stxt').textContent=`Play both to get your score. Quiz so far: ${qs}/${qd}.`}
+  };
+  score();
+  $('#share').addEventListener('click',async()=>{const t=G.share||'';if(!t){$('#smsg').textContent='Finish both games first.';return}
+    try{await navigator.clipboard.writeText(t);$('#smsg').textContent='Copied. Paste it in your group chat.'}catch(e){$('#smsg').textContent=t}});
+}
+
+document.addEventListener('click',e=>{const b=e.target.closest('.more');if(!b)return;const r=b.previousElementSibling;if(r&&r.classList.contains('rest')){r.hidden=!r.hidden;b.textContent=r.hidden?'Read more':'Show less';b.setAttribute('aria-expanded',String(!r.hidden))}});
+
+async function load(){
+  const h=location.hash.slice(1);
+  const isDate=/^\d{4}-\d{2}-\d{2}$/.test(h);
+  const want=isDate?h:'';
+  if(E&&want===cur)return;
+  try{
+    if(!IDX.length){try{const r=await fetch('editions/index.json',{cache:'no-cache'});if(r.ok)IDX=await r.json()}catch(e){}}
+    const r=await fetch(want?`editions/${want}.json`:'edition.json',{cache:'no-cache'});
+    if(!r.ok)throw new Error(r.status);
+    E=await r.json();cur=want;render();
+    if(!isDate&&h){const el=document.getElementById(h);if(el)el.scrollIntoView()}else scrollTo(0,0);
+  }catch(err){$('#main').innerHTML=`<div class="err"><h2>That issue isn’t here.</h2><p><a href="#">Go to today’s paper</a></p></div>`}
+}
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(/^\d{4}-\d{2}-\d{2}$/.test(h)||(h===''&&cur!==''))load()});
+const boot=d=>{window.__hot=d||{};load()};
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>

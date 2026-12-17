@@ -1,0 +1,500 @@
+{
+  "no": 1,
+  "date": "2026-12-16",
+  "dateLabel": "Wednesday 16 December 2026",
+  "lead": "rocket",
+  "alsoIn": ["dmart", "mkt-inflation", "shadowfax", "costco", "vinati"],
+  "sections": [
+    {
+      "key": "who-raised",
+      "name": "Who raised",
+      "blurb": "Startups that just raised money, and what they actually do.",
+      "items": [
+        {
+          "id": "navi",
+          "amount": "$100 million",
+          "title": "Sachin Bansal paid for Navi himself for years. Now he’s taking outside money, at less than he once asked for",
+          "dek": "Navi’s second $100 million round in four months values it at about $1.5 billion, reports say. In 2024 it was looking for $2 billion.",
+          "body": [
+            "Navi is the lending, insurance and UPI app Sachin Bansal started after selling his Flipkart stake. For most of its life it ran on his money. In August Prosus put in $100 million, the first big outside cheque. On 8 December Navi said Elevation Capital and Prosus had put in another $100 million, a Series B, with Elevation taking a board seat.",
+            "Navi hasn’t said what it’s worth. Indian business papers put the new round at about $1.5 billion after the money. Prosus’s first cheque bought an 8.6% stake that worked out to roughly $1.2 billion. In 2024 Navi had gone looking for outside money at about $2 billion, and it filed for a $440 million IPO in 2022 before dropping it in 2023.",
+            "Prosus says its total in Navi is now $160 million, so about $60 million of this round is Prosus’s and the rest is mostly Elevation’s (our sum, assuming no one else joined).",
+            "The business is real but still loses money. In the year to March 2026, Navi made about ₹3,091 crore of revenue and lost about ₹466 crore. An IPO is expected in the coming months.",
+            "Our reading: a founder who can fund his own company doesn’t need to take a lower price. Taking it anyway, twice in four months, usually means the IPO is close and the company wants well-known names on its shareholder list before it gets there."
+          ],
+          "extra": {
+            "title": "Who puts in what",
+            "items": [
+              "Elevation Capital (co-led, new investor, board seat): amount not disclosed",
+              "Prosus (co-led, existing investor): about $60 million (our sum from Prosus’s $160 million total)",
+              "Sachin Bansal: still the largest owner; Navi hasn’t published the new split"
+            ],
+            "note": "Each investor’s exact cheque usually shows up in the company’s filings with the Registrar of Companies a few weeks after the round."
+          },
+          "sources": [
+            {"t": "YourStory, Dec 2026 (the round, Elevation’s board seat)", "u": "https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus"},
+            {"t": "Inc42 (the $1.5 billion valuation report)", "u": "https://inc42.com/?p=583978"},
+            {"t": "Entrackr (Prosus’s first $100 million)", "u": "https://entrackr.com/news/navi-raises-100-mn-from-prosus-ahead-of-ipo-12396548"},
+            {"t": "The Next Web (the 8.6% stake, the 2024 $2 billion ask)", "u": "https://thenextweb.com/news/navi-prosus-100m-first-institutional-round"},
+            {"t": "FinTech Futures (revenue, loss, the 2022 IPO filing)", "u": "https://www.fintechfutures.com/venture-capital-funding/navi-100m-prosus-investment"}
+          ]
+        },
+        {
+          "id": "kello",
+          "amount": "$3.71 million",
+          "title": "Peak XV backs a Bengaluru startup that tries to read a person, not a résumé",
+          "dek": "Kello, founded in 2025, sells what it calls a “people intelligence engine”: software that searches for and judges candidates.",
+          "body": [
+            "Kello is a year-old Bengaluru company building AI that finds and assesses job candidates. Peak XV led its $3.71 million seed round, with Kunal Shah and Day Zero Ventures joining in, Entrackr reported. The money is for building its own search technology, hiring, and selling outside India.",
+            "Peak XV already knew it. In February, at the India AI Impact Summit, Kello was one of five early AI startups Peak XV backed together at a pitch event, putting $13.23 million into the five.",
+            "Kello says it scored 94.6% on a people-search benchmark run by Exa, an American AI search company. That’s Kello’s own number, and we couldn’t check it.",
+            "Why it’s worth watching: hiring is a business where both sides lie a little, candidates on résumés and companies on job posts. A tool that checks people against what they’ve actually done, rather than the keywords they use, is what recruiters say they want. Plenty of companies are trying it, so Kello will have to show it’s more accurate than the rest."
+          ],
+          "sources": [
+            {"t": "Entrackr (the round and investors)", "u": "https://entrackr.com/snippets/peak-xv-leads-371-mn-seed-round-in-ai-recruiting-startup-kello-12913511"},
+            {"t": "Analytics India Magazine (the benchmark claim)", "u": "https://analyticsindiamag.com/ai-news/kello-reports-946-on-exa-people-search-benchmark-discloses-371-million-seed-round"},
+            {"t": "Entrepreneur India (Peak XV’s five AI bets)", "u": "https://india.entrepreneur.com/news-and-trends/five-ai-startups-secure-peak-xv-support-to-build/502888"}
+          ]
+        }
+      ]
+    },
+    {
+      "key": "markets",
+      "name": "Markets desk",
+      "blurb": "Yesterday on Dalal Street: what actually moved, and why it matters.",
+      "session": "Tuesday 15 December",
+      "headline": "A quiet day on the screen, a loud one underneath: inflation is above 6% and the RBI has started hiking",
+      "dek": "The Nifty slipped just 31 points. But Tuesday was the first full session after November’s inflation figure, and the money flows show who is nervous.",
+      "strip": [
+        {"n": "Nifty 50", "v": "25,900.60", "c": -0.12},
+        {"n": "Sensex", "v": "84,459.91", "c": -0.17},
+        {"n": "Nifty Midcap 100", "v": "", "c": 0.01},
+        {"n": "Nifty Smallcap 100", "v": "", "c": -0.05},
+        {"n": "Foreign investors (cash)", "v": "+₹1,068 cr", "flow": 1},
+        {"n": "Indian institutions (cash)", "v": "−₹2,476 cr", "flow": -1}
+      ],
+      "sectors": [
+        {"n": "Pharma", "c": 1.22},
+        {"n": "Auto", "c": 0.81},
+        {"n": "Consumer durables", "c": 0.46},
+        {"n": "FMCG", "c": -0.46},
+        {"n": "Realty", "c": -0.63},
+        {"n": "Energy", "c": -0.84},
+        {"n": "Oil & gas", "c": -1.26}
+      ],
+      "sectorNote": "Sector figures differ slightly between data providers; these are from Angel One’s and Kotak Neo’s closing reports. Flows are NSE’s provisional numbers.",
+      "stories": [
+        {
+          "id": "mkt-inflation",
+          "title": "Prices are rising faster than the RBI allows, so borrowing is getting dearer",
+          "dek": "Retail inflation hit 6.17% in November, the highest since October 2024. The RBI had already raised its repo rate by half a point on 4 December.",
+          "stat": {"v": "6.17%", "l": "retail inflation in November, above the RBI’s 6% ceiling"},
+          "body": [
+            "The RBI’s job is to keep inflation between 2% and 6%, aiming for 4%. November’s figure, released on 14 December, was 6.17%, up from 6.09% in October. That’s the second month in a row above the ceiling. Food is doing most of the damage: food prices were up 9.04% on a year ago. Villages are feeling it more than cities, 6.74% against 5.46%.",
+            "The RBI moved before this number came out. On 4 December its rate-setting committee raised the repo rate, the rate at which it lends to banks, by 0.5 percentage points to 6%. It was the first half-point rise since September 2022, and it takes this round of increases to 0.75 points. Five members voted for it; one, Nagesh Kumar, wanted a smaller rise.",
+            "Why a stock market cares: when borrowing costs more, companies pay more on loans and people borrow less for cars and homes. And investors value a company today by what it will earn in future, discounted by interest rates. Higher rates mean those future earnings are worth less now, which hits expensive, fast-growing stocks hardest (that’s the textbook; it doesn’t always play out day to day).",
+            "One detail matters if you compare numbers: this is the new inflation series, measured against 2024 prices. Older reports use a different base, so don’t line them up directly.",
+            "What to watch: the minutes of the RBI meeting come out on 18 December and will show how worried each member is. The next meeting is 3 to 5 February. December’s inflation figure comes on 12 January."
+          ],
+          "sources": [
+            {"t": "MoSPI, CPI press release for November 2026", "u": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"},
+            {"t": "RBI, monetary policy statement, 4 Dec", "u": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"},
+            {"t": "Moneylife (the vote, the stance)", "u": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"},
+            {"t": "Swarajya (second month above 6%)", "u": "https://swarajyamag.com/economy/indias-retail-inflation-rises-marginally-to-617-per-cent-in-november-remains-above-rbis-upper-tolerance-limit"}
+          ]
+        },
+        {
+          "id": "mkt-flows",
+          "title": "Foreign funds bought. Indian funds sold. That’s usually the other way round",
+          "dek": "Foreign investors put a net ₹1,068 crore into Indian shares on Tuesday. Indian institutions took out ₹2,476 crore.",
+          "stat": {"v": "−₹1,408 cr", "l": "net, foreign and Indian institutions together"},
+          "body": [
+            "Two groups move most of the money in Indian shares. Foreign portfolio investors are overseas funds. Domestic institutions are Indian mutual funds, insurers and pension funds, which get a steady stream of cash every month from SIPs, so they are usually buyers.",
+            "On Tuesday the foreigners bought about ₹16,773 crore of shares and sold about ₹15,704 crore, a net buy of ₹1,068 crore. Indian institutions bought about ₹11,558 crore and sold about ₹14,034 crore, a net sale of ₹2,476 crore. Together they sold ₹1,408 crore more than they bought.",
+            "One day proves little. These are provisional numbers, published by NSE after the close, and they get revised. But the pattern is worth noting on a day when inflation was the news: Indian funds, which hold the most rate-sensitive stocks such as banks and lenders, were the ones trimming (our reading).",
+            "Business Today, quoting an analyst at Geojit, put the day’s mood down to hopes for an India–US trade deal fading while inflation sat at a two-year high."
+          ],
+          "sources": [
+            {"t": "Quantsapp (NSE provisional FII/DII data, 15 Dec)", "u": "https://www.quantsapp.com/fii-dii"},
+            {"t": "Business Today closing bell, 15 Dec", "u": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-lower-infosys-powergrid-kotak-mahindra-bank-among-top-losers-573476-2026-12-15"}
+          ]
+        }
+      ],
+      "tidbits": [
+        {"t": "Sun Pharma (+2.59%), SBI Life (+2.20%) and Larsen & Toubro (+2.05%) were the Nifty’s best performers. Pharma was the strongest sector.", "s": {"t": "Angel One", "u": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-15-2026-sun-pharma-and-sbi-life-gain-while-infosys-drops-over-2"}},
+        {"t": "Infosys (−2.11%) was the biggest loser, followed by Power Grid (−1.77%) and BSE (−1.43%). We found no company news behind Infosys’s fall; it has guided for just 1.5–3.5% revenue growth this year.", "s": {"t": "Angel One; Deccan Herald on guidance", "u": "https://www.deccanherald.com/business/infosys-shares-tank-7-after-earnings-announcement-market-valuation-drops-by-rs-35746-crore-3979530"}},
+        {"t": "The Nifty opened above 26,000 and couldn’t hold it, India TV reported, as traders took profits.", "s": {"t": "India TV", "u": "https://www.indiatvnews.com/business/news/sensex-drops-142-points-nifty-fails-to-hold-26-000-as-traders-book-profit-2026-12-15-1061933"}},
+        {"t": "Coming up: RBI meeting minutes on 18 December.", "s": {"t": "RBI", "u": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"}}
+      ],
+      "sources": [
+        {"t": "Kotak Neo closing bell, 15 Dec (index levels, broader market)", "u": "https://www.kotakneo.com/news/market-news/closing-bell-15-december-2026-bse-sensex-and-nifty-50-end-in-negative-broader-markets-finish-mixed/"},
+        {"t": "Angel One (sectors, gainers and losers)", "u": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-15-2026-sun-pharma-and-sbi-life-gain-while-infosys-drops-over-2"}
+      ]
+    },
+    {
+      "key": "explained",
+      "name": "Explained",
+      "blurb": "The week’s business news, and the hidden reason behind it.",
+      "items": [
+        {
+          "id": "shadowfax",
+          "title": "Shadowfax bought a whole delivery app for ₹23 crore. Four-fifths of it was for the code",
+          "dek": "It’s buying Borzo’s India business, once called WeFast, without buying the company. That way it gets the app and none of the baggage.",
+          "stat": {"v": "₹23.3 cr", "l": "for Borzo’s India business, under 2% of Shadowfax’s cash"},
+          "body": [
+            "Shadowfax delivers parcels for e-commerce companies. On 24 November it agreed to buy the India business of Borzo, an app where shops and people book a bike, auto or small truck to move something across town the same day. Borzo used to be called WeFast in India.",
+            "The price is about ₹23.3 crore, roughly $2.5 million. Look at how it splits: $2 million goes to Incrin for the technology and intellectual property, $50,000 for the WeFast name and $450,000 for the Indian business’s assets. So about 80% of the money is for the software (our sum).",
+            "It’s an asset purchase, not a share purchase. Shadowfax gets the app, the brand and the equipment, but not the old company with whatever debts or disputes it carries. The deal is due to close by 31 March.",
+            "Shadowfax says the price is under 2% of its cash, which means it is sitting on more than ₹1,100 crore (our sum). It’s paying from its own cash, not borrowing.",
+            "Why bother? Shadowfax mostly works for big platforms, which squeeze delivery companies on price. Same-day deliveries booked by small businesses and ordinary people are a different, smaller-ticket market. Buying an app that already does it is quicker than building one, and at this price it’s a cheap test (our reading). Shadowfax also plans 100 dark stores this year for quick commerce."
+          ],
+          "sources": [
+            {"t": "Inc42 (the deal and the intra-city plan)", "u": "https://inc42.com/buzz/shadowfax-to-acquire-wefast-to-expand-into-intra-city-deliveries/"},
+            {"t": "Descubre (the $2 million/$50,000/$450,000 split)", "u": "https://www.descubre.vc/en/news/shadowfax-agrees-to-buy-borzo-india-assets-for-usd-2-5m-2026-11-27"},
+            {"t": "Entrepreneur India (price, closing date, cash)", "u": "https://www.entrepreneurindia.com/blog/en/news/shadowfax-to-acquire-wefast-for-inr-233-crore.61502"},
+            {"t": "“80%” and “₹1,100 crore” are our sums"}
+          ]
+        },
+        {
+          "id": "ipos",
+          "title": "Almost as many startups listed in 2026 as in 2025. They raised about half the money",
+          "dek": "17 listings this year against 18 last year. But the money raised fell from about ₹41,000 crore to about ₹23,000 crore.",
+          "stat": {"v": "−44%", "l": "money raised by startup IPOs, 2026 vs 2025 (our sum)"},
+          "body": [
+            "By Inc42’s count, 18 new-age tech companies listed on Indian exchanges in 2025 and raised about ₹41,000 crore. In 2026, 17 have listed so far, raising about ₹23,000 crore. That’s a drop of about 44% by our sum of the rounded figures; Inc42’s own number is 42%.",
+            "So the doors stayed open. What shrank was the size of each issue: about ₹1,350 crore per IPO this year against about ₹2,280 crore last year (our sums). Companies sold less, often at lower prices than they had hoped for in private rounds.",
+            "Inc42 blames geopolitical worry, choppy markets and investors questioning valuations. The listings themselves explain why investors are choosier. Zetwerk, the manufacturing marketplace that listed this year at ₹159 a share, trades around ₹138, and its market value has fallen about 15% since its debut.",
+            "There’s a knock-on effect. Late-stage private investors price their rounds partly on what they think the IPO will fetch. A colder IPO market is one reason Navi took money below its old asking price this month (see Who raised)."
+          ],
+          "sources": [
+            {"t": "Inc42, “Startup IPO party fizzles”, 13 Dec", "u": "https://inc42.com/features/startup-ipo-party-fizzles-why-2026-did-not-match-the-highs-of-2025/"},
+            {"t": "Inc42, 2025 scorecard (18 startups, ₹41,000 crore)", "u": "https://inc42.com/?p=542062"},
+            {"t": "The Terminal (₹23,000 crore, citing Inc42)", "u": "https://theterminal.space/startups/india-startup-ipos-2026-proceeds-fell-42-percent"},
+            {"t": "Inc42 listed-company tracker (Zetwerk)", "u": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-m/"},
+            {"t": "“44%” and the per-IPO averages are our sums"}
+          ]
+        }
+      ]
+    },
+    {
+      "key": "case-study",
+      "name": "Business case study",
+      "blurb": "One company each issue: how it won, or where it went wrong.",
+      "items": [
+        {
+          "id": "sun-organon",
+          "title": "An Indian generics maker is paying $11.75 billion for a slice of Merck’s old business. Here’s the logic",
+          "dek": "Sun Pharma’s takeover of Organon is the biggest pharma deal anywhere this year. It’s also Sun’s clearest bet that copying drugs is no longer enough.",
+          "stat": {"v": "$11.75 bn", "l": "Organon’s enterprise value in Sun Pharma’s all-cash offer"},
+          "body": [
+            "In April, Sun Pharmaceutical agreed to buy Organon, an American drug company, for $14 a share in cash. Counting Organon’s debt, the deal values it at $11.75 billion, more than ₹1 lakh crore at anything above ₹86 to the dollar (our sum). Fierce Pharma called it biopharma’s largest deal of 2026. Both boards have approved it; it still needs regulators and Organon’s shareholders, and should close in early 2027.",
+            "Organon isn’t a startup. It was spun out of Merck in 2021 with the parts Merck wanted to stop running: women’s health medicines, biosimilars (near-copies of complex biological drugs) and older branded drugs. Sun is offering 24% more than Organon’s share price before the deal. Organon’s shares jumped about 15% when it was announced.",
+            "Why would a company built on generics want that? Because generics are a tough business in America. Once a drug’s patent expires, a dozen makers race to sell the same pill and the price collapses. Sun has spent the past decade moving into specialty drugs with brand names, where prices hold up. Organon gives it brands, doctors who already prescribe them, and a sales force in the US and Europe that would take years to build. Genetic Engineering News reported Sun’s stated aim: to be a top-three company in women’s health.",
+            "Sun has done this before. In 2014 it bought Ranbaxy, then one of India’s best-known drug companies and in trouble with American regulators, in an all-share deal worth about $4 billion including debt. That deal took years to digest. This one is three times the size and paid in cash plus borrowing, which is a different kind of risk: if Organon’s drugs sell less than planned, the interest still has to be paid.",
+            "Our take: it’s a bold trade. Sun is swapping some of its safety (lots of cash, little debt) for a business that is harder to copy. Whether it pays depends on dull things after closing, such as keeping Organon’s best salespeople and running a US sales force well."
+          ],
+          "sources": [
+            {"t": "Sun Pharma’s announcement via Business Wire, 26 Apr", "u": "https://www.businesswire.com/news/home/20260426881370/en/Sun-Pharma-signs-Definitive-Agreement-to-Acquire-Organon"},
+            {"t": "Fierce Pharma (largest deal of 2026)", "u": "https://www.fiercepharma.com/pharma/sun-pharma-strikes-biopharmas-largest-deal-26-1175b-buyout-organon"},
+            {"t": "Genetic Engineering News (the top-three aim)", "u": "https://www.genengnews.com/topics/translational-medicine/sun-pharma-aims-for-top-3-in-womens-health-with-11-75b-organon-purchase/"},
+            {"t": "Yahoo Finance (Organon’s 15% jump)", "u": "https://finance.yahoo.com/sectors/healthcare/articles/organon-jumps-15-sun-pharma-101106497.html"},
+            {"t": "Goodwin (deal structure, financing)", "u": "https://www.goodwinlaw.com/en/insights/blogs/2026/05/sun-pharma-to-acquire-organon"},
+            {"t": "The rupee figure is our sum; we found no report yet of regulatory clearances"}
+          ]
+        }
+      ]
+    },
+    {
+      "key": "teardown",
+      "name": "Business model teardown",
+      "blurb": "One company a day, taken apart: who pays whom, what one unit earns, and what could break it.",
+      "item": {
+        "id": "dmart",
+        "company": "DMart (Avenue Supermarts)",
+        "ticker": "NSE: DMART",
+        "title": "DMart pays its suppliers in a week and still sells cheapest. That’s not a contradiction, it’s the whole trick",
+        "dek": "India’s most profitable supermarket chain makes under ₹5 on every ₹100 you spend. Here’s how that small number built a ₹67,000 crore business, and why 10-minute delivery is the first real test of it.",
+        "stat": {"v": "7.2 days", "l": "how long DMart takes to pay suppliers, on average (FY26)"},
+        "facts": [
+          {"l": "Revenue, FY26", "v": "₹66,968 cr", "n": "+15.9%"},
+          {"l": "Profit, FY26", "v": "₹3,224 cr", "n": "+10.1%"},
+          {"l": "Stores", "v": "518", "n": "on 30 Sep 2026"},
+          {"l": "Retail space", "v": "20.6 mn sq ft", "n": "end FY26"},
+          {"l": "Sales per sq ft", "v": "₹33,422", "n": "down from ₹33,896"},
+          {"l": "Stock on shelves", "v": "33.2 days", "n": "inventory, FY26"}
+        ],
+        "money": {
+          "title": "Follow ₹100 you spend at DMart",
+          "rows": [
+            {"l": "Goods, staff, power, upkeep and other costs", "v": 92.15},
+            {"l": "Operating profit before depreciation (EBITDA)", "v": 7.85},
+            {"l": "What’s left as profit after depreciation and tax", "v": 4.81}
+          ],
+          "note": "FY26, standalone. ₹4.81 is our sum: ₹3,224 crore of profit on ₹66,968 crore of revenue. EBITDA margin as reported."
+        },
+        "parts": [
+          {
+            "h": "The short version",
+            "body": [
+              "DMart is a chain of large supermarkets, mostly groceries and daily needs plus some clothes and household goods, that promises to be cheaper than anyone else every day rather than running sales. It makes money the old way: it buys goods for less than it sells them and keeps its own costs lower than its rivals’. There are no fees, no ads business and no app to subsidise."
+            ]
+          },
+          {
+            "h": "Where it came from",
+            "body": [
+              "Radhakishan Damani, a stock-market investor, opened the first DMart in Powai, Mumbai, in 2002. He grew it slowly and on purpose: dozens of stores a year, not hundreds, mostly in cities where it was already strong. The company listed in March 2017 at ₹299 a share and doubled on its first day. Its stated strategy since its IPO papers has been two phrases: everyday low cost, everyday low price. The second only works because of the first."
+            ]
+          },
+          {
+            "h": "How the money moves",
+            "body": [
+              "Out of every ₹100 a shopper spends, about ₹92 goes on the goods themselves and on running the stores. That leaves about ₹7.85 before depreciation, and ₹4.81 as profit after tax (our sum, FY26). Those are thin margins. DMart makes up for them with volume: each square foot of its stores sold about ₹33,422 of goods last year.",
+              "The supplier side is where it gets interesting. Most retailers pay suppliers late and use that money to run their business; quick-commerce apps and big e-commerce companies are known for it. DMart does the opposite. It paid suppliers in about 7.2 days on average last year, while goods sat on its shelves and in its warehouses for about 33 days. So DMart funds roughly 26 days of stock with its own money (our sum).",
+              "Why pay early when you could pay late? Because a supplier who gets paid in a week, every time, will give you a better price than one who waits two months. That discount is DMart’s cheapest source of money: it is buying a lower cost price with cash it already has. The finance team described it as “continuing our strategy of paying vendors quickly”."
+            ]
+          },
+          {
+            "h": "The store as a unit",
+            "body": [
+              "DMart had 503 stores and 20.6 million sq ft of space at the end of March, so the average store is roughly 41,000 sq ft, the size of about two-thirds of a football field (our sum). Spread across those stores, last year’s revenue works out to about ₹133 crore a store, or roughly ₹36 lakh a day (our rough sums; stores that opened during the year pull the true average for a mature store higher).",
+              "DMart prefers to own its stores rather than rent them. That costs more up front and slows expansion, but it removes the biggest bill most shops pay every month, and it means a landlord can never raise the rent on a store that is doing well. Fewer costs per square foot is what lets the prices stay low."
+            ]
+          },
+          {
+            "h": "The flywheel",
+            "body": [
+              "Low costs let DMart keep prices low. Low prices bring a lot of shoppers to each store. A lot of shoppers means goods sell fast, which means DMart can pay suppliers fast, which earns better buying prices, which brings costs down again. Every part depends on the next. It’s also why rivals find it hard to copy: you can’t simply decide to pay suppliers in a week unless your shelves empty quickly enough to afford it.",
+              "The proof is in like-for-like sales. Stores that have been open for two years or more grew sales by 9.5% in July to September, up from 6.8% a year earlier. Old stores are still getting busier."
+            ]
+          },
+          {
+            "h": "What could break it",
+            "body": [
+              "Quick commerce is the obvious threat. Blinkit, Zepto and Instamart sell many of the same groceries to the same city households, delivered in minutes. They can’t match DMart on price per item, but they don’t need to for a top-up shop. DMart’s own home-delivery service, DMart Ready, runs on scheduled slots and pick-up points, not minutes, and has pulled out of seven cities; it now runs in 11.",
+              "Margins are slipping a little. In July to September, DMart’s operating margin was 7.1%, down from 7.3% a year earlier, and its profit grew 8.5% while revenue grew about 18%. Sales per square foot also dipped last year because new space (up about 20%) grew faster than sales (up 15.9%) (our sums). New stores take time to fill up, but if they never catch up, the model earns less on every rupee of new building.",
+              "And Reliance is expanding its own Smart Bazaar stores and JioMart into DMart’s kind of neighbourhood, with deeper pockets."
+            ]
+          }
+        ],
+        "verdict": "We think DMart’s model is intact but its easy decade is over. In smaller towns, where few people order groceries on an app, nobody does what DMart does as cheaply. In the big metros, quick commerce is taking the small, frequent baskets, and DMart has chosen not to fight on speed. The thing to watch isn’t total revenue, which will keep growing as stores open; it’s whether sales per square foot recover. If they do, the flywheel is still spinning.",
+        "watch": [
+          "Sales per square foot in the full-year results: back above ₹34,000, or still sliding?",
+          "Operating margin: does it hold near 7%, or keep shaving off?",
+          "Supplier payment days: if DMart ever starts paying slower, the cash is getting tight",
+          "DMart Ready: more exits, or a faster delivery promise?"
+        ],
+        "sources": [
+          {"t": "ScanX (FY26 audited results)", "u": "https://scanx.trade/stock-market-news/companies/dmart-reports-strong-fy26-financial-performance-with-revenue-growth-of-15-9/39272599"},
+          {"t": "GoodReturns (FY26 profit, Q4 reaction)", "u": "https://www.goodreturns.in/news/avenue-supermarts-shares-fall-nearly-4-after-q4-results-dmart-margins-outlook-in-focus-1506123.html"},
+          {"t": "Quartr, investor update summary (sq ft, sales per sq ft, inventory and payable days, CFO quote)", "u": "https://quartr.com/events/avenue-supermarts-limited-dmart-investor-update_FYuEztZU"},
+          {"t": "GoodReturns (Q2 FY27 results, 518 stores, like-for-like growth)", "u": "https://www.goodreturns.in/news/dmart-q2fy27-results-revenue-jumps-18-4-yoy-net-profit-rises-7-6-to-rs-804-crore-margins-slip-1540585.html"},
+          {"t": "Outlook Business (DMart Ready exits)", "u": "https://www.outlookbusiness.com/corporate/dmart-shuts-online-grocery-operations-in-7-cities-focuses-on-metros"},
+          {"t": "Value Research (the small-town argument)", "u": "https://www.valueresearchonline.com/stories/223223/dmart-vs-quick-commerce-why-brick-and-mortar-is-winning-small-towns/"},
+          {"t": "₹4.81, 26 days, store size and per-store sales are our sums from the reported figures"}
+        ]
+      }
+    },
+    {
+      "key": "hidden-giant",
+      "name": "Hidden giant",
+      "blurb": "A company you’ve probably never heard of that makes serious money.",
+      "items": [
+        {
+          "id": "vinati",
+          "title": "There’s a good chance the ibuprofen you took started in a factory in Mahad",
+          "dek": "Vinati Organics is described as the world’s biggest maker of two chemicals most people have never heard of, with about two-thirds of the market. It keeps about ₹21 of every ₹100 it sells as profit.",
+          "stat": {"v": "~65%", "l": "Vinati’s reported share of the world market for IBB and ATBS"},
+          "body": [
+            "Ibuprofen, the painkiller in Brufen and Combiflam, is made from a chemical called isobutylbenzene, or IBB. Vinati Organics, based in Mumbai with its main plant at Mahad in Maharashtra, is described as the world’s largest maker of IBB, and of another chemical called ATBS, with about 65% of the global market for the two.",
+            "ATBS is its biggest product, about 35% of revenue. It goes into polymers used to treat water, to squeeze more oil out of wells, and in things like adhesives and personal care products. You will never see the name on a label.",
+            "Vinod Saraf started the company in 1989 and named it after his daughter, Vinati Saraf Mutreja, who now runs it as managing director.",
+            "The numbers are what make it a giant. In the year to March 2026, standalone sales were flat at about ₹2,281 crore, but standalone profit rose 17.5% to about ₹488 crore. That’s about ₹21 of profit on every ₹100 of sales (our sum), a margin most manufacturers would envy. It has also paid off its standalone short-term borrowings.",
+            "Our reading: when you make two-thirds of the world’s supply of something niche, customers find it hard to switch, and new competitors find it hard to justify building a plant for the leftover third. That’s the moat. The risk is the flip side: flat sales show how much it depends on a few products and their prices."
+          ],
+          "sources": [
+            {"t": "Trade Brains (FY26 profit, market position)", "u": "https://tradebrains.in/vinati-organics-fy26-profits-rise-9-5-to-443-cr-board-recommends-8-50-dividend/"},
+            {"t": "WhalesBook (standalone revenue and profit, nil debt)", "u": "https://www.whalesbook.com/corporate-news/English/chemicals/Vinati-Organics-FY26-profit-surges-175percent-revenue-flat-debt-nil/6a031a4a8b07706dac60a864"},
+            {"t": "Vinati’s earnings call transcript, 29 May 2026 (NSE)", "u": "https://nsearchives.nseindia.com/corporate/VINATIORGA_29052026143830_524200_Transcript_290526.pdf"},
+            {"t": "“₹21 per ₹100” is our sum"}
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vc-desk",
+      "name": "VC desk",
+      "blurb": "What investors are saying and doing, summed up, with links to the original.",
+      "items": [
+        {
+          "id": "vc-concentration",
+          "title": "Three firms raised most of the new venture money for India this year",
+          "dek": "Peak XV, Accel and Elevation together raised about $2.35 billion. Most other Indian VC funds struggled to raise at all.",
+          "stat": {"v": "$2.35 bn", "l": "raised by Peak XV, Accel and Elevation in 2026 (our sum)"},
+          "body": [
+            "A venture fund raises money from pension funds, endowments and wealthy families every few years, then invests it in startups. How easily it raises tells you what those backers think of a market.",
+            "This year, Peak XV closed three funds worth $1.3 billion together, its first big raise since it split from Sequoia in 2023. Accel closed its ninth India fund at $550 million, about 18 months after closing its eighth at $650 million. Elevation announced a $500 million fund for seed and Series A companies, with a tilt towards AI. That adds up to about $2.35 billion (our sum).",
+            "One tracker puts all India-focused VC fundraising in 2026 at about $3.6 billion, with only 20 funds raising money against 36 last year. If that total is right, the three took about 65% of it. We couldn’t confirm that $3.6 billion figure from a second source, so treat the share as a rough guide.",
+            "Inc42 counts more broadly, every fund and investment vehicle, and gets 60 of them with $10.2 billion between them, down 15.7% on 2025. Deep tech appeared in the investment brief of 41 of the 60.",
+            "What it means for founders: the big names have money to spend, and smaller funds have less. Expect it to be easier to raise from a handful of top firms if you fit their theme, and harder everywhere else (our reading)."
+          ],
+          "sources": [
+            {"t": "Inc42, “60 funds, $10.2 bn”", "u": "https://inc42.com/buzz/60-funds-10-2-bn-deeptech-ai-emerge-as-clear-favourites-in-2026/"},
+            {"t": "Lapaas Voice (the $3.6 billion and 20-fund figures)", "u": "https://lapaasvoice.com/india-vc-fundraising-flat-at-3-6-billion-in-2026-as-capital-concentrates/"},
+            {"t": "Chip Dispatch (Accel and Elevation funds)", "u": "https://chipdispatch.com/articles/india-s-vc-machine-raised-10-2-bn-across-60-funds"},
+            {"t": "“$2.35 billion” is our sum; “65%” depends on an unconfirmed total"}
+          ]
+        }
+      ]
+    },
+    {
+      "key": "podcast",
+      "name": "Podcast recommendation",
+      "blurb": "The best bits of one episode worth your time.",
+      "items": [
+        {
+          "id": "altman",
+          "title": "Sam Altman says India is now ChatGPT’s biggest market. The interesting question is what India pays",
+          "dek": "On Raj Shamani’s Figuring Out, OpenAI’s chief said India has overtaken the US by number of users.",
+          "body": [
+            "In the episode, released on 3 November, Sam Altman told Raj Shamani that India is ChatGPT’s largest market by users, ahead of the US, and still growing fast. He didn’t give a number. In February he had said India had 100 million weekly users and was second.",
+            "He also called Indians “unusually positive” about AI compared with Americans, and spent a good part of the conversation on what AI will do to jobs.",
+            "Here’s the context the episode skips: users and revenue aren’t the same thing. From November 2025, OpenAI gave Indian users a year of its cheaper ChatGPT Go plan free. Plenty of those users came for a free product. How many keep paying as those free years run out, from last month onwards, is the number that will show whether India is a big market or just a big audience (our reading).",
+            "Worth a listen if you build or invest in consumer AI in India. Every claim in it is Altman’s; OpenAI doesn’t publish country revenue."
+          ],
+          "sources": [
+            {"t": "BestMediaInfo (key takeaways)", "u": "https://bestmediainfo.com/mediainfo/mediainfo-digital/from-indias-chatgpt-boom-to-ai-risks-key-takeaways-from-sam-altmans-podcast-with-raj-shamani-12783379"},
+            {"t": "ThePrint (“unusually positive”)", "u": "https://theprint.in/feature/india-unusually-positive-about-ai-sam-altman/3091593/"},
+            {"t": "TechCrunch (100 million weekly users, Feb 2026)", "u": "https://www.techcrunch.com/2026/02/15/india-has-100m-weekly-active-chatgpt-users-sam-altman-says/"}
+          ],
+          "link": {"t": "Find it on Figuring Out’s YouTube channel", "u": "https://www.youtube.com/@rajshamani"}
+        }
+      ]
+    },
+    {
+      "key": "not-in-india-yet",
+      "name": "Not in India yet",
+      "blurb": "A business that is big abroad but doesn’t exist in India yet.",
+      "items": [
+        {
+          "id": "costco",
+          "title": "Costco is coming to India, as an office. Half its profit comes from a fee you pay before you buy anything",
+          "dek": "America’s warehouse club earns roughly as much from $65-a-year memberships as from everything else combined.",
+          "stat": {"v": "$5.9 bn", "l": "Costco’s membership fees last year, about half its operating profit"},
+          "body": [
+            "Costco sells groceries, TVs and tyres in giant warehouses at prices barely above what it pays for them. Its real product is the membership card. In the year to August 2026 it sold $297.2 billion of goods but made $11.7 billion of operating profit, about 4 cents on the dollar. Membership fees brought in $5.9 billion, roughly half that operating profit (our sum).",
+            "That’s the trick: the fee lets Costco sell everything else almost at cost, which keeps members renewing, which pays the fee again. It has 939 warehouses and plans 33 more this year.",
+            "In India, Costco is setting up a technology and back-office centre in Hyderabad to employ about 1,000 people, and said in November it sees room to grow its tech team beyond Hyderabad. It hasn’t announced a single store. Reports of a Hyderabad warehouse earlier this year were wrong.",
+            "Why not? India’s rules let foreign companies own 100% of a wholesale business selling to shops, but owning a store that sells to the public comes with tight conditions. The closest thing India had to a warehouse club, Metro Cash & Carry, sold its Indian business to Reliance in 2022. We think the bigger hurdle is the habit: Costco works where families drive to buy a month of groceries at once, and India’s cities shop little and often, increasingly on a 10-minute app."
+          ],
+          "sources": [
+            {"t": "The Shelby Report (FY26 sales)", "u": "https://theshelbyreport.com/2026/10/04/costco-q4-comp-sales-up-9-4-fy26-net-sales-hit-297-2b/"},
+            {"t": "Morningstar/Dow Jones (FY26 profit, fees)", "u": "https://www.morningstar.com/news/dow-jones/202609248131/costco-reports-higher-4q-profit-as-sales-membership-fees-rise"},
+            {"t": "The Star/Reuters (India tech expansion, Nov 2026)", "u": "https://www.thestar.com.my/tech/tech-news/2026/11/12/costco-eyes-broader-india-tech-footprint-as-ai-bets-grow"},
+            {"t": "People Matters (Hyderabad centre, 1,000 jobs)", "u": "https://www.peoplematters.in/news/business/costco-to-set-up-global-capability-centre-in-india-to-hire-1000-professionals-42186"},
+            {"t": "Gulte (the false store reports)", "u": "https://www.gulte.com/trends/395441/costco-coming-to-hyderabad-whats-the-real-truth/amp"},
+            {"t": "“About half” and “4 cents” are our sums"}
+          ]
+        }
+      ]
+    },
+    {
+      "key": "opportunities",
+      "name": "Opportunities",
+      "blurb": "Business ideas hiding in this week’s news.",
+      "items": [
+        {
+          "id": "rescue",
+          "title": "Thousands of small-business websites go dark on 31 December. Someone should move them",
+          "dek": "The idea: a fixed-price service that takes apps built on Rocket (and the next AI app builder to close) and re-hosts them somewhere that won’t vanish.",
+          "body": [
+            "When Rocket shuts on 31 December (see Shut down), every website hosted on it goes offline, including ones on the owner’s own domain name. Rocket has told users to export their code. Plenty of them won’t know what to do with it: the whole point of an AI app builder is that you never had to look at the code.",
+            "That’s a job for anyone who can take an exported project, get it running on a normal host, point the domain at it and hand back the keys. It’s a few hours of work per site for a competent developer, and owners facing a dead website have a clear deadline and a reason to pay.",
+            "It won’t be the last time. Dozens of AI app builders launched in the past two years, and not all will survive. Our guess is that the durable business is a small agency known for rescuing apps from shut-down platforms, which finds its customers in the founder and small-business groups where these shutdowns are first discussed."
+          ],
+          "sources": [
+            {"t": "YourStory (what happens to hosted sites)", "u": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31"},
+            {"t": "The idea and the economics are our own reading"}
+          ]
+        }
+      ]
+    },
+    {
+      "key": "shut-down",
+      "name": "Shut down",
+      "blurb": "Startups that closed, and why.",
+      "items": [
+        {
+          "id": "rocket",
+          "title": "A $500 million funding round fell through. Now every website built on Rocket goes dark on 31 December",
+          "dek": "The Surat-built AI app maker, backed by Salesforce Ventures and Accel, is closing 14 months after its seed round.",
+          "stat": {"v": "31 Dec", "l": "the day Rocket’s hosted apps and sites go offline"},
+          "body": [
+            "Rocket let anyone describe an app in plain English and have AI build it, the thing people now call vibe coding. It started in Surat in 2021 as DhiWise, a tool for developers, founded by Vishal Virani, Rahul Shingala and Deepak Dhanak, and relaunched as Rocket.new in June 2025. Salesforce Ventures led a $15 million round, with Accel.",
+            "It was about to raise much more: $40 million to $50 million at a valuation of around $500 million. That round fell through. Rocket says investors pulled out after Virani, its chief executive, fell seriously ill in late September. Some outlets reported that the investors’ checks had turned up discrepancies in its revenue figures. Rocket disputes that and says the review was never finished.",
+            "Users found out by email on 28 November. Sign-ups and renewals stopped. Credits could be used until 5 December; from 6 December app-building switched off. On 31 December all accounts, projects and data become inaccessible, and sites hosted on Rocket, including those on their owners’ own domains, go offline. An outside firm is running the wind-down, and any money left goes to employees. One report says Deloitte is in talks to hire about 50 of them.",
+            "Our reading: an AI app builder sells convenience, and convenience comes with dependence. When the company goes, so does everything its customers built on it, which is why the shutdown hits harder than most. It is also a reminder of how fast these companies were being valued: a startup of a few years, chasing a $500 million price tag, with one person’s health able to stop it."
+          ],
+          "sources": [
+            {"t": "TechCrunch (first reported the shutdown and the funding collapse)", "u": "https://techcrunch.com/?p=3192870"},
+            {"t": "Inc42", "u": "https://inc42.com/buzz/accel-backed-vibe-coding-startup-rocket-to-shut-down-on-december-31/"},
+            {"t": "YourStory (the dates and what goes offline)", "u": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31"},
+            {"t": "Unite.AI (the investors’ withdrawal)", "u": "https://www.unite.ai/rocket-to-shut-down-after-investors-cancel-planned-funding-round/"}
+          ]
+        }
+      ]
+    },
+    {
+      "key": "deadlines",
+      "name": "Deadlines",
+      "blurb": "Last dates to apply for grants, accelerators and fellowships, soonest first.",
+      "items": [
+        {"date": "Sat 2 Jan", "title": "NSRCEL Launchpad 31 (IIM Bangalore)", "d": "IIM Bangalore’s incubator programme for early founders. Listed with a grant of up to ₹5 lakh.", "u": "https://www.startupgrantsindia.com/blog/newly-launched-grants-2026-12-09", "cta": "See the listing"},
+        {"date": "Mon 4 Jan", "title": "16VC Founder Grants 2027", "d": "A grant listed at ₹9.5 lakh for early-stage founders.", "u": "https://www.startupgrantsindia.com/blog/newly-launched-grants-2026-12-02", "cta": "See the listing"},
+        {"date": "Sun 31 Jan", "title": "SBC Sprint2Frontier 2027 (Startupbootcamp India)", "d": "A 12-week accelerator in Ahmedabad for startups before Series A, running 17 February to 31 May, with up to ₹5 crore of funding in exchange for equity. Open to startups registered in India.", "u": "https://www.startupgrantsindia.com/sbc-sprint2frontier-acceleration-program-2027", "cta": "See the listing"}
+      ],
+      "note": "These dates come from a grants listing site. Check each programme’s own page before you apply."
+    },
+    {
+      "key": "just-launched",
+      "name": "Just launched",
+      "blurb": "New products and apps that just came out.",
+      "items": [
+        {
+          "id": "muse",
+          "title": "Meta’s Muse, an AI agent that can do tasks for you, is out in India on iPhone",
+          "dek": "Android is “coming soon”. Paid plans are reported from ₹1,799 a month, though most everyday use is free.",
+          "body": [
+            "Muse is Meta’s AI assistant that acts on your behalf, booking and ordering through other apps rather than just answering questions. It launched in India on iOS this week; an Android version is promised. One report puts paid plans from ₹1,799 a month. Reports on pricing don’t all agree yet, so check inside the app before paying."
+          ],
+          "sources": [
+            {"t": "WinCentral (launch, pricing)", "u": "https://thewincentral.com/meta-muse-ai-app-launch-india-ios-android-pricing"}
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fun-corner",
+      "name": "Fun corner",
+      "blurb": "Two games. Guess the company from five clues, then see how much of today’s paper stuck.",
+      "guess": {
+        "answer": "Zomato",
+        "aliases": ["zomato", "eternal", "eternal ltd", "zomato ltd", "eternal limited"],
+        "clues": [
+          "It started in 2008 in Delhi as a website that put restaurant menus online.",
+          "Its first name was Foodiebay.",
+          "It listed on the stock market in July 2021, with shares priced at ₹76.",
+          "In 2022 it bought a grocery-delivery company that used to be called Grofers.",
+          "Deepinder Goyal started it. Its listed company is now called Eternal."
+        ],
+        "reveal": "It’s Zomato. Foodiebay was renamed Zomato in 2010, the IPO was priced at ₹76 in July 2021, it bought Blinkit (formerly Grofers) in 2022, and in 2025 the listed company renamed itself Eternal, with Zomato and Blinkit as businesses under it."
+      },
+      "quiz": [
+        {"q": "How long does DMart take, on average, to pay its suppliers?", "o": ["About 7 days", "About 33 days", "About 60 days", "About 90 days"], "a": 0, "why": "7.2 days in FY26. Goods sit on its shelves for about 33.", "ref": "dmart"},
+        {"q": "November’s retail inflation was 6.17%. Why does that matter to the RBI?", "o": ["It’s below its 2% floor", "It’s above its 6% ceiling", "It’s exactly its 4% target", "The RBI doesn’t target inflation"], "a": 1, "why": "The RBI must keep inflation between 2% and 6%. It has been above 6% for two months, and the RBI raised rates on 4 December.", "ref": "mkt-inflation"},
+        {"q": "Of the ₹23.3 crore Shadowfax is paying for Borzo India, roughly how much is for the technology?", "o": ["About 20%", "About 50%", "About 80%", "All of it"], "a": 2, "why": "$2 million of the $2.5 million is for the tech and IP.", "ref": "shadowfax"},
+        {"q": "Vinati Organics makes IBB. Which everyday medicine starts with it?", "o": ["Paracetamol", "Ibuprofen", "Aspirin", "Cetirizine"], "a": 1, "why": "Isobutylbenzene is the starting material for ibuprofen.", "ref": "vinati"},
+        {"q": "What share of Costco’s operating profit roughly equals its membership fees?", "o": ["About a tenth", "About a quarter", "About half", "More than all of it"], "a": 2, "why": "$5.9 billion of fees against $11.7 billion of operating profit.", "ref": "costco"}
+      ]
+    }
+  ]
+}

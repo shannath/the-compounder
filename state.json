@@ -1,0 +1,151 @@
+{
+ "lastEdition": {
+  "no": 2,
+  "date": "2026-12-17"
+ },
+ "lastMarketSession": "2026-12-16",
+ "teardownDone": [
+  {
+   "company": "DMart (Avenue Supermarts)",
+   "date": "2026-12-16"
+  },
+  {
+   "company": "Eternal (Zomato and Blinkit)",
+   "date": "2026-12-17"
+  }
+ ],
+ "teardownQueue": [
+  "Zerodha",
+  "Nykaa (FSN E-Commerce)",
+  "Titan (Tanishq)",
+  "Asian Paints",
+  "Zepto",
+  "Bajaj Finance",
+  "Swiggy",
+  "PhonePe",
+  "Lenskart",
+  "IndiGo (InterGlobe Aviation)",
+  "Trent (Westside and Zudio)",
+  "Paytm (One97 Communications)",
+  "Groww",
+  "Info Edge (Naukri)",
+  "HDFC Bank",
+  "Pidilite (Fevicol)",
+  "Urban Company",
+  "Meesho",
+  "Ather Energy",
+  "PhysicsWallah",
+  "Page Industries (Jockey)",
+  "Jubilant FoodWorks (Domino’s)",
+  "Dixon Technologies",
+  "Polycab",
+  "Haldiram’s",
+  "MakeMyTrip",
+  "CRED",
+  "Razorpay",
+  "PB Fintech (Policybazaar)",
+  "Delhivery",
+  "Bharti Airtel",
+  "Maruti Suzuki",
+  "ITC",
+  "Hindustan Unilever",
+  "Reliance Jio",
+  "Dream11",
+  "boAt",
+  "Rapido",
+  "Lodha (Macrotech Developers)"
+ ],
+ "guessHistory": [
+  {
+   "answer": "Zomato",
+   "date": "2026-12-16"
+  },
+  {
+   "answer": "Godrej",
+   "date": "2026-12-17"
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-16",
+   "ids": [
+    "navi",
+    "kello",
+    "mkt-inflation",
+    "mkt-flows",
+    "shadowfax",
+    "ipos",
+    "sun-organon",
+    "dmart",
+    "vinati",
+    "vc-concentration",
+    "altman",
+    "costco",
+    "rescue",
+    "rocket",
+    "muse"
+   ],
+   "topics": [
+    "Navi Series B Elevation Prosus",
+    "Kello seed Peak XV",
+    "CPI November 6.17% and RBI hike to 6%",
+    "FII buy DII sell 15 Dec",
+    "Shadowfax buys Borzo India",
+    "Startup IPOs 2026 vs 2025",
+    "Sun Pharma acquires Organon",
+    "DMart teardown",
+    "Vinati Organics",
+    "India VC fundraising concentration 2026",
+    "Sam Altman on Figuring Out",
+    "Costco India GCC",
+    "Rocket.new shutdown",
+    "Meta Muse India launch"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "ids": [
+    "skillmatics",
+    "vyomic",
+    "constl",
+    "mkt-psu-banks",
+    "mkt-it-slide",
+    "trade-deficit",
+    "ixigo-yatra",
+    "sebi-fpi",
+    "maggi",
+    "eternal",
+    "triveni-turbine",
+    "peak-xv-groww",
+    "cash-app",
+    "ltn-compute",
+    "country-delight",
+    "defence-trio",
+    "aktoria",
+    "probus",
+    "origin-desk"
+   ],
+   "topics": [
+    "Skillmatics ₹600 cr Premji Invest",
+    "Vyomic $11.5M Rainmatter",
+    "Constl $60M 360 ONE",
+    "Maharashtra drought package hits PSU banks 16 Dec",
+    "IT stocks fourth day fall, Fed hike",
+    "November trade deficit record $49.63bn oil price",
+    "ixigo buys Yatra",
+    "SEBI to scrap FPI additional disclosure",
+    "Maggi ban and comeback 2015",
+    "Eternal teardown",
+    "Triveni Turbine",
+    "Peak XV Groww block deals",
+    "Cash App",
+    "Nvidia 14% stake in L&T LTN Compute",
+    "Country Delight $25M Temasek convertible",
+    "Unmannd, Nabhdrishti, ASTRM defence rounds",
+    "Aktoria Robotics $6M Accel seed",
+    "Probus ₹65 cr Pentara",
+    "Opportunity: FTA rules-of-origin desk for EU exporters"
+   ]
+  }
+ ]
+}
