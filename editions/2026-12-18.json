@@ -568,8 +568,8 @@
     "id": "zerodha",
     "company": "Zerodha",
     "ticker": "Private",
-    "title": "Zerodha keeps about ₹50 of every ₹100 it earns as profit, and now less than half its revenue comes from brokerage",
-    "dek": "India’s best-known discount broker made about ₹4,283 crore of profit on roughly ₹8,500 crore of revenue in FY26 without ever raising outside money. Brokerage is down to 44% of revenue; interest on clients’ idle cash brings in 32%.",
+    "title": "Zerodha made ₹4,283 crore of profit in FY26 without ever raising outside money, and less than half its revenue now comes from brokerage",
+    "dek": "Profit is confirmed by several reports of Nithin Kamath’s August post; revenue was roughly flat on FY25’s ₹8,847 crore, but Zerodha shows it only as a chart, so reported figures range from ₹7,464 crore to ₹8,847 crore. Brokerage is down to 44% of revenue; interest on clients’ idle cash brings in 32%.",
     "stat": {
      "v": "44%",
      "l": "share of FY26 revenue from brokerage, down from about 70% in FY21"
@@ -577,8 +577,8 @@
     "facts": [
      {
       "l": "Revenue",
-      "v": "≈ ₹8,500 cr",
-      "n": "FY26, roughly flat; Zerodha shows only indicative figures"
+      "v": "Flat",
+      "n": "FY26 vs ₹8,847 cr in FY25; reports range ₹7,464–8,847 cr"
      },
      {
       "l": "Net profit",
@@ -622,14 +622,14 @@
        "v": 24
       }
      ],
-     "note": "Brokerage and float shares are from Moneycontrol’s report of Zerodha’s figures. “Everything else” is our sum (the remainder). One report puts margin trading at about 10% of revenue, another puts margin-trading and late-payment interest at ₹448 crore (about 5%, our sum); we couldn’t reconcile them. Of the ₹100, roughly ₹50 ends up as net profit (our sum: ₹4,283 crore ÷ ₹8,500 crore)."
+     "note": "Brokerage and float shares are from Moneycontrol’s report of Zerodha’s figures. “Everything else” is our sum (the remainder). One report puts margin trading at about 10% of revenue, another puts margin-trading and late-payment interest at ₹448 crore (about 5%, our sum); we couldn’t reconcile them. Net profit is between about ₹48 and ₹57 of each ₹100, depending on which revenue figure is right (our sums: ₹4,283 crore ÷ ₹8,847 crore and ÷ ₹7,464 crore)."
     },
     "parts": [
      {
       "h": "The short version",
       "body": [
        "Zerodha is a stockbroker. Investors pay nothing to buy shares for delivery or to buy direct mutual funds, and pay a flat ₹20 (or 0.03%, whichever is lower) per order on intraday, futures and options trades. That flat fee is most of the brokerage line. The rest of the money comes from holding clients’ cash and shares: interest on money parked in trading accounts, interest on margin-trading loans, and annual demat charges of ₹300 plus GST.",
-       "It is enormously profitable for its size. On roughly ₹8,500 crore of FY26 revenue it kept ₹4,283 crore as net profit, and it has a ₹19,659 crore net worth with no debt, according to ICRA."
+       "It is enormously profitable for its size. Kamath’s August post put FY26 net profit at ₹4,283 crore, up about 1% from ₹4,231 crore, on revenue that was roughly flat; Zerodha shows revenue only as a chart, and reported readings of it run from ₹7,464 crore to ₹8,847 crore. Either way, about half or more of revenue becomes profit (our sum). It also has a ₹19,659 crore net worth with no debt, according to ICRA."
       ]
      },
      {
@@ -649,7 +649,7 @@
      {
       "h": "One client",
       "body": [
-       "Divide FY26 revenue of about ₹8,500 crore by November’s 67.75 lakh active clients and Zerodha earns about ₹12,500 per active client a year, of which about ₹4,000 is brokerage and about ₹6,300 is net profit (our sums; the client count is a single month and revenue is a full year, so treat these as rough).",
+       "Divide FY26 revenue by November’s 67.75 lakh active clients and Zerodha earns about ₹11,000–13,000 per active client a year, depending on which revenue figure is right. About ₹4,000 of that is brokerage and about ₹6,300 is net profit, both of which rest on confirmed figures (our sums; the client count is a single month and revenue is a full year, so treat these as rough).",
        "The skew is the point. Futures and options produce 85% of brokerage, while delivery investing is free, so the active traders pay for the accounts of long-term investors (our reading). The other reason so much of each ₹100 survives is that Zerodha never had to buy growth with marketing money the way funded rivals have (our reading)."
       ]
      },
@@ -668,7 +668,7 @@
       ]
      }
     ],
-    "verdict": "Zerodha is still the best business in Indian broking by profit per rupee: half of each ₹100 of revenue becomes profit, with no debt and no investors to satisfy. But it is a lot less of a broker than it was: brokerage is 44% of revenue, and the growth is in float and lending, which depend on interest rates and client balances. The next five years depend on whether wealth, funds and banking can replace options brokerage before regulation shrinks it further. On client growth it is already losing to Groww; on profitability it isn’t yet.",
+    "verdict": "Zerodha is still the best business in Indian broking by profit per rupee: about half or more of each ₹100 of revenue becomes profit, with no debt and no investors to satisfy. But it is a lot less of a broker than it was: brokerage is 44% of revenue, and the growth is in float and lending, which depend on interest rates and client balances. The next five years depend on whether wealth, funds and banking can replace options brokerage before regulation shrinks it further. On client growth it is already losing to Groww; on profitability it isn’t yet.",
     "watch": [
      "NSE active clients each month, and whether Zerodha regains second place from Angel One",
      "The brokerage share of revenue in the FY27 numbers, and the share from F&O within it",
@@ -677,7 +677,23 @@
     ],
     "sources": [
      {
-      "t": "Moneycontrol via TradingView (float 32%, brokerage 44%, ₹8,500 crore, ₹4,300 crore)",
+      "t": "Entrackr (FY26 profit ₹4,283 crore from Kamath’s post, flat revenue)",
+      "u": "https://entrackr.com/news/zerodha-reports-rs-4283-cr-profit-in-fy26-revenue-remains-flat-12440247"
+     },
+     {
+      "t": "YourStory (Zerodha’s 16-year update)",
+      "u": "https://yourstory.com/2026/08/zerodha-marks-16-years-with-steady-profits"
+     },
+     {
+      "t": "IANS via The Hawk (revenue shown only as an indicative chart, about ₹8,500 crore)",
+      "u": "https://www.thehawk.in/news/economy-and-business/zerodhas-fy26-revenue-profit-stay-flat-at-rs-8500-crore-and-rs-4300-crore"
+     },
+     {
+      "t": "Asianet Newsable (₹7,464 crore revenue reading)",
+      "u": "https://newsable.asianetnews.com/business/zerodha-shifts-focus-from-active-clients-to-aum-says-ceo-nithin-kamath-articleshow-lbroy9p"
+     },
+     {
+      "t": "Moneycontrol via TradingView (float 32%, brokerage 44%)",
       "u": "https://www.tradingview.com/news/moodys:ddf2efe6c0f19:0-interest-income-contributes-32-of-zerodha-revenue-how-it-compares-with-groww-angel-one/"
      },
      {
@@ -725,7 +741,7 @@
       "u": "https://inc42.com/buzz/zerodha-gets-sebi-nod-for-merchant-banking-to-focus-on-new-age-ipos/"
      },
      {
-      "t": "The ₹50-in-₹100 profit share, per-client figures and the “everything else” row are our sums"
+      "t": "Profit share of revenue, per-client figures and the “everything else” row are our sums"
      }
     ]
    }
