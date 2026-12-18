@@ -1,9 +1,9 @@
 {
  "lastEdition": {
-  "no": 2,
-  "date": "2026-12-17"
+  "no": 3,
+  "date": "2026-12-18"
  },
- "lastMarketSession": "2026-12-16",
+ "lastMarketSession": "2026-12-17",
  "teardownDone": [
   {
    "company": "DMart (Avenue Supermarts)",
@@ -12,10 +12,13 @@
   {
    "company": "Eternal (Zomato and Blinkit)",
    "date": "2026-12-17"
+  },
+  {
+   "company": "Zerodha",
+   "date": "2026-12-18"
   }
  ],
  "teardownQueue": [
-  "Zerodha",
   "Nykaa (FSN E-Commerce)",
   "Titan (Tanishq)",
   "Asian Paints",
@@ -63,6 +66,10 @@
   {
    "answer": "Godrej",
    "date": "2026-12-17"
+  },
+  {
+   "answer": "Parle Products",
+   "date": "2026-12-18"
   }
  ],
  "recent": [
@@ -145,6 +152,43 @@
     "Aktoria Robotics $6M Accel seed",
     "Probus ₹65 cr Pentara",
     "Opportunity: FTA rules-of-origin desk for EU exporters"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "ids": [
+    "drip-club",
+    "dynolt",
+    "rio-innobev",
+    "incore",
+    "jewelbox",
+    "hylan",
+    "mkt-it-accenture",
+    "mkt-unichem",
+    "us-trade-30pc",
+    "deeptech-concentration",
+    "atomberg",
+    "zerodha",
+    "garware-fibres",
+    "peercheque",
+    "tjx"
+   ],
+   "topics": [
+    "Drip Club $9M seed at $30M valuation Peak XV Activate",
+    "Dynolt $5M Transition VC EV chargers",
+    "Rio Innobev ₹41 cr S.R. Foundation takes control",
+    "InCore Semiconductors Series A Enrission Peak XV",
+    "Jewelbox $3.9M Physis Capital",
+    "Hylan Power One ₹10 cr YourNest Fund IV",
+    "Nifty IT six-day fall, Accenture Q1 FY27 bookings +2%",
+    "Unichem VAI Goa, pharma rally 17 Dec",
+    "India–US interim trade deal: 30% of exports face 17%",
+    "Deeptech funding record $3.1bn, rounds down 42% (Tracxn)",
+    "Atomberg IPO and BLDC fan case study",
+    "Zerodha teardown",
+    "Garware Technical Fibres",
+    "Peercheque pauses, 0.24x DPI",
+    "TJX off-price retail"
    ]
   }
  ]
