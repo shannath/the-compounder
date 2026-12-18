@@ -1,9 +1,9 @@
 {
  "lastEdition": {
-  "no": 3,
-  "date": "2026-12-18"
+  "no": 4,
+  "date": "2026-12-19"
  },
- "lastMarketSession": "2026-12-17",
+ "lastMarketSession": "2026-12-18",
  "teardownDone": [
   {
    "company": "DMart (Avenue Supermarts)",
@@ -16,10 +16,13 @@
   {
    "company": "Zerodha",
    "date": "2026-12-18"
+  },
+  {
+   "company": "Nykaa (FSN E-Commerce)",
+   "date": "2026-12-19"
   }
  ],
  "teardownQueue": [
-  "Nykaa (FSN E-Commerce)",
   "Titan (Tanishq)",
   "Asian Paints",
   "Zepto",
@@ -70,6 +73,10 @@
   {
    "answer": "Parle Products",
    "date": "2026-12-18"
+  },
+  {
+   "answer": "Amul",
+   "date": "2026-12-19"
   }
  ],
  "recent": [
@@ -189,6 +196,29 @@
     "Garware Technical Fibres",
     "Peercheque pauses, 0.24x DPI",
     "TJX off-price retail"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "ids": [
+    "prozo",
+    "solara",
+    "genworks",
+    "humanizetech",
+    "mkt-psu-fdi",
+    "mkt-pharma-trade",
+    "carlsberg-ipo",
+    "nykaa"
+   ],
+   "topics": [
+    "Prozo ₹330 cr Series C L Catterton",
+    "Solara ₹250 cr Faering",
+    "GenWorks Health ₹65 cr Somerset Evolvence Entero",
+    "humanizetech.ai ₹25 cr IAN Alpha",
+    "PSU bank FDI cap 20% to 49% bill, PSU bank rally 18 Dec",
+    "Pharma rally on India-US trade deal 18 Dec; Atomberg listing",
+    "Carlsberg India IPO all OFS",
+    "Nykaa teardown"
    ]
   }
  ]

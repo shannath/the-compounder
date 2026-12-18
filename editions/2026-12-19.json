@@ -1,0 +1,659 @@
+{
+ "no": 4,
+ "date": "2026-12-19",
+ "dateLabel": "Saturday 19 December 2026",
+ "lead": "carlsberg-ipo",
+ "alsoIn": [
+  "nykaa",
+  "mkt-psu-fdi",
+  "mkt-pharma-trade",
+  "prozo",
+  "solara"
+ ],
+ "sections": [
+  {
+   "key": "who-raised",
+   "name": "Who raised",
+   "blurb": "Startups that just raised money, and what they actually do.",
+   "items": [
+    {
+     "id": "prozo",
+     "amount": "₹330 crore",
+     "title": "L Catterton leads ₹330 crore in Prozo, a fulfilment network that works for consumer brands",
+     "dek": "The Gurugram company runs more than 70 fulfilment centres; the Series C is about $35.8 million, with Oister Global also in.",
+     "stat": {
+      "v": "70+",
+      "l": "fulfilment centres Prozo says it runs across India"
+     },
+     "body": [
+      "Prozo handles the warehousing, order processing and shipping for brands that sell online and in stores, so a brand can ship without building its own warehouses. The Gurugram company said L Catterton will lead a ₹330 crore Series C, roughly $35.8 million (YourStory first reported it on 18 December; Dealroom gives the dollar figure). Oister Global also took part, and IndigoEdge was the exclusive financial adviser.",
+      "The investor is the interesting part. L Catterton is a consumer-focused private equity firm whose Indian holdings listed in the coverage include Haldiram’s, SUGAR Cosmetics, Farmley and Drools. Our reading: it is backing the plumbing behind brands it already understands, not logistics for its own sake.",
+      "Terms are thin. Prozo did not disclose its valuation, the split between the investors, or how the money will be used. Sources also differ on status: one says L Catterton has signed a definitive agreement to lead the round, others say the money is already raised. Logistics-tech equity funding is also shrinking, with one tracker cited in coverage putting it down about 55% year on year for January to October 2026, which makes a ₹330 crore cheque stand out."
+     ],
+     "extra": {
+      "title": "Who puts in what",
+      "items": [
+       "L Catterton: lead investor",
+       "Oister Global: participating",
+       "IndigoEdge: exclusive financial adviser to Prozo"
+      ],
+      "note": "Individual cheque sizes and valuation were not disclosed."
+     },
+     "sources": [
+      {
+       "t": "YourStory (first report of the round)",
+       "u": "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo"
+      },
+      {
+       "t": "Entrepreneur India (investors and structure)",
+       "u": "https://india.entrepreneur.com/business-news/l-catterton-leads-inr-330-crore-series-c-investment-in-prozo"
+      },
+      {
+       "t": "Dealroom ($35.8 million conversion)",
+       "u": "https://dealroom.co/news/183113-prozo-raises-35-8m-series-c-to-grow-its-fulfilment-network/"
+      },
+      {
+       "t": "CIOL (adviser, portfolio and sector funding context)",
+       "u": "https://www.ciol.com/funding-acquistion-merger/prozo-secures-330-crore-series-c-investment-led-by-l-catterton-12920560"
+      }
+     ]
+    },
+    {
+     "id": "solara",
+     "amount": "₹250 crore",
+     "title": "Solara hits ₹350 crore in annual revenue without outside money, then takes ₹250 crore from Faering",
+     "dek": "The Hyderabad kitchen and home appliance brand was founded in 2022; this is its first institutional round and part of it buys out early angels.",
+     "stat": {
+      "v": "₹350 cr+",
+      "l": "annual recurring revenue Solara reports, bootstrapped until now"
+     },
+     "body": [
+      "Solara sells appliances for the home and kitchen, positioned around health, and is based in Hyderabad. Gopal Kolli and Swetha Parvathaneni founded it in 2022. It reports annual recurring revenue above ₹350 crore and says it was bootstrapped until this round, which makes it a company that reached that scale in about four years without a venture cheque (company-reported, as carried by Dealroom and SME Street).",
+      "Faering Capital put in ₹250 crore, about $27 million, in the first institutional round. It is the eighth investment from Faering’s $346 million Fund III. The money is meant for new home and kitchen categories, R&D-led in-house manufacturing, and distribution beyond South India, where Solara has about 1,000 retail outlets. Part of it will also give early angel investors liquidity.",
+      "Valuation and the split between fresh money and secondary were not disclosed. Our arithmetic: the cheque is about 0.7 times the revenue run-rate (250 ÷ 350, our sum), a ratio of round size to sales, not a valuation. The retail footprint is the real constraint: a brand with 1,000 outlets in one region has to build distribution elsewhere, and the plan to manufacture in-house is how it intends to protect margin while it does."
+     ],
+     "sources": [
+      {
+       "t": "Dealroom (round, investor, revenue claim)",
+       "u": "https://dealroom.co/news/181846-solara-raises-27m-in-first-institutional-round-from-faering-capital/"
+      },
+      {
+       "t": "SME Street (use of funds and distribution)",
+       "u": "https://smestreet.in/sectors/solara-raises-250-crore-faering-capital-12911788"
+      },
+      {
+       "t": "Scoop Earth (round details)",
+       "u": "https://scoopearth.com/solara-raises-250-crore-led-by-faering-capital/"
+      },
+      {
+       "t": "YourStory weekly roundup 12–18 December (week’s deals)",
+       "u": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-12-18-vc-inflow-maintains-momentum"
+      },
+      {
+       "t": "“About 0.7 times” is our sum"
+      }
+     ]
+    },
+    {
+     "id": "genworks",
+     "amount": "₹65 crore",
+     "title": "GenWorks Health raises ₹65 crore as a filing shows its revenue fell 78% in two years",
+     "dek": "Somerset Indus and Evolvence lead; Entero comes in as a strategic investor with a separate ₹20 crore cheque.",
+     "stat": {
+      "v": "−78%",
+      "l": "fall in reported revenue, ₹381 cr (FY24) to ₹85 cr (FY26), our sum"
+     },
+     "body": [
+      "GenWorks Health distributes diagnostic imaging equipment, including Wipro GE Healthcare’s ultrasound and other imaging products, and services it. It raised about ₹65 crore (roughly $7.1 million) in fresh equity led by Somerset Indus Capital Partners and Evolvence Equity Partners, with existing shareholder Wipro GE Healthcare participating (Inc42, YourStory, Entrackr).",
+      "Entero Healthcare Solutions joins as a strategic minority investor. Its exchange disclosure, as reported by one outlet, shows GenWorks’ revenue from operations falling from ₹381.10 crore in FY24 to ₹84.56 crore in FY26, a drop of about 78% (our sum). We have not seen the filing itself, so treat the revenue line as reported. Entero separately approved ₹20 crore in compulsorily convertible preference shares.",
+      "One outlet reported a 30% stake for the Somerset money; other reports name two lead investors and give no stake, so we have not used that figure. Our reading: investors are paying for the Wipro GE distribution relationship while revenue is shrinking, so the key question is whether that relationship survives the turnaround."
+     ],
+     "extra": {
+      "title": "Who puts in what",
+      "items": [
+       "Somerset Indus Capital Partners and Evolvence Equity Partners: leads",
+       "Wipro GE Healthcare: existing shareholder, participated",
+       "Entero Healthcare Solutions: strategic minority investor, separate ₹20 crore CCPS approval"
+      ],
+      "note": "Individual cheque sizes beyond Entero’s ₹20 crore were not disclosed."
+     },
+     "sources": [
+      {
+       "t": "Inc42 (round and investors)",
+       "u": "https://inc42.com/buzz/genworks-health-nets-₹65-cr-to-scale-healthcare-solutions-platform/"
+      },
+      {
+       "t": "YourStory (leads)",
+       "u": "https://yourstory.com/2026/12/genworks-health-raises-rs-65-cr-somerset-indus-capital-partners-evolvence-equity"
+      },
+      {
+       "t": "Entrackr (Wipro GE Healthcare participation)",
+       "u": "https://entrackr.com/snippets/genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-12914853"
+      },
+      {
+       "t": "Entrepreneur India (Entero as investor)",
+       "u": "https://india.entrepreneur.com/business-news/genworks-health-raises-inr-65-cr-entero-joins-as-investor"
+      },
+      {
+       "t": "“About 78%” is our sum: 84.56 ÷ 381.10 = 0.22"
+      }
+     ]
+    },
+    {
+     "id": "humanizetech",
+     "amount": "₹25 crore",
+     "title": "Two ex-Tech Mahindra executives raise ₹25 crore for AI that delivers enterprise software, on ₹99.6 lakh of revenue",
+     "dek": "IAN is the only investor, through its Alpha Fund and Angel Fund; the company was founded in August 2024.",
+     "stat": {
+      "v": "₹99.6 lakh",
+      "l": "FY25 revenue per Tracxn data, against a ₹25 crore round"
+     },
+     "body": [
+      "humanizetech.ai builds AI tools to implement and manage enterprise software, work that IT services firms do with large teams. Jagdish Mitra, formerly chief strategy and growth officer at Tech Mahindra, is founder and CEO, and Raja Roy, formerly head of digital transformation there, is CTO. The ₹25 crore (about $2.7 million) is its first institutional round, announced on 16 December, with IAN Alpha Fund leading and IAN Angel Fund also in; IAN is the only investor.",
+      "One report citing Tracxn puts FY25 revenue at ₹99.6 lakh and net profit at ₹82,700. Our sum: the round is about 25 times that revenue (25 crore ÷ 0.996 crore). The money goes to product development, AI capability and expansion in the US, Europe, the Middle East and Australia. The founders’ Tech Mahindra background matters here, since they are selling to the buyers they used to serve."
+     ],
+     "sources": [
+      {
+       "t": "Entrackr (first report of the round)",
+       "u": "https://entrackr.com/snippets/ian-alpha-fund-invests-rs-25-cr-in-enterprise-ai-startup-humanizetechai-12910822"
+      },
+      {
+       "t": "Inc42 (founders and investors)",
+       "u": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-₹25-cr/"
+      },
+      {
+       "t": "Entrepreneur India (round and use of funds)",
+       "u": "https://india.entrepreneur.com/business-news/ian-alpha-fund-leads-inr-25-cr-funding-round-in-humanizetech-ai"
+      },
+      {
+       "t": "Tracxn data as reported by Indian Startup Times (FY25 revenue and profit; we could not check it against a filing)",
+       "u": "https://www.indianstartuptimes.com/news/humanizetech-ai-raises-%e2%82%b925-crore-in-first-institutional-funding-round-led-by-ian-alpha-fund/"
+      },
+      {
+       "t": "“About 25 times” is our sum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "markets",
+   "name": "Markets desk",
+   "blurb": "Yesterday on Dalal Street: what actually moved, and why it matters.",
+   "session": "Friday 18 December",
+   "headline": "PSU banks jump 3% on a foreign-ownership report while pharma rides the trade deal; the Nifty ends a choppy day 0.27% higher",
+   "dek": "The Nifty closed at 25,728.55 after a volatile session that opened sharply lower. Breadth was better than the headline: smallcaps rose 0.83%.",
+   "strip": [
+    {
+     "n": "Nifty 50",
+     "v": "25,728.55",
+     "c": 0.27
+    },
+    {
+     "n": "Sensex",
+     "v": "83,654.40",
+     "c": 0.08
+    },
+    {
+     "n": "Nifty Midcap 100",
+     "v": "",
+     "c": 0.57
+    },
+    {
+     "n": "Nifty Smallcap 100",
+     "v": "",
+     "c": 0.83
+    },
+    {
+     "n": "Nifty PSU Bank",
+     "v": "",
+     "c": 3.13
+    },
+    {
+     "n": "Nifty Realty",
+     "v": "",
+     "c": -1.84
+    }
+   ],
+   "sectors": [
+    {
+     "n": "PSU Bank",
+     "c": 3.13
+    },
+    {
+     "n": "Pharma",
+     "c": 1.48
+    },
+    {
+     "n": "IT",
+     "c": 1.35
+    },
+    {
+     "n": "FMCG",
+     "c": 0.45
+    },
+    {
+     "n": "Metal",
+     "c": 0.41
+    },
+    {
+     "n": "Auto",
+     "c": -0.14
+    },
+    {
+     "n": "Private Bank",
+     "c": -0.46
+    },
+    {
+     "n": "Realty",
+     "c": -1.84
+    }
+   ],
+   "sectorNote": "Index and sector closes from Kotak Neo’s closing bell and Zeebiz; the two differ by a few basis points on Metal (0.41% and 0.46%). We could not confirm a Nifty Bank close, and FII/DII flows are in the notes below.",
+   "stories": [
+    {
+     "id": "mkt-psu-fdi",
+     "title": "PSU banks jump on a report that foreign ownership could rise from 20% to 49%, but votes stay capped",
+     "dek": "The Nifty PSU Bank index rose 3.13%, its best day in a bruising week.",
+     "stat": {
+      "v": "20% → 49%",
+      "l": "proposed foreign investment limit in state-run banks (reported)"
+     },
+     "body": [
+      "CNBC-TV18 reported that the government plans to raise the foreign investment ceiling in public sector banks from 20% to 49%, through the Banking Corporate Governance Reforms Bill, 2026, in the Winter Session of Parliament. One report says the session runs from 21 to 30 December. Another says the bill could get Cabinet approval as early as next week. Nothing is law: this is a proposal that has not yet been published as a bill.",
+      "The stocks reacted at once. The Nifty PSU Bank index closed up 3.13%. Bank of India rose 4.1%, Bank of Baroda about 4% and SBI 2.7%. The index had been weak before the report, with sources putting its loss over the prior week at between 2.8% and 5.2%, so part of Friday’s jump is a rebound.",
+      "The detail that tempers the headline: voting rights are likely to stay capped at 10%, and Business Standard reports the bill would require prior RBI approval for anyone acquiring 5% or more of a bank. Our reading: a higher cap lets foreign funds that are already at their limit buy more, which supports prices, but it does not let them control or reprice a state bank. The opposition Congress called the bill a prelude to privatisation, while the government says the aim is better governance and access to global capital."
+     ],
+     "sources": [
+      {
+       "t": "ETV Bharat (bill, 49% cap, Winter Session)",
+       "u": "https://www.etvbharat.com/en/business/govt-to-introduce-bill-to-align-psu-banks-governance-with-modern-global-standards-enn26121708356"
+      },
+      {
+       "t": "Business Standard (voting cap stays; RBI approval at 5%)",
+       "u": "https://www.business-standard.com/amp/finance/news/public-sector-banks-may-see-fpi-boost-but-voting-right-cap-to-stay-126121801256_1.html"
+      },
+      {
+       "t": "Upstox (stock moves)",
+       "u": "https://upstox.com/news/market-news/stocks/sbi-union-bank-shares-jump-as-report-on-higher-foreign-investment-limit-lifts-psu-bank-stocks/article-205273/"
+      },
+      {
+       "t": "Zeebiz (index close)",
+       "u": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-extend-recovery-for-2nd-day-psu-bank-index-jumps-3-pharma-gains-15-407325"
+      },
+      {
+       "t": "PSU Watch (Congress reaction)",
+       "u": "https://psuwatch.com/newsupdates/banking-reforms-bill-a-prelude-to-privatisation-of-psu-banks-alleges-congress"
+      }
+     ]
+    },
+    {
+     "id": "mkt-pharma-trade",
+     "title": "Sun Pharma and Cipla jump over 4% as the interim US trade deal keeps generics duty-free",
+     "dek": "Nifty Pharma gained 1.48%, the day after the details of the interim trade deal were reported.",
+     "stat": {
+      "v": "+4.4%",
+      "l": "Sun Pharma, top Sensex gainer on the day"
+     },
+     "body": [
+      "Sun Pharma was the top Sensex gainer, up 4.41%, and Cipla rose more than 4.5% according to Kotak Neo. Moneycontrol and Kotak Neo tie the move to the interim India–US trade deal, which keeps duty-free access to the US for Indian generic medicines.",
+      "Why it matters: the US is the largest market for Indian generic drugmakers, and a tariff on generics would hit prices that are already thin, so a duty-free carve-out removes a tail risk. Our reading: the rally is the removal of a risk, not a new source of earnings, which is why the biggest moves came in the largest US-facing names. The headline 17% rate in the deal applies to only about 30% of exports, as we reported on Friday.",
+      "Sun Pharma was already in focus after completing its roughly $12 billion Organon acquisition earlier in the week, when it rose 3–4% on 14 December, so some of Friday’s move may be momentum rather than the trade news alone."
+     ],
+     "sources": [
+      {
+       "t": "Kotak Neo (Sun Pharma, Cipla; trade-deal link)",
+       "u": "https://www.kotakneo.com/news/sectors/sun-pharma-and-cipla-shares-jump-over-4-5-percent-each-as-india-us-trade-deal-eases-pharma-tariff-concerns/"
+      },
+      {
+       "t": "Moneycontrol via TradingView (generics duty-free)",
+       "u": "https://www.tradingview.com/news/moneycontrol:791c64f28094b:0-sun-pharma-cipla-shares-jump-over-4-as-pharma-stocks-rally-india-us-trade-deal-eases-tariff-concerns/"
+      },
+      {
+       "t": "Kotak Neo closing bell (Sun Pharma +4.41%, sector moves)",
+       "u": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
+      }
+     ]
+    }
+   ],
+   "tidbits": [
+    {
+     "t": "Atomberg listed on NSE at ₹166, a 30.71% premium to its ₹127 issue price, after the IPO was subscribed 132.55 times. We covered the company on Friday; the ₹127 issue price valued it at about ₹6,969 crore.",
+     "s": {
+      "t": "India TV (listing)",
+      "u": "https://www.indiatvnews.com/business/markets/atomberg-ipo-listing-date-today-atomberg-technologies-share-price-nse-bse-check-other-details-2026-12-18-1062191"
+     }
+    },
+    {
+     "t": "Nifty IT rose 1.35% and Nifty Realty fell 1.84%, the day’s biggest laggard. We did not find a reason for the realty fall in the day’s reports.",
+     "s": {
+      "t": "Kotak Neo closing bell",
+      "u": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
+     }
+    },
+    {
+     "t": "Flows: one aggregator page (Quantsapp) shows foreign investors net buying ₹4,126 crore and domestic institutions net selling ₹151 crore on 18 December. We could not match it to NSE’s own table, so we are not using it as a tile.",
+     "s": {
+      "t": "Quantsapp (unconfirmed)",
+      "u": "https://www.quantsapp.com/fii-dii"
+     }
+    },
+    {
+     "t": "Coming up: SEBI’s board meets on 22 December and is expected to scrap extra disclosure rules for foreign portfolio investors; Parliament’s Winter Session is reported to begin on 21 December; Carlsberg India lists on 24 December.",
+     "s": {
+      "t": "Business Today (SEBI board, FPI disclosures)",
+      "u": "https://www.businesstoday.in/markets/story/sebi-may-ease-fpi-disclosure-norms-after-investor-pushback-decision-due-on-december-22-573157-2026-12-14"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "t": "Kotak Neo closing bell, 18 December 2026",
+     "u": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
+    },
+    {
+     "t": "Zeebiz closing bell",
+     "u": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-extend-recovery-for-2nd-day-psu-bank-index-jumps-3-pharma-gains-15-407325"
+    },
+    {
+     "t": "HDFC Sky sector snapshot",
+     "u": "https://hdfcsky.com/news/sectoral-snapshot-today-december-18-2026-pharma-psu-banks-it-rise"
+    },
+    {
+     "t": "Business Today closing bell, 17 December (previous close for our check: 25,660.25 + 68.30 = 25,728.55)",
+     "u": "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17"
+    }
+   ]
+  },
+  {
+   "key": "explained",
+   "name": "Explained",
+   "blurb": "The week’s business news, and the hidden reason behind it.",
+   "items": [
+    {
+     "id": "carlsberg-ipo",
+     "amount": "",
+     "title": "Carlsberg India’s ₹3,673 crore IPO is all sale and no raise: the company gets none of it",
+     "dek": "The issue is a pure offer for sale by promoter South Asian Breweries, priced at about ₹24,485 crore of market value and 45.8 times earnings, with a grey-market premium near 21%.",
+     "stat": {
+      "v": "₹0",
+      "l": "IPO money that goes to Carlsberg India itself"
+     },
+     "body": [
+      "Carlsberg India’s IPO opened on 17 December with a price band of ₹404–425 and a lot of 35 shares, so one lot costs ₹14,875 at the top. The whole issue, ₹3,672.8 crore, is an offer for sale of 8,64,18,887 shares by the promoter, South Asian Breweries Pte. There is no fresh issue, so the company receives no IPO proceeds (Kotak Neo, India TV).",
+      "At ₹425 the implied market value is about ₹24,485 crore, so the shares on offer are 15% of the company (our sum: 3,672.8 ÷ 24,485). Reported trailing earnings per share are ₹9.28, which puts the pre-IPO price-to-earnings ratio at 45.8 times. That is the price of a consumer-staples compounder, charged for a beer company.",
+      "The anchor book shows who is buying first. On 16 December, 98 anchor investors took 2,59,25,665 shares at ₹425 for ₹1,101.84 crore, which is 30% of the issue (our sum). Anchors are institutions that commit before the public opens and cannot sell for a lock-in period.",
+      "Retail enthusiasm is more modest than the grey market suggests. One IPO tracker showed the issue about 1.7 times subscribed on 18 December with the grey-market premium near ₹90, or 21%, which would imply a listing near ₹515. The grey market is unofficial, so treat that as chatter, not a price. Bidding closes on Monday 21 December, allotment is on 22 December and listing is expected on 24 December.",
+      "Our reading: a pure offer for sale is a seller’s exit, not a growth-capital raise. The buyer is paying 45.8 times earnings for a business whose own balance sheet gets nothing from the issue, so the case rests entirely on what the existing beer business earns next year."
+     ],
+     "extra": {
+      "title": "The issue, in numbers",
+      "items": [
+       "Price band ₹404–425; lot of 35 shares; minimum bid ₹14,875 at the top",
+       "Issue size ₹3,672.8 crore, all offer for sale (8,64,18,887 shares)",
+       "Anchor book ₹1,101.84 crore from 98 investors at ₹425, allotted 16 December",
+       "Implied market value about ₹24,485 crore; pre-IPO P/E 45.8 on EPS of ₹9.28",
+       "Bidding 17–21 December; listing expected 24 December"
+      ],
+      "note": "Share of company and anchor share of issue are our sums. One source lists a different closing date; we used the dates from Kotak Neo and India TV."
+     },
+     "sources": [
+      {
+       "t": "Kotak Neo (price band, issue size, OFS structure, dates)",
+       "u": "https://www.kotakneo.com/news/ipos/carlsberg-india-ipo-sets-404-425-price-band-for-3672-8-crore-issue-opening-on-17-december-2026/"
+      },
+      {
+       "t": "India TV (opening day, price band, GMP)",
+       "u": "https://www.indiatvnews.com/business/markets/carlsberg-india-ipo-opens-for-subscription-today-check-price-band-latest-gmp-and-other-details-2026-12-17-1062090"
+      },
+      {
+       "t": "Finology Ticker (valuation and P/E)",
+       "u": "https://ticker.finology.in/discover/market-update/carlsberg-india-ipo-analysis"
+      },
+      {
+       "t": "Alphave IPO tracker (subscription and grey-market premium on 18 December; unofficial)",
+       "u": "https://www.alphave.in/ipo"
+      },
+      {
+       "t": "“15% of the company” and “30% of the issue” are our sums"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "teardown",
+   "name": "Business model teardown",
+   "blurb": "One company a day, taken apart: who pays whom, what one unit earns, and what could break it.",
+   "item": {
+    "id": "nykaa",
+    "company": "Nykaa (FSN E-Commerce Ventures)",
+    "ticker": "NSE: NYKAA",
+    "title": "Nykaa keeps about ₹3.77 of every ₹100 customers spend, and half of that ₹100 never shows up as revenue",
+    "dek": "Nykaa earned ₹752 crore of EBITDA on ₹19,963 crore of GMV in FY26. Its own brands, now about 16% of GMV, are what lifts the margin.",
+    "stat": {
+     "v": "₹3.77",
+     "l": "EBITDA per ₹100 of GMV, FY26 (our sum)"
+    },
+    "facts": [
+     {
+      "l": "Revenue from operations",
+      "v": "₹10,022 cr",
+      "n": "FY26, up 26%"
+     },
+     {
+      "l": "EBITDA",
+      "v": "₹752 cr",
+      "n": "7.5% margin vs 6.0% in FY25; company-defined"
+     },
+     {
+      "l": "Consolidated GMV",
+      "v": "₹19,963 cr",
+      "n": "FY26, up 28%"
+     },
+     {
+      "l": "House of Nykaa (own brands) GMV",
+      "v": "₹3,176 cr",
+      "n": "up about 49–50%; 16% of GMV (our sum)"
+     },
+     {
+      "l": "Stores",
+      "v": "313",
+      "n": "in 99 cities; 76 added in FY26"
+     },
+     {
+      "l": "Net profit (PAT)",
+      "v": "₹204 cr",
+      "n": "up 183%; one source shows ₹199.4 cr"
+     }
+    ],
+    "money": {
+     "title": "Follow ₹100 of GMV",
+     "rows": [
+      {
+       "l": "Not Nykaa’s revenue (GST, and sales where Nykaa books only a commission)",
+       "v": 49.8
+      },
+      {
+       "l": "Cost of goods sold",
+       "v": 27.56
+      },
+      {
+       "l": "Everything else: staff, marketing, delivery, rent",
+       "v": 18.87
+      },
+      {
+       "l": "EBITDA",
+       "v": 3.77
+      }
+     ],
+     "note": "All four rows are our sums from FY26 GMV ₹19,963 cr, revenue ₹10,022 cr (50.2% of GMV), EBITDA ₹752 cr, and a reported consolidated gross margin of about 45.1% of revenue (one outlet citing Inc42; we have not seen it in the filing). The first row is the part of GMV that does not become revenue; we did not split it between GST and marketplace commission models."
+    },
+    "parts": [
+     {
+      "h": "The short version",
+      "body": [
+       "Nykaa sells beauty and personal care, and fashion. In beauty it buys stock from brands, holds it in its own warehouses and sells it to customers online, in 313 stores and to other retailers through a B2B arm called Superstore. In fashion it runs a marketplace, so brands hold the stock. It also makes its own brands under House of Nykaa, which is where the margin comes from.",
+       "FY26 consolidated numbers: GMV (the value of everything sold through the platform) of ₹19,963 crore, revenue of ₹10,022 crore, EBITDA of ₹752 crore and net profit of ₹204 crore."
+      ]
+     },
+     {
+      "h": "Where it came from",
+      "body": [
+       "Falguni Nayar, a former Kotak Mahindra Capital banker, founded Nykaa in April 2012. She has said that counterfeits were common in beauty, so the business had to hold its own inventory and not just list sellers. That choice is why Nykaa’s revenue is about half of its GMV and why it carries stock.",
+       "It launched its first in-house beauty line, Nykaa Cosmetics, in 2015 and bath and body products in 2016, and took a majority stake in skincare brand Dot & Key in 2021. Dot & Key is reported at roughly ₹1,800–1,900 crore of annualised GMV, so it is now bigger than any other brand Nykaa owns."
+      ]
+     },
+     {
+      "h": "How the money moves",
+      "body": [
+       "Customers pay GMV. In beauty, Nykaa buys at a discount to retail and keeps the difference, so revenue is a large share of what the customer paid after GST. In fashion it books a commission: fashion GMV was ₹4,954 crore but segment revenue was only ₹832 crore, 16.8% of GMV (our sum). If other segments are small, beauty and the rest earned roughly ₹9,190 crore of revenue on about ₹15,000 crore of GMV, or about 61% (our sum, assuming the other segments are small).",
+       "That gap is why GMV is a poor yardstick for Nykaa’s profit. EBITDA is ₹3.77 per ₹100 of GMV (our sum: 752 ÷ 19,963), and ₹7.50 per ₹100 of revenue as the company reports it."
+      ]
+     },
+     {
+      "h": "One ₹100 of GMV",
+      "body": [
+       "Of every ₹100 of GMV, about ₹50.2 becomes revenue. At a gross margin near 45.1% of that, ₹22.6 is left after the cost of goods, and ₹18.9 goes on everything else, leaving ₹3.77 of EBITDA (all our sums).",
+       "Own brands change that arithmetic. The company attributes the better gross margin to owned brands, which are 16% of GMV (our sum: 3,176 ÷ 19,963) and about 19% of beauty GMV (2,788 ÷ 14,954). Fashion is the drag: FY26 fashion EBITDA was −₹37 crore, or −2.6% of net sales value, and the margin reached only 0.3% in the fourth quarter."
+      ]
+     },
+     {
+      "h": "The flywheel",
+      "body": [
+       "Own brands improve the margin, and margin pays for stores and marketing that bring more customers to the platform. Stores grew from the base to 313 in 99 cities, with 76 added in FY26, the most in a year. Superstore, the B2B arm, grew GMV from ₹325 crore in FY23 to ₹1,187 crore in FY26.",
+       "The channel mix shows how far the brands have moved beyond Nykaa’s own app. Third-party platforms carried 30% of House of Nykaa beauty GMV in FY26, up from 21% a year earlier, and Nykaa’s own app and website 45%. Our reading: selling on other platforms widens reach, but it also means Nykaa’s best-margin products now sit next to its rivals’ checkout buttons."
+      ]
+     },
+     {
+      "h": "What could break it",
+      "body": [
+       "The margin gain depends on own brands, and 30% of their sales now run through someone else’s shelf, where Nykaa sets neither the price nor the placement. Fashion has not turned profitable at the full-year level and is a quarter of GMV (24.8%, our sum).",
+       "The inventory model also ties up cash: Nykaa pays brands for stock before it sells. We could not find inventory days in the sources we could access, which is the first number we would want. Reliance’s Tira is a well-funded competitor in the same inventory-led format."
+      ]
+     }
+    ],
+    "verdict": "Our take: Nykaa has turned an inventory-heavy retailer into a brand owner, and the ₹3.77 per ₹100 shows how thin that still is. We think the next 12 months depend on one ratio, own brands as a share of GMV (16% today). If it moves toward 20% while fashion stops losing money, EBITDA margin on GMV can keep rising without any new customers. If own brands keep growing mainly on other platforms, Nykaa becomes a manufacturer selling through its competitors.",
+    "watch": [
+     "House of Nykaa GMV as a share of total GMV (16% in FY26, our sum)",
+     "Share of own-brand GMV sold on third-party platforms (30%)",
+     "Fashion EBITDA margin: −2.6% for FY26, 0.3% in Q4",
+     "Store additions and sales per store; the network reached 338 stores in 111 cities by 30 September 2026, per one report"
+    ],
+    "sources": [
+     {
+      "t": "Nykaa Q4 FY26 investor presentation",
+      "u": "https://www.nykaa.com/media/wysiwyg/uiTools/2026-5/Investor-Presentation-Q4-2026.pdf"
+     },
+     {
+      "t": "Nykaa Q4 FY26 earnings-call transcript (House of Nykaa GMV)",
+      "u": "https://www.nykaa.com/media/wysiwyg/uiTools/2026-5/transcript-of-the-conference-call-for-analyst-Investors-Q4-FY26.pdf"
+     },
+     {
+      "t": "TradeAlone / company results release summary (revenue, EBITDA, PAT, GMV)",
+      "u": "https://tradealone.com/news/consumer-cyclical/fsn-e-commerce-ventures-limited-nykaa-fy2026-results/"
+     },
+     {
+      "t": "Multibagg (segment margins, fashion EBITDA)",
+      "u": "https://www.multibagg.ai/market-pulse/articles/nykaa-fy26-94581"
+     },
+     {
+      "t": "INDmoney (stores, channel mix, owned-brand GMV; secondary summary of company data)",
+      "u": "https://www.indmoney.com/blog/stocks/nykaa-q4-results-analysis"
+     },
+     {
+      "t": "Business Standard (Nykaa’s early beauty-retail model)",
+      "u": "https://business-standard.com/amp/article/companies/nykaa-s-make-up-for-beauty-retail-117062600001_1.html"
+     },
+     {
+      "t": "Sources differ on Q4 EBITDA margin (8.4% vs 10.3%) and PAT (₹204 cr vs ₹199.4 cr); we avoided the Q4 margin and used the company figure for PAT. Per-₹100 rows, 16%, 19%, 24.8%, 16.8% and 61% are our sums."
+     }
+    ]
+   }
+  },
+  {
+   "key": "fun-corner",
+   "name": "Fun corner",
+   "blurb": "Two games. Guess the company from five clues, then see how much of today’s paper stuck.",
+   "guess": {
+    "answer": "Amul",
+    "aliases": [
+     "amul",
+     "gcmmf",
+     "gujarat cooperative milk marketing federation",
+     "kaira district cooperative milk producers union"
+    ],
+    "clues": [
+     "It is owned by farmers, not by shareholders on a stock exchange, through a federation of village cooperatives in a single state.",
+     "It began in 1946 as a union of milk producers in a Gujarat town, set up in response to a private dairy that dominated local milk buying.",
+     "The founding private rival was Polson, whose butter was the product this brand was made to compete with.",
+     "Its mascot, a girl in a polka-dot dress, first appeared in its advertising in 1966, and its long-running tagline is “The Taste of India”.",
+     "Verghese Kurien, the “father of the White Revolution”, ran it for decades from Anand, and its butter is sold across India."
+    ],
+    "reveal": "Amul. The brand comes from the Kaira District Cooperative Milk Producers’ Union in Anand, Gujarat, started in 1946. Its marketing arm is the Gujarat Co-operative Milk Marketing Federation, owned by the state’s dairy cooperatives, and Verghese Kurien built it into a template for Operation Flood."
+   },
+   "quiz": [
+    {
+     "q": "How much of the ₹3,672.8 crore Carlsberg India IPO goes to Carlsberg India itself?",
+     "o": [
+      "₹1,101.84 crore, the anchor portion",
+      "₹3,672.8 crore, the full issue",
+      "Nothing, because it is entirely an offer for sale",
+      "₹425 crore, the top price band"
+     ],
+     "a": 2,
+     "why": "The issue is all offer for sale by South Asian Breweries Pte, with no fresh issue.",
+     "ref": "carlsberg-ipo"
+    },
+    {
+     "q": "The reported proposal would raise the foreign investment limit in public sector banks to what level?",
+     "o": [
+      "49%",
+      "26%",
+      "74%",
+      "35%"
+     ],
+     "a": 0,
+     "why": "The Banking Corporate Governance Reforms Bill, 2026 would lift the cap from 20% to 49%, with voting rights likely capped at 10%.",
+     "ref": "mkt-psu-fdi"
+    },
+    {
+     "q": "How many stores did Nykaa have at the end of FY26?",
+     "o": [
+      "76",
+      "99",
+      "150",
+      "313"
+     ],
+     "a": 3,
+     "why": "313 stores in 99 cities, after adding 76 in the year.",
+     "ref": "nykaa"
+    },
+    {
+     "q": "Who is leading Prozo’s ₹330 crore Series C?",
+     "o": [
+      "Faering Capital",
+      "L Catterton",
+      "Somerset Indus",
+      "IAN Alpha Fund"
+     ],
+     "a": 1,
+     "why": "L Catterton leads, with Oister Global also in the round.",
+     "ref": "prozo"
+    },
+    {
+     "q": "Which investor put ₹250 crore into Solara, its first institutional round?",
+     "o": [
+      "Temasek",
+      "Premji Invest",
+      "Faering Capital",
+      "360 ONE"
+     ],
+     "a": 2,
+     "why": "Faering Capital, from its $346 million Fund III.",
+     "ref": "solara"
+    }
+   ]
+  }
+ ]
+}
