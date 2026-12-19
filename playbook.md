@@ -31,13 +31,18 @@ The standard is high-quality curation: every story should teach the reader somet
 6. **Update the archive and the state.**
    - Append `{no, date, title}` to `site/editions/index.json`, where `title` is the lead story's title. Keep the list in date order.
    - In `site/state.json`: set `lastEdition` and `lastMarketSession`; move today's teardown company from the queue to `teardownDone`; add today's guess answer to `guessHistory`; and add today's ids and topics to `recent`, keeping only the last 30 days.
-7. **Validate the edition** with the script in section 6, and fix anything it reports. Then render `site/` locally: run `python3 -m http.server` and open it with Playwright. Confirm there are no page errors and that the lead story shows.
+7. **Validate the edition** with the script in section 6, and fix anything it reports. Never publish an edition the validator fails: if a section is missing or empty, go back to step 4 and research it. Then render `site/` locally: run `python3 -m http.server` and open it with Playwright. Confirm there are no page errors and that the lead story shows.
 8. **Publish by pushing to `main`.**
    1. In `site/`, stage only `edition.json`, `editions/` and `state.json`, and commit with a message like "Edition No. 3, Friday 18 December 2026".
    2. Push straight to `main` (no branch, no pull request): `git -c push.negotiate=true push origin main`. If the push is rejected because `main` moved, fetch with a depth, rebase your one commit onto it, and push again once.
    3. GitHub Pages rebuilds in a minute or two. Check `curl -s https://shannath.github.io/the-compounder/edition.json`: it should show today's date. If it hasn't updated after about 5 minutes, say so in the summary; the push itself is what counts.
-9. **Mirror to the artifact (optional).** If the claude-artifacts tools are available, also call `publish_files` on the artifact slug with `base_version` from `get_artifact`, sending `edition.json`, `editions/YYYY-MM-DD.json`, `editions/index.json` and `state.json`.
-10. **Finish** with a short summary: the lead headline, the teardown company, any section you left out and why, and the link https://shannath.github.io/the-compounder/.
+9. **Final check, after everything else (never skip it).** Once the push is done, check the live paper, not your local copy:
+   1. Download the live file and validate it: `curl -s https://shannath.github.io/the-compounder/edition.json -o /tmp/live.json && node check.mjs /tmp/live.json`. It must show today's date and print OK. GitHub Pages can take a few minutes, so retry every minute for up to 10 minutes.
+   2. Open https://shannath.github.io/the-compounder/ with Playwright at a 390px phone width and at 1300px. Confirm there are no page errors, no sideways scrolling, and that the number of rendered sections (`section.sec`) is 12 and matches `edition.json`.
+   3. Go through this checklist and write each line in your summary with ✓ or ✗: Who raised (number of rounds), Markets desk, Explained, Business case study, Teardown, Hidden giant, VC desk, Not in India yet, Opportunities, Shut down, Just launched, Fun corner (5 clues and 5 quiz questions).
+   4. If anything is ✗, fix it (research, write, validate, push again) and repeat this check. Don't finish until every line is ✓.
+10. **Mirror to the artifact (optional).** If the claude-artifacts tools are available, also call `publish_files` on the artifact slug with `base_version` from `get_artifact`, sending `edition.json`, `editions/YYYY-MM-DD.json`, `editions/index.json` and `state.json`.
+11. **Finish** with a short summary: the lead headline, the teardown company, the checklist from step 9, which fallbacks you used and why, and the link https://shannath.github.io/the-compounder/.
 
 If the push fails, do not pretend to publish. Say plainly that the publish step could not run, and why.
 
@@ -54,8 +59,8 @@ If the push fails, do not pretend to publish. Say plainly that the publish step 
 - **Freshness:**
   - Who raised: rounds announced in the last 1–3 days (since the previous edition's research, at most 3 days back).
   - Explained: news from the last 7 days.
-  - Shut down: the last 14 days.
-  - Just launched: the last 7 days.
+  - Shut down: the last 30 days (archive post-mortem as a last resort, labelled as such).
+  - Just launched: the last 14 days.
   - Hidden giant, Not in India yet, Case study and Teardown are evergreen, but use the latest figures.
 - **No repeats.** Check `state.recent`. Don't rerun a topic from the last 30 days unless there is a material new development, and if there is, say what's new.
 - **Don't copy other newsletters' curation.** In particular, don't take story picks from holydamn.in. Find stories yourself.
@@ -64,11 +69,15 @@ If the push fails, do not pretend to publish. Say plainly that the publish step 
 
 ## 3. Sections, in order
 
-Each section is an object in `sections`, and its `key` must match exactly. The sections are listed here in page order, and the edition should follow that order. **Required every day (an edition without all of these is not finished, and the validator fails it):** who-raised, markets, explained, case-study, teardown, hidden-giant, vc-desk, not-in-india-yet and fun-corner.
+Each section is an object in `sections`, and its `key` must match exactly. The sections are listed here in page order, and the edition should follow that order. **All 12 sections are required every day, in this order:** who-raised, markets, explained, case-study, teardown, hidden-giant, vc-desk, not-in-india-yet, opportunities, shut-down, just-launched and fun-corner. An edition missing any of them is not finished: the validator fails it, and you must not publish it. Keep researching until every section is filled with verified material.
 - **case-study, hidden-giant and not-in-india-yet are evergreen.** They never depend on today's news, so "couldn't find material" is not a reason to drop them. Take the first candidate in that section's queue in `state.json` (`caseStudyQueue`, `hiddenGiantQueue`, `notInIndiaQueue`). If it doesn't fit (it already operates in India, it isn't little-known, it doesn't make serious money, or reliable figures are missing), skip to the next one and leave the skipped candidate in place. After running one, remove it from the queue. When a queue drops below 5, add 10 well-researched candidates to it.
 - **vc-desk** can always be filled: an investor letter or essay, a fund close, a big secondary or block-deal exit, or a portfolio markdown from the last 7–14 days.
-- **Optional:** opportunities (only when an idea passes 3e, but make a real attempt every day), shut-down and just-launched.
+- **opportunities, shut-down and just-launched are required too.** Use the fallbacks below when the news is thin, and label them honestly; never invent material to fill a gap.
 - **Budget the research by section.** Run a separate batch of searches for each required section, and don't write anything until every required section has its material. A full edition usually needs 40 or more searches.
+- **Fallbacks for the news-dependent sections:**
+  - **opportunities:** work through at least three candidate ideas from the last 7 days' news against the 3e test and run the best one that passes. If none from this week passes, take an idea from an older news trigger in the last 30 days that does, and say when the trigger happened.
+  - **shut-down:** look back 30 days, and count wind-downs, insolvency filings, startups that stopped operations or sold for parts, and products a startup shut. If there is truly nothing in 30 days, run a post-mortem of a well-documented Indian startup shutdown from the past (dek starts “From the archive:”), and don't repeat one from `recent`.
+  - **just-launched:** look back 14 days, including global products newly available in India and notable launches by listed companies. Each needs what it does, the price (or “free”), availability and an official link.
 
 | key | name | what goes in it |
 |---|---|---|
@@ -80,9 +89,9 @@ Each section is an object in `sections`, and its `key` must match exactly. The s
 | hidden-giant | Hidden giant | 1 Indian company from `hiddenGiantQueue` that most people haven't heard of and that makes serious money. Use the latest annual figures and explain why it's hard to copy. Required. |
 | vc-desk | VC desk | 1 item: an investor essay, letter, fund raise, portfolio move or exit, summarised and linked. Required. |
 | not-in-india-yet | Not in India yet | 1 business from `notInIndiaQueue` that is big abroad and absent in India, with its economics and why it isn't here (rules, habits, costs). Required. |
-| opportunities | Opportunities | 1 business idea hiding in this week's news that passes the test in 3e. Leave the section out on days when no idea does. |
-| shut-down | Shut down | 1–2 startups that closed or are winding down, and why. |
-| just-launched | Just launched | 1–3 new Indian products or apps, or global ones newly in India, with what each does, the price, the availability and a link. |
+| opportunities | Opportunities | 1 business idea hiding in recent news that passes the test in 3e. Required (see the fallback above). |
+| shut-down | Shut down | 1–2 startups that closed or are winding down, and why. Required (see the fallback above). |
+| just-launched | Just launched | 1–3 new Indian products or apps, or global ones newly in India, with what each does, the price, the availability and a link.. Required (see the fallback above). |
 | fun-corner | Fun corner | The games (see 3c). |
 
 **Lead story.** Set `lead` to the id of the day's strongest story from any section except markets, teardown and fun corner. It appears at the top with its `stat` as the picture. Set `alsoIn` to 4–6 other ids for the "Also in this issue" row. The teardown id and one markets story id should almost always be among them.
@@ -148,7 +157,7 @@ The Opportunities idea is the section most likely to be lazy, so reason it throu
 5. **Rough economics with sources:** what one customer would pay, what it costs to serve, and how you'd reach them. Mark your own sums.
 6. **The strongest objection,** and an honest view on whether it kills the idea.
 
-If no idea from this week's news passes, leave the section out. Never invent a pain to fit a headline.
+If no idea from this week's news passes, use the 30-day fallback in section 3. Never invent a pain to fit a headline.
 
 ---
 
@@ -224,7 +233,9 @@ for(const s of E.sections){const k=keys.indexOf(s.key);need(k>=0,'bad key '+s.ke
  if(s.key==='markets'){need(s.strip&&s.strip.length>=4,'strip');need(s.stories&&s.stories.length>=1,'mkt stories');}
  if(s.key==='fun-corner'){need(s.guess&&s.guess.clues.length===5,'5 clues');need(s.quiz&&s.quiz.length===5,'5 quiz');for(const q of s.quiz||[]){need(q.o.length===4&&q.a>=0&&q.a<4,'quiz opts');need(!q.ref||ids.has(q.ref),'quiz ref '+q.ref)}}
 }
-for(const k of ['who-raised','markets','explained','case-study','teardown','hidden-giant','vc-desk','not-in-india-yet','fun-corner'])need(E.sections.some(s=>s.key===k),'missing required section '+k);
+for(const k of keys)need(E.sections.some(s=>s.key===k),'missing required section '+k);
+const cnt=k=>{const s=E.sections.find(x=>x.key===k);return s?[...(s.items||[]),...(s.stories||[]),...(s.item?[s.item]:[])].length:0};
+need(cnt('who-raised')>=3,'who-raised needs at least 3 rounds');need(cnt('explained')>=2,'explained needs at least 2 stories');for(const k of ['case-study','hidden-giant','vc-desk','not-in-india-yet','opportunities','shut-down','just-launched'])need(cnt(k)>=1,k+' is empty');
 need(ids.has(E.lead),'lead id');for(const a of E.alsoIn||[])need(ids.has(a),'alsoIn '+a);
 console.log(err.length?'ERRORS:\n'+err.join('\n'):'OK: '+ids.size+' stories');process.exit(err.length?1:0);
 ```
