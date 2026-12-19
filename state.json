@@ -208,7 +208,15 @@
     "mkt-psu-fdi",
     "mkt-pharma-trade",
     "carlsberg-ipo",
-    "nykaa"
+    "nykaa",
+    "wpi-cpi",
+    "jio-2016",
+    "bkt",
+    "mettle-capital",
+    "cintas",
+    "loan-rate-data",
+    "flash",
+    "sleepy-owl-sparkling"
    ],
    "topics": [
     "Prozo ₹330 cr Series C L Catterton",
@@ -218,12 +226,19 @@
     "PSU bank FDI cap 20% to 49% bill, PSU bank rally 18 Dec",
     "Pharma rally on India-US trade deal 18 Dec; Atomberg listing",
     "Carlsberg India IPO all OFS",
-    "Nykaa teardown"
+    "Nykaa teardown",
+    "WPI 11.92% vs CPI 6.17% gap and margins",
+    "Case study: Jio's 2016 launch",
+    "Hidden giant: Balkrishna Industries (BKT)",
+    "Mettle Capital $335M debut fund",
+    "Not in India yet: Cintas",
+    "Opportunity: lender pricing benchmark from RBI rate disclosures",
+    "Flash (Ranjith Boyanapalli) shut down",
+    "Sleepy Owl Sparkling Coffee launch"
    ]
   }
  ],
  "caseStudyQueue": [
-  "Jio's 2016 launch: free calls and data",
   "Kingfisher Airlines' collapse",
   "Byju's: from a $22 billion valuation to insolvency",
   "Nirma against HUL's Wheel",
@@ -245,7 +260,6 @@
   "Paper Boat and the packaged-drinks shelf"
  ],
  "hiddenGiantQueue": [
-  "Balkrishna Industries (BKT off-highway tyres)",
   "Amber Enterprises (makes air conditioners for other brands)",
   "Shaily Engineering Plastics",
   "Gravita India (lead recycling)",
@@ -267,7 +281,6 @@
   "Thermax"
  ],
  "notInIndiaQueue": [
-  "Cintas (uniform rental)",
   "Copart (online salvage-car auctions)",
   "Service Corporation International (funeral homes)",
   "Public Storage (self-storage)",
