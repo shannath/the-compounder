@@ -1,7 +1,7 @@
 {
  "lastEdition": {
-  "no": 4,
-  "date": "2026-12-19"
+  "no": 5,
+  "date": "2026-12-20"
  },
  "lastMarketSession": "2026-12-18",
  "teardownDone": [
@@ -20,10 +20,13 @@
   {
    "company": "Nykaa (FSN E-Commerce)",
    "date": "2026-12-19"
+  },
+  {
+   "company": "Titan (Tanishq)",
+   "date": "2026-12-20"
   }
  ],
  "teardownQueue": [
-  "Titan (Tanishq)",
   "Asian Paints",
   "Zepto",
   "Bajaj Finance",
@@ -77,6 +80,10 @@
   {
    "answer": "Amul",
    "date": "2026-12-19"
+  },
+  {
+   "answer": "MRF",
+   "date": "2026-12-20"
   }
  ],
  "recent": [
@@ -236,10 +243,52 @@
     "Flash (Ranjith Boyanapalli) shut down",
     "Sleepy Owl Sparkling Coffee launch"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "ids": [
+    "sugar-fit",
+    "wealthq",
+    "plutas-ai",
+    "spacerelays",
+    "mkt-pharma-it-split",
+    "mkt-fii-week",
+    "hormuz-oil-bill",
+    "whatsapp-ai-block",
+    "liquidity-crunch",
+    "kingfisher",
+    "titan",
+    "amber",
+    "blume-fund-v",
+    "copart",
+    "rcm-self-invoice",
+    "instamart-ten-cities",
+    "apple-self-repair-india",
+    "phonepe-credit-score-pro"
+   ],
+   "topics": [
+    "Sugar.fit $17M Series B Bertelsmann",
+    "WealthQ ₹22 cr seed Chiratae",
+    "Plutas.ai ₹12.5 cr seed Next Bharat Ventures parametric climate insurance",
+    "SpaceRelays ₹8.58 cr pre-seed Campus Fund satellite lasers",
+    "Week in review to 18 Dec: pharma +4.9% vs IT −4.4%, Jefferies IT underweight",
+    "FII bought 5 of 5 sessions ₹10,390 cr week to 18 Dec",
+    "Crude import bill +$38bn Hormuz rerouting, 94% of FY26 bill",
+    "WhatsApp third-party AI block, MeitY summons Meta, UK CMA interim order",
+    "Liquidity deficit ₹2.85 lakh cr advance tax 16 Dec",
+    "Case study: Kingfisher Airlines collapse and Mallya recoveries",
+    "Titan teardown",
+    "Hidden giant: Amber Enterprises",
+    "Blume Fund V ₹2,400 cr close",
+    "Not in India yet: Copart (exited India 2018)",
+    "Opportunity: RCM self-invoice e-invoicing tool, 1 Jan 2027",
+    "Instamart exits 10 smaller cities",
+    "Apple Self Service Repair India via Servify",
+    "PhonePe Credit Score Pro ₹99/month"
+   ]
   }
  ],
  "caseStudyQueue": [
-  "Kingfisher Airlines' collapse",
   "Byju's: from a $22 billion valuation to insolvency",
   "Nirma against HUL's Wheel",
   "Royal Enfield's revival under Siddhartha Lal",
@@ -260,7 +309,6 @@
   "Paper Boat and the packaged-drinks shelf"
  ],
  "hiddenGiantQueue": [
-  "Amber Enterprises (makes air conditioners for other brands)",
   "Shaily Engineering Plastics",
   "Gravita India (lead recycling)",
   "Tega Industries (mining consumables)",
@@ -281,7 +329,6 @@
   "Thermax"
  ],
  "notInIndiaQueue": [
-  "Copart (online salvage-car auctions)",
   "Service Corporation International (funeral homes)",
   "Public Storage (self-storage)",
   "Rollins (Orkin pest control)",
