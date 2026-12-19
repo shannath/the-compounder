@@ -9,7 +9,7 @@ The standard is high-quality curation: every story should teach the reader somet
 - **The swap test:** if a sentence still works after you swap in another company's name, delete it or make it specific.
 - **No cliché breakdowns.** Don't pad with balanced "on one hand, on the other" filler or a "why it might work / why it might fail" pair of platitudes. Say the one real reason it could work and the one real risk, each tied to a fact.
 - **Banned:** "game-changer", "disrupt", "revolutionise", "in today's fast-paced world", "it remains to be seen", "only time will tell", "a testament to", "landscape", "ecosystem" as filler, "unlock", "leverage" as a verb, rhetorical questions, lists of three adjectives, and closing summaries that repeat the story.
-- **When in doubt, leave it out.** A section with one excellent item beats one with three average ones. Dropping a section is fine; filling it with weak material is not.
+- **When in doubt, leave it out, for news items.** A news section with one excellent item beats one with three average ones, so drop weak stories. This does not apply to whole required sections (see section 3): the evergreen ones never depend on the day's news, so there is always a strong company to write about.
 
 ---
 
@@ -64,18 +64,22 @@ If the push fails, do not pretend to publish. Say plainly that the publish step 
 
 ## 3. Sections, in order
 
-Each section is an object in `sections`, and its `key` must match exactly. The sections are listed here in page order, and the edition should follow that order. Leave out any section that has nothing verified that day.
+Each section is an object in `sections`, and its `key` must match exactly. The sections are listed here in page order, and the edition should follow that order. **Required every day (an edition without all of these is not finished, and the validator fails it):** who-raised, markets, explained, case-study, teardown, hidden-giant, vc-desk, not-in-india-yet and fun-corner.
+- **case-study, hidden-giant and not-in-india-yet are evergreen.** They never depend on today's news, so "couldn't find material" is not a reason to drop them. Take the first candidate in that section's queue in `state.json` (`caseStudyQueue`, `hiddenGiantQueue`, `notInIndiaQueue`). If it doesn't fit (it already operates in India, it isn't little-known, it doesn't make serious money, or reliable figures are missing), skip to the next one and leave the skipped candidate in place. After running one, remove it from the queue. When a queue drops below 5, add 10 well-researched candidates to it.
+- **vc-desk** can always be filled: an investor letter or essay, a fund close, a big secondary or block-deal exit, or a portfolio markdown from the last 7–14 days.
+- **Optional:** opportunities (only when an idea passes 3e, but make a real attempt every day), shut-down and just-launched.
+- **Budget the research by section.** Run a separate batch of searches for each required section, and don't write anything until every required section has its material. A full edition usually needs 40 or more searches.
 
 | key | name | what goes in it |
 |---|---|---|
 | who-raised | Who raised | **Every good Indian startup round from the last 1–3 days**, usually 4–8, ordered by how much they matter (see 3d). Say what the company actually does, the amount, who invested and the one fact that makes the round interesting. Use `extra` for a "Who puts in what" list where investors are named. Flag the valuation as "reported" when it isn't disclosed. |
 | markets | Markets desk | Covers the most recent trading session (see 3a). |
 | explained | Explained | 2–3 stories: business news plus the hidden reason behind it. Each needs a surprising number in its `stat`. |
-| case-study | Business case study | 1 company story: how it won, or where it went wrong. 5–7 paragraphs, ending with "We think…". |
+| case-study | Business case study | 1 company story from `caseStudyQueue`: how it won, or where it went wrong. 5–7 paragraphs, ending with "We think…". Required. |
 | teardown | Business model teardown | 1 company, the next one in `teardownQueue` (see 3b). |
-| hidden-giant | Hidden giant | 1 Indian company most people haven't heard of that makes serious money. Use the latest annual figures and explain why it's hard to copy. |
-| vc-desk | VC desk | 1 item: an investor essay, letter, fund raise, portfolio move or exit, summarised and linked. |
-| not-in-india-yet | Not in India yet | 1 business that is big abroad and absent in India, with its economics and why it isn't here (rules, habits, costs). |
+| hidden-giant | Hidden giant | 1 Indian company from `hiddenGiantQueue` that most people haven't heard of and that makes serious money. Use the latest annual figures and explain why it's hard to copy. Required. |
+| vc-desk | VC desk | 1 item: an investor essay, letter, fund raise, portfolio move or exit, summarised and linked. Required. |
+| not-in-india-yet | Not in India yet | 1 business from `notInIndiaQueue` that is big abroad and absent in India, with its economics and why it isn't here (rules, habits, costs). Required. |
 | opportunities | Opportunities | 1 business idea hiding in this week's news that passes the test in 3e. Leave the section out on days when no idea does. |
 | shut-down | Shut down | 1–2 startups that closed or are winding down, and why. |
 | just-launched | Just launched | 1–3 new Indian products or apps, or global ones newly in India, with what each does, the price, the availability and a link. |
@@ -220,6 +224,7 @@ for(const s of E.sections){const k=keys.indexOf(s.key);need(k>=0,'bad key '+s.ke
  if(s.key==='markets'){need(s.strip&&s.strip.length>=4,'strip');need(s.stories&&s.stories.length>=1,'mkt stories');}
  if(s.key==='fun-corner'){need(s.guess&&s.guess.clues.length===5,'5 clues');need(s.quiz&&s.quiz.length===5,'5 quiz');for(const q of s.quiz||[]){need(q.o.length===4&&q.a>=0&&q.a<4,'quiz opts');need(!q.ref||ids.has(q.ref),'quiz ref '+q.ref)}}
 }
+for(const k of ['who-raised','markets','explained','case-study','teardown','hidden-giant','vc-desk','not-in-india-yet','fun-corner'])need(E.sections.some(s=>s.key===k),'missing required section '+k);
 need(ids.has(E.lead),'lead id');for(const a of E.alsoIn||[])need(ids.has(a),'alsoIn '+a);
 console.log(err.length?'ERRORS:\n'+err.join('\n'):'OK: '+ids.size+' stories');process.exit(err.length?1:0);
 ```
