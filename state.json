@@ -1,7 +1,7 @@
 {
  "lastEdition": {
-  "no": 5,
-  "date": "2026-12-20"
+  "no": 6,
+  "date": "2026-12-21"
  },
  "lastMarketSession": "2026-12-18",
  "teardownDone": [
@@ -24,10 +24,13 @@
   {
    "company": "Titan (Tanishq)",
    "date": "2026-12-20"
+  },
+  {
+   "company": "Asian Paints",
+   "date": "2026-12-21"
   }
  ],
  "teardownQueue": [
-  "Asian Paints",
   "Zepto",
   "Bajaj Finance",
   "Swiggy",
@@ -84,6 +87,10 @@
   {
    "answer": "MRF",
    "date": "2026-12-20"
+  },
+  {
+   "answer": "Wipro",
+   "date": "2026-12-21"
   }
  ],
  "recent": [
@@ -286,10 +293,48 @@
     "Apple Self Service Repair India via Servify",
     "PhonePe Credit Score Pro ₹99/month"
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "ids": [
+    "tbx-series-c",
+    "creme-castle",
+    "vaani-ai",
+    "mkt-ipo-crush",
+    "mkt-holiday-week",
+    "acc-ambuja-merger",
+    "kwality-go-zero",
+    "byjus",
+    "asian-paints",
+    "shaily",
+    "elevation-paytm",
+    "sci-funerals",
+    "shared-dark-store",
+    "cedent-hike-insolvency",
+    "xev-9e-stiluxe",
+    "alexa-for-shopping-india"
+   ],
+   "topics": [
+    "TBX (TransBnk) $30M Series C Unbound (catch-up, 11 Dec)",
+    "Creme Castle $5M Series A Sharrp Ventures (catch-up)",
+    "Vaani AI $1M Bajaj Finance Finserv Intelligence (catch-up)",
+    "Week ahead 21–31 Dec: Sagar Defence ₹3,409 cr IPO, listings",
+    "Christmas holiday week, Nifty monthly expiry 29 Dec",
+    "ACC and Orient merge into Ambuja, NCLT 17–18 Dec, ₹27,500 cr related-party trades",
+    "Kwality Wall’s buys 63.67% of Go Zero at ₹600 cr",
+    "Case study: Byju's $22bn to insolvency",
+    "Asian Paints teardown",
+    "Hidden giant: Shaily Engineering Plastics (GLP-1 pens)",
+    "Elevation sells ₹2,000 cr of Paytm 9 Dec",
+    "Not in India yet: Service Corporation International (funerals)",
+    "Opportunity: shared dark store for rival quick-commerce apps in small cities",
+    "Cedent (Hike, Rush gaming) insolvency NCLT 14 Dec",
+    "Mahindra XEV 9e Stiluxe battery rental",
+    "Amazon Alexa for Shopping India price history"
+   ]
   }
  ],
  "caseStudyQueue": [
-  "Byju's: from a $22 billion valuation to insolvency",
   "Nirma against HUL's Wheel",
   "Royal Enfield's revival under Siddhartha Lal",
   "Café Coffee Day after V.G. Siddhartha",
@@ -309,7 +354,6 @@
   "Paper Boat and the packaged-drinks shelf"
  ],
  "hiddenGiantQueue": [
-  "Shaily Engineering Plastics",
   "Gravita India (lead recycling)",
   "Tega Industries (mining consumables)",
   "Elgi Equipments (air compressors)",
@@ -329,7 +373,6 @@
   "Thermax"
  ],
  "notInIndiaQueue": [
-  "Service Corporation International (funeral homes)",
   "Public Storage (self-storage)",
   "Rollins (Orkin pest control)",
   "Waste Management (US rubbish collection)",

@@ -1,0 +1,1638 @@
+{
+ "no": 6,
+ "date": "2026-12-21",
+ "dateLabel": "Monday 21 December 2026",
+ "lead": "acc-ambuja-merger",
+ "alsoIn": [
+  "asian-paints",
+  "mkt-ipo-crush",
+  "shaily",
+  "elevation-paytm",
+  "byjus",
+  "kwality-go-zero"
+ ],
+ "sections": [
+  {
+   "key": "who-raised",
+   "name": "Who raised",
+   "blurb": "Startups that just raised money, and what they actually do.",
+   "items": [
+    {
+     "id": "tbx-series-c",
+     "amount": "$30 million",
+     "title": "TBX raises $30 million, more than its first two rounds combined, on revenue of about ₹80 crore and a profit of ₹34 lakh",
+     "dek": "Catch-up from last week: no new rounds were announced over the weekend that we could find. TBX, the old TransBnk, sells banking plumbing to companies and closed a Series C led by Unbound on 11 December. The round is about ₹277 crore.",
+     "stat": {
+      "v": "3.5x",
+      "l": "new money as a multiple of TBX’s FY26 operating income of ₹79.58 crore (our sum)"
+     },
+     "cos": [
+      {
+       "n": "TBX (Tracxn)",
+       "u": "https://tracxn.com/d/companies/tbx/__DwR6e0W8x7kHc5VslzhvmvOMPcszsemCg8CvP7uWAwY",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "A note on the window first. We swept Entrackr, Inc42, YourStory and the daily roundups for rounds announced from 19 to 21 December and found none that we hadn’t already run; Entrackr’s weekly report for 14–19 December lists 28 deals, and we covered all but a handful. So today’s Who raised is a catch-up on three rounds from 11–16 December that we missed. TBX is the biggest.",
+      "TBX, which called itself TransBnk until a rebrand in June 2026, builds the software that sits between a company’s finance team and its banks: escrow and collection accounts, payment rails, and since this year B2B bill payments routed through NPCI’s Bharat Connect for Business. It says it has more than 200 clients. Unbound led the $30 million Series C, about ₹277 crore, with existing investors Arkam Ventures, Bessemer Venture Partners, Fundamentum and GMO Venture Partners joining (Entrackr first reported the round; Inc42 and YourStory).",
+      "The numbers are small next to the cheque. Venture Intelligence reports operating income of about ₹79.58 crore for FY26 and a profit after tax of about ₹0.34 crore; Tracxn puts FY26 revenue in the ₹50–100 crore band, which agrees. Before this, TBX had raised a $4 million Series A and a $25 million Series B led by Bessemer in August 2025, so the Series C alone is larger than both earlier rounds put together (our sum: 4 + 25 = 29). One outlet says total funding is now about $60 million, which fits that arithmetic.",
+      "The money is for trade finance and commercial cards, AI tools for corporate treasurers, and offices in the Middle East and the US. Our reading: a company that only just breaks even is raising 3.5 times its annual revenue to go abroad, so the bet is that the escrow-and-collections product travels. Indian corporate banking runs on bank-specific integrations; the test is whether Gulf and US banks need the same middle layer, or already buy it from Fiserv-type vendors that Tracxn lists as competitors."
+     ],
+     "extra": {
+      "title": "Who puts in what",
+      "items": [
+       "Unbound: led the round",
+       "Arkam Ventures: existing investor",
+       "Bessemer Venture Partners: existing investor, led the 2025 Series B",
+       "Fundamentum Partnership: existing investor",
+       "GMO Venture Partners: existing investor"
+      ],
+      "note": "Individual cheque sizes were not disclosed."
+     },
+     "sources": [
+      {
+       "t": "Entrackr (first reported the round, 11 December)",
+       "u": "https://entrackr.com/news/tbx-formerly-transbnk-raises-30-mn-in-series-c-round-12897855"
+      },
+      {
+       "t": "Inc42 (investors, use of funds)",
+       "u": "https://inc42.com/buzz/banking-infrastructure-startup-tbx-raises-30-mn-to-expand-into-middle-east-us/"
+      },
+      {
+       "t": "YourStory (round)",
+       "u": "https://yourstory.com/2026/12/fintech-startup-tbx-raises-30m-in-series-c-round-led-by-unbound"
+      },
+      {
+       "t": "Venture Intelligence (FY26 operating income and profit)",
+       "u": "https://news.ventureintelligence.com/private-equity/corporate-banking-infra-co.-tbx-raises-$30-m-in-series-c-led-by-unbound"
+      },
+      {
+       "t": "CXOToday (2025 Series B of $25 million led by Bessemer)",
+       "u": "https://cxotoday.com/press-release/banking-infrastructure-platform-transbnk-raises-25-million-in-a-series-b-round-led-by-bessemer-venture-partners/"
+      },
+      {
+       "t": "IBS Intelligence (rebrand to TBX, products)",
+       "u": "https://ibsintelligence.com/ibsi-news/transbnk-rebrands-as-tbx-to-expand-corporate-banking-platform/"
+      },
+      {
+       "t": "Entrackr weekly report, 14–19 December (the week’s deals)",
+       "u": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+      },
+      {
+       "t": "“3.5x” (₹277 crore ÷ ₹79.58 crore) and the $29 million total are our sums. We could not confirm TBX’s official homepage from search results, so the link is its Tracxn page."
+      }
+     ]
+    },
+    {
+     "id": "creme-castle",
+     "amount": "$5 million",
+     "title": "Creme Castle, a Greater Noida home bakery, raises $5 million after its monthly revenue grew tenfold since April 2024",
+     "dek": "The dessert brand sells cakes from 45 delivery-only dark stores in six markets. Sharrp Ventures led the Series A, about ₹45 crore, announced 14–15 December.",
+     "stat": {
+      "v": "10x",
+      "l": "growth in monthly revenue since its seed round in April 2024, by the company’s account"
+     },
+     "cos": [
+      {
+       "n": "Creme Castle",
+       "u": "https://www.cremecastle.in/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Creme Castle sells celebration cakes and desserts for delivery, baked in a regional central kitchen and dispatched from 45 dark stores (small delivery-only outlets) across six markets. It began as Veena Mittal’s home bakery in Greater Noida; her son Pranjay joined in 2018. Sharrp Ventures led a $5 million Series A, about ₹45 crore by Entrackr’s conversion, with AYRA Ventures, Daksham Growth Ventures and existing investor V3 Ventures (Business Standard, YourStory). V3, the Verlinvest-backed fund run by Arjun Vaidya, led its ₹7 crore seed round in April 2024; the Series A is about six times that (our sum).",
+      "The angle is the shape of the cake business. Sharrp’s Divya Gupta puts India’s cakes and pastries market at ₹12,000 crore and says it is still mostly local bakeries, an investor’s figure we couldn’t check independently. The money goes to entering Bengaluru, opening the first walk-in outlets in Delhi-NCR, and selling more through quick-commerce apps. Our reading: a cake is the hardest item a dark store carries, chilled, fragile and ordered for a fixed hour, so a brand that already runs 45 of them has solved the part Theobroma and Bakingo also compete on, and the walk-in stores are the new and untested piece."
+     ],
+     "extra": {
+      "title": "Who puts in what",
+      "items": [
+       "Sharrp Ventures: led",
+       "AYRA Ventures",
+       "Daksham Growth Ventures",
+       "V3 Ventures: existing investor, led the 2024 seed"
+      ],
+      "note": "Cheque sizes not disclosed. Entrackr converts the round to about ₹45 crore, Inc42 to about ₹46 crore."
+     },
+     "sources": [
+      {
+       "t": "Business Standard (round, expansion plans)",
+       "u": "https://www.business-standard.com/companies/start-ups/dessert-brand-creme-castle-raises-5-million-to-expand-beyond-north-india-126121401271_1.html"
+      },
+      {
+       "t": "YourStory (investors)",
+       "u": "https://yourstory.com/2026/12/dessert-brand-creme-castle-raises-5-million-in-series-a-led-by-sharrp-ventures"
+      },
+      {
+       "t": "Entrackr (round, rupee conversion)",
+       "u": "https://entrackr.com/snippets/sharrp-ventures-leads-5-mn-series-a-round-in-dessert-brand-creme-castle-12909512"
+      },
+      {
+       "t": "Business Review Live (10x monthly revenue growth since 2024)",
+       "u": "https://businessreviewlive.com/dessert-brand-creme-castle-raises-5-million-in-series-a-led-by-sharrp-ventures-records-10x-monthly-revenue-growth-since-2024/"
+      },
+      {
+       "t": "Loox review page naming the cremecastle.in store (homepage confirmation)",
+       "u": "https://loox.io/s/VylxeZE1LD"
+      },
+      {
+       "t": "“About six times” the seed (₹45 crore ÷ ₹7 crore) is our sum."
+      }
+     ]
+    },
+    {
+     "id": "vaani-ai",
+     "amount": "$1 million",
+     "title": "Bajaj Finance puts $1 million into Vaani AI, its second cheque to an Indian AI model-builder in two weeks",
+     "dek": "The lender invested through Finserv Intelligence, the Bajaj group’s research arm, which also joined Soket AI’s $27 million seed on 1 December. Vaani builds speech models for Indian languages.",
+     "stat": {
+      "v": "2.5x",
+      "l": "this cheque against Vaani’s entire $400,000 pre-seed round (our sum)"
+     },
+     "cos": [
+      {
+       "n": "Vaani AI Research",
+       "u": "https://www.vaaniresearch.com/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Vaani AI Research, a Bengaluru company, is building its own speech models and real-time voice infrastructure so that businesses can run voice agents in Indian languages; it describes itself as wanting to be the “Stripe for voice”. Bajaj Finance invested $1 million through Finserv Intelligence, the Bajaj Finserv group’s applied-research initiative, announced on 14 December (Business Standard). The valuation and stake were not disclosed. Its only earlier funding we found is a $400,000 pre-seed led by Venture Catalysts (Entrackr).",
+      "Why a lender writes this cheque: Bajaj Finance has said it wants AI across customer acquisition, engagement and servicing, and one outlet reports pilots of voice loan applications and repayment reminders for small-business borrowers, which we couldn’t confirm elsewhere. The pattern is the story. On 1 December the same Finserv Intelligence arm joined the $27 million seed round of Soket AI, which the government’s IndiaAI Mission led (YourStory). Our reading: Bajaj is buying early access to Indian-built models in small cheques rather than waiting to license them, and a lender with tens of millions of borrowers is the customer a voice-AI startup most wants to sign."
+     ],
+     "extra": {
+      "title": "Who puts in what",
+      "items": [
+       "Bajaj Finance, through Finserv Intelligence: $1 million"
+      ],
+      "note": "Earlier: $400,000 pre-seed led by Venture Catalysts."
+     },
+     "sources": [
+      {
+       "t": "Business Standard (investment, 14 December)",
+       "u": "https://www.business-standard.com/companies/news/bajaj-finance-invests-1-mn-in-vaani-ai-to-scale-multilingual-voice-tech-126121401136_1.html"
+      },
+      {
+       "t": "CIOL (Finserv Intelligence route, CEO quote, pilots)",
+       "u": "https://www.ciol.com/news/bajaj-finance-invests-1-million-in-voice-ai-startup-vaani-12917813"
+      },
+      {
+       "t": "Entrackr (earlier $400,000 pre-seed)",
+       "u": "https://entrackr.com/snippets/vaani-ai-research-raises-400k-pre-seed-round-led-by-venture-catalysts-10512994"
+      },
+      {
+       "t": "YourStory (Soket AI $27 million seed with Finserv Intelligence)",
+       "u": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission"
+      },
+      {
+       "t": "AI Market Watch (company profile listing vaaniresearch.com)",
+       "u": "https://www.ai-market-watch.com/company/vaani-research-labs"
+      },
+      {
+       "t": "“2.5x” ($1 million ÷ $400,000) is our sum."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "markets",
+   "name": "Markets desk",
+   "blurb": "The week ahead on Dalal Street: what is coming, and why it matters.",
+   "session": "The week ahead",
+   "headline": "A four-day week with a ₹3,409 crore defence IPO, six listings and US inflation data, and Christmas falls on the one day it cannot move an expiry",
+   "dek": "Markets are shut on Friday 25 December. Sagar Defence Engineering opens on Tuesday, eight other issues close or list by Thursday, and the Nifty’s monthly expiry stays on Tuesday 29 December.",
+   "strip": [
+    {
+     "n": "Nifty 50 (Fri close)",
+     "v": "25,728.55",
+     "c": 0.27
+    },
+    {
+     "n": "Sensex (Fri close)",
+     "v": "83,654.40",
+     "c": 0.08
+    },
+    {
+     "n": "Nifty Midcap 100 (Fri)",
+     "v": "",
+     "c": 0.57
+    },
+    {
+     "n": "Nifty Smallcap 100 (Fri)",
+     "v": "",
+     "c": 0.83
+    },
+    {
+     "n": "Foreign investors (cash, Fri, provisional)",
+     "v": "+₹4,126 cr",
+     "flow": 1
+    },
+    {
+     "n": "Indian institutions (cash, Fri, provisional)",
+     "v": "−₹151 cr",
+     "flow": -1
+    },
+    {
+     "n": "Nifty Bank (Fri close)",
+     "v": "63,909.60"
+    },
+    {
+     "n": "USD/INR (Fri close)",
+     "v": "92.35"
+    }
+   ],
+   "sectors": [
+    {
+     "n": "PSU Bank",
+     "c": 3.13
+    },
+    {
+     "n": "Pharma",
+     "c": 1.48
+    },
+    {
+     "n": "IT",
+     "c": 1.35
+    },
+    {
+     "n": "FMCG",
+     "c": 0.45
+    },
+    {
+     "n": "Metal",
+     "c": 0.41
+    },
+    {
+     "n": "Auto",
+     "c": -0.14
+    },
+    {
+     "n": "Private Bank",
+     "c": -0.46
+    },
+    {
+     "n": "Realty",
+     "c": -1.84
+    }
+   ],
+   "sectorNote": "Sector changes are for Friday 18 December, the last session, from Kotak Neo’s closing bell and Zeebiz (the two differ on Metal: 0.41% and 0.46%). Index closes from Kotak Neo; the Nifty Bank close is Navia’s weekly figure, and we couldn’t confirm its one-day change. FII and DII figures are NSE provisional data as carried by Arthneeti, Quantsapp and Kotak Neo; NSE’s own report page shows a second set for the same date (FII +₹3,316.08 crore, DII −₹311.00 crore), and we couldn’t confirm which is final. The rupee close is PTI’s provisional figure.",
+   "stories": [
+    {
+     "id": "mkt-ipo-crush",
+     "title": "Two-thirds of Sagar Defence’s ₹3,409 crore IPO goes to selling shareholders, and it opens in a week when eight other issues close or list",
+     "dek": "Sagar Defence Engineering opens on Tuesday at ₹93–98 a share. ₹2,209.50 crore of the issue is an offer for sale, about 65% of it (our arithmetic).",
+     "stat": {
+      "v": "65%",
+      "l": "Share of Sagar Defence’s ₹3,409.29 crore IPO that is an offer for sale (our arithmetic: 2,209.50 ÷ 3,409.29)"
+     },
+     "body": [
+      "The biggest issue of the holiday week is Sagar Defence Engineering, which opens on Tuesday 22 December and closes on Thursday 24 December at a price band of ₹93–98. The issue is about ₹3,409.29 crore: a fresh issue of ₹1,199.79 crore and an offer for sale (existing shareholders selling, with the money going to them, not the company) of ₹2,209.50 crore. Allotment is slated for 28 December and listing for 30 December. One lot of 153 shares costs ₹14,994 at the top of the band. Kotak Neo’s preview leads on 185% profit growth; we couldn’t confirm the underlying figures, so treat that as the company’s pitch until the prospectus numbers are checked.",
+      "Two smaller mainboard issues open the same day: Supreet Chemicals (₹400 crore, ₹134–142) and Krishna Buildspace (₹129–136). On the SME platform, Ecofuel Systems India (₹64.83 crore) and Neptune Holidays (₹33.18 crore) open on Monday 21 December and close on 23 December.",
+      "The pile-up is at the other end. Carlsberg India, Hotel Polo Towers, APPL Containers and Ujin Pharma close on Monday and are slated to list on Thursday 24 December; Anjali Labtech and NDR InvIT Trust close on Tuesday; Svatantra Microfin and Sillverton Industries list on Wednesday 23 December. That is six listings in a four-day week, plus refund money from oversubscribed books coming back to investors just as Sagar Defence’s book is open. We think the order matters: money released from Monday’s allotments can be re-bid into Sagar Defence before it closes on Thursday (our reading).",
+      "Investors will also be bidding with less information than usual. SEBI’s 16 December advisory told brokers and their agents not to publish grey-market premiums, the unofficial pre-listing prices that retail buyers used as a signal. This is the first big issue to open since. We have not used any GMP figure here."
+     ],
+     "sources": [
+      {
+       "t": "Kotak Neo (Sagar Defence opens 22 December at ₹93–98; profit-growth claim)",
+       "u": "https://www.kotakneo.com/news/ipos/sagar-defence-ipo-opens-on-22-december-at-93-98-price-band-185-percent-profit-growth-puts-defence-stock-in-focus/"
+      },
+      {
+       "t": "Chittorgarh (Sagar Defence issue size, fresh issue and OFS split, lot size, allotment and listing dates)",
+       "u": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/"
+      },
+      {
+       "t": "IPO Guru (Sagar Defence band and dates)",
+       "u": "https://www.ipoguru.in/news/sagar-defence-engineering-ipo-opens-price-band-93-98"
+      },
+      {
+       "t": "Outlook Money (Supreet Chemicals ₹400 crore; Ecofuel and Neptune Holidays sizes and dates)",
+       "u": "https://www.outlookmoney.com/invest/upcoming-ipos-this-week-sagar-defence-supreet-chemicals-and-krishna-buildspace-among-six-ipos-issue"
+      },
+      {
+       "t": "Chanakya Ni Pothi IPO tracker (Supreet and Krishna Buildspace price bands)",
+       "u": "https://chanakyanipothi.com/ipo-tracker/"
+      },
+      {
+       "t": "CNBC-TV18 via TradingView (closing and listing dates for the week)",
+       "u": "https://www.tradingview.com/news/cnbctv:0da0d8e15094b:0/"
+      },
+      {
+       "t": "ANI (SEBI advisory on IPO GMP, 16 December)",
+       "u": "https://www.aninews.in/news/business/sebi-issues-advisory-asking-regulated-entities-not-to-publish-or-promote-ipo-gmp20261216190339/"
+      },
+      {
+       "t": "The 65% OFS share and the ₹14,994 lot cost (153 × 98) are our arithmetic"
+      }
+     ]
+    },
+    {
+     "id": "mkt-holiday-week",
+     "title": "Christmas lands on a Friday, so the Nifty loses a trading day but no expiry: the December monthly contract still settles on Tuesday 29 December",
+     "dek": "Four sessions, a ₹1 lakh crore RBI cash injection on Monday, SEBI’s board on Tuesday and US growth and PCE inflation data during the week, with the Nifty 272 points short of 26,000.",
+     "stat": {
+      "v": "4",
+      "l": "Trading sessions this week; NSE is shut on Friday 25 December for Christmas"
+     },
+     "body": [
+      "NSE’s equity and derivatives segments are closed on Friday 25 December. Because Nifty options now expire on Tuesdays, the holiday does not move anything: the weekly contract expires on Tuesday 22 December and the December monthly contract on Tuesday 29 December, according to the brokers’ expiry calendars. The rule to remember is that when an expiry Tuesday is a holiday, the contract expires on the previous trading day, which is what happened in November. We couldn’t confirm the BSE Sensex expiry dates for the week from the same sources.",
+      "The domestic money story starts on Monday. The RBI is injecting ₹1 lakh crore through a 28-day repo auction on 21 December, after advance-tax payments drained bank cash last week. On Tuesday 22 December SEBI’s board meets and is expected to scrap the extra disclosure rules for foreign portfolio investors. Foreign investors bought ₹10,393 crore of Indian shares last week, so a looser regime lands on buyers who are already coming back.",
+      "Abroad, the US publishes third-quarter GDP, core PCE inflation (the Fed’s preferred price gauge) and weekly jobless claims. After this month’s Fed rate rise, analysts quoted by PTI say these readings will set expectations for further hikes in 2027. For Indian IT, which fell 4.4% last week, a firmer US economy helps demand but higher US rates hurt valuations, so the same data can cut both ways (our reading).",
+      "On levels, Enrich Money’s analysts quoted in the weekend previews say the Nifty needs to hold above 25,800 to improve the near-term picture, with 25,450 as the important level below. Friday’s close of 25,728.55 is 271.45 points below 26,000 (our arithmetic), the level the index failed to reclaim last week. Crude is the other swing factor: Brent rose 6.2% last week to $90.02 after tanker attacks near Hormuz, and the rupee ended Friday at 92.35 to the dollar."
+     ],
+     "sources": [
+      {
+       "t": "Dhan (F&O expiry dates, December 2026)",
+       "u": "https://dhan.co/blog/news/upcoming-f-and-o-expiry-dec-26/"
+      },
+      {
+       "t": "Ventura Securities (F&O expiry calendar, December 2026)",
+       "u": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+      },
+      {
+       "t": "Lapaas Voice (RBI ₹1 lakh crore 28-day repo auction on 21 December)",
+       "u": "https://lapaasvoice.com/rbi-to-inject-rs-1-lakh-crore-into-banks-through-28-day-repo-auction-on-december-21"
+      },
+      {
+       "t": "Business Today (SEBI board decision on FPI disclosures due 22 December)",
+       "u": "https://www.businesstoday.in/markets/story/sebi-may-ease-fpi-disclosure-norms-after-investor-pushback-decision-due-on-december-22-573157-2026-12-14"
+      },
+      {
+       "t": "Free Press Journal (holiday-shortened week: US GDP, core PCE, jobless claims; Enrich Money levels; FPI ₹10,393 crore)",
+       "u": "https://www.freepressjournal.in/business/stock-market-outlook-crude-oil-fii-flows-us-economic-data-to-drive-holiday-shortened-week"
+      },
+      {
+       "t": "NationPress (Fed hike, crude and PCE in focus)",
+       "u": "https://www.nationpress.com/business/fed-crude-pce-data-to-steer-markets-next-week"
+      },
+      {
+       "t": "Navia weekly roundup (Brent up 6.2% to $90.02)",
+       "u": "https://navia.co.in/blog/navia-weekly-roundup-dec-14-18-2026/"
+      },
+      {
+       "t": "PTI via Daily Pioneer (rupee close 92.35)",
+       "u": "https://dailypioneer.com/business/rupee-falls-8-paise-to-9235-against-us-dollar-for-third-straight-session"
+      },
+      {
+       "t": "The 271.45-point gap to 26,000 is our arithmetic"
+      }
+     ]
+    }
+   ],
+   "tidbits": [
+    {
+     "t": "Price rises from 1 January: Hyundai (up to ₹30,000, its second increase in two months after up to ₹8,000 on 1 December), Maruti Suzuki and Skoda (up to ₹30,000) and Tata (up to ₹35,000), all citing input costs. Auto stocks trade the week with that already announced.",
+     "s": {
+      "t": "Autocar India (every carmaker raising prices in January 2027)",
+      "u": "https://www.autocarindia.com/car-news/every-carmaker-that-announced-a-price-hike-for-january-2027-441626"
+     }
+    },
+    {
+     "t": "Dealers are wary of December: after a record November of 41,72,236 vehicles sold (up 21.23%), 18.06% of dealers in FADA’s survey expect sales to fall this month, citing the RBI’s rate rise to 6%.",
+     "s": {
+      "t": "Daily Jagran (FADA November retail data and December survey)",
+      "u": "https://www.thedailyjagran.com/business/news/record-41-lakh-vehicles-sold-in-november-but-heres-why-fada-is-worried-about-december-10338932"
+     }
+    },
+    {
+     "t": "Monday movers to watch: Ambuja Cements and ACC after the tribunal cleared the ACC merger on Friday (see Explained), and Kwality Wall’s after agreeing to buy 63.67% of Go Zero.",
+     "s": {
+      "t": "Billionaires.Africa (NCLT orders on 17 and 18 December)",
+      "u": "https://www.billionaires.africa/2026/12/19/indian-billionaire-gautam-adani-gets-approval-to-merge-two-cement-makers-into-ambuja/"
+     }
+    },
+    {
+     "t": "Coming up (to 31 December): Nifty monthly expiry on Tuesday 29 December; Sagar Defence lists on 30 December; the RBI’s Financial Stability Report, which came out on 30 December 2024 and 31 December 2025, is due by the same pattern, though no date has been announced.",
+     "s": {
+      "t": "RBI (Financial Stability Report release history)",
+      "u": "https://rbi.org.in/Scripts/FsReports.aspx"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "t": "Kotak Neo closing bell, 18 December 2026 (index and sector closes)",
+     "u": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
+    },
+    {
+     "t": "Zeebiz closing bell, 18 December",
+     "u": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-extend-recovery-for-2nd-day-psu-bank-index-jumps-3-pharma-gains-15-407325"
+    },
+    {
+     "t": "Arthneeti (18 December: Nifty 25,729, FII +₹4,126 crore)",
+     "u": "https://www.arthneeti.com/market-today/2026-12-18"
+    },
+    {
+     "t": "Quantsapp (18 December: FII +₹4,126 crore, DII −₹151 crore)",
+     "u": "https://www.quantsapp.com/fii-dii"
+    },
+    {
+     "t": "NSE FII/DII report page (shows a different set of figures for the same date)",
+     "u": "https://www.nseindia.in/reports/fii-dii"
+    },
+    {
+     "t": "Navia weekly roundup (Nifty Bank close 63,909.60)",
+     "u": "https://navia.co.in/blog/navia-weekly-roundup-dec-14-18-2026/"
+    },
+    {
+     "t": "PTI via Daily Pioneer (rupee close)",
+     "u": "https://dailypioneer.com/business/rupee-falls-8-paise-to-9235-against-us-dollar-for-third-straight-session"
+    },
+    {
+     "t": "Free Press Journal (week-ahead triggers)",
+     "u": "https://www.freepressjournal.in/business/stock-market-outlook-crude-oil-fii-flows-us-economic-data-to-drive-holiday-shortened-week"
+    }
+   ]
+  },
+  {
+   "key": "explained",
+   "name": "Explained",
+   "blurb": "The week’s business news, and the hidden reason behind it.",
+   "items": [
+    {
+     "id": "acc-ambuja-merger",
+     "title": "Ambuja needed approval for ₹27,500 crore of sales to its own subsidiary: the ACC merger is really about ending that",
+     "dek": "A tribunal cleared ACC’s merger into Ambuja Cements on 18 December, a day after Orient Cement’s. The deal kills a 90-year-old listed name and the giant web of related-party trades that the shelved 2017 merger left behind.",
+     "stat": {
+      "v": "₹27,500 crore",
+      "l": "Related-party transactions with ACC that Ambuja sought shareholder approval for, for FY27 alone"
+     },
+     "cos": [
+      {
+       "n": "Ambuja Cements",
+       "u": "https://www.screener.in/company/AMBUJACEM/",
+       "k": "screener"
+      },
+      {
+       "n": "ACC",
+       "u": "https://www.screener.in/company/ACC/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "The Ahmedabad bench of the National Company Law Tribunal sanctioned Orient Cement’s merger into Ambuja Cements on 17 December and ACC’s on 18 December, Ambuja said in exchange filings. ACC shareholders get 328 Ambuja shares for every 100 ACC shares; Orient shareholders get 33 for every 100. Ambuja’s own 50.05% of ACC is cancelled rather than swapped. Once the scheme takes effect, ACC, which began life as The Associated Cement Companies in 1936, is dissolved without being wound up and leaves the stock market. The record date had not been set as of 19 December.",
+      "The market barely reacted, and that is the clue. The Core called the merger an administrative clean-up that earlier “backdoor integration” had already made a done deal. The integration it means is visible in the paperwork: for FY27, Ambuja sought shareholder approval for related-party transactions of ₹27,500 crore with ACC and ₹4,100 crore with Orient, and ACC ran its own postal ballot for the same deals. Two listed companies with the same owner were buying and selling clinker, cement, fuel and services with each other on a scale that needed a minority vote every year.",
+      "That arrangement goes back to 2017, when ACC and Ambuja shelved an earlier merger and instead agreed to supply each other at a discount, with clinker priced either at market, by an independent agency, or at a 35% mark-up on the previous quarter’s variable cost. A formula like that is exactly what minority shareholders on each side have reason to argue about. One company removes the argument (our reading). A brokerage note quoted in coverage of the merger plan made the same point: the supply agreements and related-party transactions become unnecessary, which it said improves transparency.",
+      "The money case is smaller than the size suggests. Management guides to savings of at least ₹100 a tonne from merging plants, distribution, brands and overheads. When Adani bought Holcim’s stake in 2022, Business Standard’s analysis put the synergy from a formal ACC–Ambuja merger at ₹125–150 a tonne, plus the end of royalty payments to Holcim. So the saving was known four years ago; what took time was the structure. And the merger does not change the market: The Core Daily puts the combined group at 16.6% of India’s cement market, against UltraTech’s 28%.",
+      "For ACC’s minority shareholders, the vote is already in: 95.52% of votes by value at ACC backed the scheme in September. A brokerage note said the 328:100 ratio was roughly at par with market prices when it was set, so ACC holders are swapping into a bigger Ambuja rather than collecting a premium. We think the real gain for them is that Ambuja’s cash flows will no longer be split between two sets of shareholders through intra-group pricing they could not see."
+     ],
+     "sources": [
+      {
+       "t": "Billionaires.Africa (NCLT orders on 17 and 18 December; Adani executives on cost savings)",
+       "u": "https://www.billionaires.africa/2026/12/19/indian-billionaire-gautam-adani-gets-approval-to-merge-two-cement-makers-into-ambuja/"
+      },
+      {
+       "t": "Multibagg (ACC sanction, 328 Ambuja shares for every 100 ACC shares)",
+       "u": "https://multibagg.ai/market-pulse/articles/acc-merger-sanctioned-328-shares-announcement"
+      },
+      {
+       "t": "Blacklitt (ACC scheme sanctioned; Ambuja’s 50.05% cancelled; dissolution without winding up)",
+       "u": "https://blacklitt.com/insights/acc-scheme-of-amalgamation-with-ambuja-cements-sanctioned-by-nclt"
+      },
+      {
+       "t": "Bar and Bench (NCLT approves Orient Cement merger; 33:100 ratio)",
+       "u": "https://www.barandbench.com/news/nclt-approves-orient-cements-merger-with-ambuja-cements"
+      },
+      {
+       "t": "Whalesbook (Ambuja seeks approval for ₹27,500 crore and ₹4,100 crore of FY27 related-party transactions)",
+       "u": "https://www.whalesbook.com/news/English/chemicals/Ambuja-Cements-Seeks-Shareholder-Nod-for-indian-rupee316K-Cr-RPTs-with-ACC-Orient-Cement/69a5a97c3d2913aa7c22ce49"
+      },
+      {
+       "t": "NSE filing (ACC postal ballot notice on related-party transactions with Ambuja)",
+       "u": "https://nsearchives.nseindia.com/corporate/ACC_1_02032026200358_Intimation_Notice_Postal_Ballot_.pdf"
+      },
+      {
+       "t": "BloombergQuint (2017: ACC and Ambuja agree to supply each other at a discount; clinker pricing formula)",
+       "u": "https://www.bloombergquint.com/business/acc-ambuja-to-supply-raw-materials-services-to-each-other-at-a-discount"
+      },
+      {
+       "t": "Business Standard (analysts on the merger; ₹100 a tonne)",
+       "u": "https://www.business-standard.com/amp/markets/news/ambuja-cement-merge-acc-orient-cement-analyst-view-share-price-rise-today-125122300175_1.html"
+      },
+      {
+       "t": "Kotak Neo (merger explained: swap, synergies)",
+       "u": "https://www.kotakneo.com/news/market-news/ambuja-acc-orient-merger-explained/"
+      },
+      {
+       "t": "Business Standard, 2022 (₹125–150 a tonne synergy estimate, Holcim royalty)",
+       "u": "https://www.business-standard.com/amp/article/companies/ambuja-acc-deal-cost-synergies-seem-to-justify-premium-deal-valuation-122051601285_1.html"
+      },
+      {
+       "t": "The Core (merger as an afterthought for the market)",
+       "u": "https://www.thecore.in/business/adani-ambuja-acc-merger-cement-consolidation-857016"
+      },
+      {
+       "t": "The Core Daily (16.6% vs UltraTech 28%; “backdoor integration”)",
+       "u": "https://www.thecoredaily.in/p/a-cement-merger-too-late"
+      },
+      {
+       "t": "Multibagg (ACC shareholders approve, 95.52% by value)",
+       "u": "https://www.multibagg.ai/market-pulse/articles/acc-ambuja-merger-shareholder-approval-cmv6pk4an00062llpom820gte"
+      },
+      {
+       "t": "Wikipedia (ACC’s former name, The Associated Cement Companies, 1936)",
+       "u": "https://en.wikipedia.org/wiki/ACC_(company)"
+      }
+     ]
+    },
+    {
+     "id": "kwality-go-zero",
+     "title": "Kwality Wall’s paid 5.8 times sales for Go Zero, about what the market pays for Kwality Wall’s itself",
+     "dek": "The newly demerged ice-cream maker is buying 63.67% of the low-sugar brand for ₹429.75 crore. On Go Zero’s own forecast for this year, the price falls to under 3 times sales.",
+     "stat": {
+      "v": "5.8x",
+      "l": "Go Zero’s ₹600 crore valuation over its FY26 revenue of ₹103.32 crore; about 2.7–3x on its FY27 forecast (our arithmetic)"
+     },
+     "cos": [
+      {
+       "n": "Kwality Wall’s",
+       "u": "https://www.screener.in/company/KWIL/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "Kwality Wall’s (India), the ice-cream business Hindustan Unilever demerged this year, announced on 16 December that it will buy 63.67% of SKKY Desserts, which sells Go Zero low-sugar and low-calorie ice cream, for ₹429.75 crore in cash. That values Go Zero at ₹600 crore. The first tranche is expected to close by March 2027, and Kwality Wall’s plans to buy the remaining 36.33% in the first quarter of FY31 at a price to be set under the deal documents. The shares rose about 4.5% the next day.",
+      "The headline multiple looks rich: Go Zero had FY26 revenue of ₹103.32 crore, so the price is 5.8 times sales. But the brand grew 145% last year, from ₹42.12 crore in FY25 and ₹11.12 crore in FY24, and it expects ₹200–220 crore in FY27. On that forecast, Kwality Wall’s is paying 2.7–3 times this year’s sales (our arithmetic). That is the hidden logic: the buyer is pricing next year’s revenue, not last year’s.",
+      "Compare it with how the market values the buyer. Kwality Wall’s listed in February at ₹29.80, a 26% discount to its indicative price, with a market value of ₹7,001.78 crore. At ₹41.83 on 18 December, that is about ₹9,828 crore, assuming the share count has not changed (our arithmetic). Against annual revenue that sources put at ₹1,800–2,000 crore, Kwality Wall’s trades at roughly 5–5.5 times sales (our arithmetic). So it is paying for Go Zero about the multiple the market gives its own, much slower-growing, business.",
+      "Kwality Wall’s is growing too, but from a loss. In the September quarter its revenue rose 42–44% from a year earlier (₹453 crore by the company’s release; Business Standard reports ₹463.6 crore from operations), and its net loss narrowed to ₹17.2 crore from ₹100.2 crore. Go Zero adds about 6% to its revenue (our arithmetic: 103 ÷ ~1,800), which is small. What it adds is a category the parent did not have in a brand that buyers already seek out.",
+      "What Go Zero gets is the expensive part of ice cream. The founders stay on, and Kwality Wall’s will give the brand its distribution network, freezer cabinets and supply chain. Frozen food only sells where there is a freezer to hold it, and a startup has to buy or rent each one. We think the deal is cheap for Kwality Wall’s because the costliest thing Go Zero needs, cold shelf space in shops, is something the buyer already owns. The risk is the FY27 forecast: if Go Zero lands nearer ₹150 crore than ₹210 crore, the price goes back to looking like 4 times sales for a brand that has had one big year."
+     ],
+     "sources": [
+      {
+       "t": "Business Standard (deal at ₹600 crore valuation; 145.3% growth; shares up 4.5%)",
+       "u": "https://www.business-standard.com/markets/news/kwality-wall-s-share-price-jumps-4-5-as-icemaker-acquires-go-zero-at-600-cr-valuation-126121700248_1.html"
+      },
+      {
+       "t": "Sahi (63.7% stake, ₹600 crore valuation)",
+       "u": "https://www.sahi.com/news/kwality-wall-s-plans-to-buy-63-7-stake-in-go-zero-at-600-crore-valuation"
+      },
+      {
+       "t": "BW Disrupt (revenue history; FY27 forecast)",
+       "u": "https://www.bwdisrupt.com/article/go-zero-s-valuation-climbs-to-rs-600-cr-as-kwality-wall-s-picks-majority-stake-639081"
+      },
+      {
+       "t": "Kotak Neo (63.67% stake; distribution, freezer cabinets and supply chain; founders stay)",
+       "u": "https://www.kotakneo.com/news/stocks/kwality-wall-shares-in-focus-as-company-bets-on-healthier-desserts-acquiring-63-67-percent-stake-in-go-zero/"
+      },
+      {
+       "t": "The Terminal (₹429.75 crore for 63.67%; 5.8x FY26 turnover)",
+       "u": "https://theterminal.space/startups/kwality-walls-go-zero-429-crore-63-7-percent-pre-money"
+      },
+      {
+       "t": "Perivis (deal highlights, 16 December; tranche timing)",
+       "u": "https://blog.perivis.com/2026/12/16/kwality-walls-go-zero-acquisition-highlights/"
+      },
+      {
+       "t": "Storyboard18 (Kwality Wall’s listing at ₹29.80; 26% discount; ₹7,001.78 crore market value)",
+       "u": "https://www.storyboard18.com/brand-marketing/kwality-walls-makes-market-debut-post-hul-split-shares-slide-on-listing-89732.htm"
+      },
+      {
+       "t": "JM Financial (listing at 26% discount; ice-cream revenue about ₹1,800 crore)",
+       "u": "https://www.jmfinancialservices.in/blogs-and-articles/kwality-walls-listing-at-26percent-discount-key-facts"
+      },
+      {
+       "t": "Business Standard / Nuvama (revenue estimate around ₹2,000 crore)",
+       "u": "https://www.business-standard.com/amp/markets/news/hul-share-price-hindustan-unilever-ice-cream-business-demerger-spin-off-kwality-walls-125111900527_1.html"
+      },
+      {
+       "t": "Geojit (share price ₹41.83 on 18 December)",
+       "u": "https://www.geojit.com/equity-detail/kwality-walls-india-ltd/544622/94372"
+      },
+      {
+       "t": "Business Standard (Q2 FY27: revenue ₹463.6 crore, net loss ₹17.2 crore)",
+       "u": "https://www.business-standard.com/amp/companies/quarterly-results/kwality-wall-s-q2fy27-result-revenue-rises-44-net-loss-at-17-crore-126110700373_1.html"
+      },
+      {
+       "t": "Kwality Wall’s results release via Passionate in Marketing (₹453 crore, 42.2% organic growth)",
+       "u": "https://www.passionateinmarketing.com/announcement-of-results-for-the-quarter-ended-september-30th-2026-q2-fy27/"
+      },
+      {
+       "t": "Our arithmetic: 600 ÷ 103.32 = 5.8x; 600 ÷ 220 to 600 ÷ 200 = 2.7–3.0x; 7,001.78 × 41.83 ÷ 29.80 = ₹9,828 crore; 9,828 ÷ 2,000 to 9,828 ÷ 1,800 = 4.9–5.5x; 103.32 ÷ 1,800 = 5.7%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "case-study",
+   "name": "Business case study",
+   "blurb": "One company each issue: how it won, or where it went wrong.",
+   "items": [
+    {
+     "id": "byjus",
+     "title": "BlackRock valued Byju’s at $22 billion in April 2022 and at zero 26 months later",
+     "dek": "A $1.2 billion US loan, accounts filed more than a year late and a ₹158.9 crore cricket sponsorship bill took India’s most valuable startup into insolvency. On 18 November the tribunal shut its founders out of the process for good.",
+     "stat": {
+      "v": "$22bn → $0",
+      "l": "BlackRock’s implied valuation of Byju’s, April 2022 to June 2024"
+     },
+     "body": [
+      "In April 2022 BlackRock, a small shareholder, was valuing its Byju’s shares at about $4,660 each, which put the whole company at about $22 billion. It had come in at a $12 billion valuation in 2020. Then the marks fell: $11.5 billion, $8.4 billion by March 2023, about $1 billion in January 2024, and zero by June 2024. Today Byju’s parent, Think & Learn Private Limited, is run by a court-appointed resolution professional, and its founders are no longer allowed in the room.",
+      "The money that did the damage was borrowed in dollars. In 2021 Byju’s raised a $1.2 billion Term Loan B, a loan sold to institutional investors, from a group of 37 lenders, through a US shell company, Byju’s Alpha. Between October 2022 and January 2023 Byju’s signed amendments to that loan that admitted defaults had occurred. The Delaware Court of Chancery ruled for the lenders’ agent, Glas Trust, in August 2023, and on 23 September 2024 the Delaware Supreme Court upheld it, letting the lenders take control of Byju’s Alpha. The lenders say $533 million of the loan was moved out of Alpha and never accounted for.",
+      "Much of the cash had gone on buying growth. Byju’s agreed to buy Aakash Educational Services, the test-prep chain, in 2021 for close to $1 billion, alongside overseas buys such as WhiteHat Jr and Osmo. The numbers caught up slowly. Accounts for FY22, the year to March 2022, reached the Ministry of Corporate Affairs only in January 2024, more than a year after the filing deadline. They showed revenue of ₹5,014.6 crore and a consolidated loss of ₹8,245 crore, up from ₹4,564 crore in FY21. Byju’s lost ₹1.64 for every rupee of revenue that year (our arithmetic). In June 2023 Deloitte resigned as auditor, citing the delayed FY22 accounts, and directors from Prosus, Peak XV and the Chan Zuckerberg Initiative left the board.",
+      "The case that tipped it over was small. The Board of Control for Cricket in India, whose team shirts carried the Byju’s logo, sued over ₹158.9 crore of unpaid sponsorship dues, and on 16 July 2024 the National Company Law Tribunal (NCLT) in Bengaluru admitted Think & Learn into insolvency. On 2 August the appellate tribunal (NCLAT) approved the founders’ settlement with the BCCI, which would have ended it. Glas Trust objected, and on 23 October 2024 the Supreme Court set the NCLAT order aside and put the insolvency back on.",
+      "Since then the fight has been over who controls the committee of creditors, the lenders who vote on any rescue plan. The resolution professional now running the process is Shailendra Ajmera of EY. Glas Trust’s admitted claim is ₹11,433 crore, which gives the US lenders almost all the votes. In July 2026 the NCLT paused the invitation for bids (Form G) until 31 August while the founders challenged that claim, and in September the Supreme Court ordered that the committee be heard in a plea to remove Glas from it. We found no resolution plan approved as of this month.",
+      "Two things changed in the last six weeks. On 18 November the NCLT dismissed Byju Raveendran’s and Riju Ravindran’s applications to join the insolvency case, holding that suspended directors cannot claim a right to take part in every step. And on 1 December the settlement of the Aakash fight was made public: Think & Learn’s stake in Aakash, diluted to 13.72% through rights issues it could not join, will rise to about 32%, with no cash changing hands and more than 99% of the creditors voting for it. One report dates the NCLT’s approval order to 28 September. In the US, a Delaware bankruptcy judge entered a $1.07 billion default judgment against Byju Raveendran on 20 November 2025 for failing to account for the $533 million, then amended it in December to send damages to a fresh hearing from January 2026. We couldn’t confirm how that hearing ended.",
+      "We think the fatal decision was funding long-term acquisitions with a dollar loan that came with strict conditions, while the company’s own accounts arrived a year late. Once Byju’s admitted defaults in its own loan amendments, every later court, from Delaware to the Supreme Court, read the documents the lenders’ way. What is left for creditors is a 32% minority stake in Aakash and claims against a company that no longer runs its old business, which is why a ₹158.9 crore sponsorship bill ended up deciding the fate of a ₹11,433 crore debt."
+     ],
+     "sources": [
+      {
+       "t": "Business Standard (BlackRock’s $22 billion mark in April 2022, $12 billion entry in 2020)",
+       "u": "https://business-standard.com/companies/news/us-investor-blackrock-slashes-byju-s-valuation-by-95-to-1-billion-124011200155_1.html"
+      },
+      {
+       "t": "Business Standard (BlackRock cut to $8.4 billion)",
+       "u": "https://business-standard.com/companies/start-ups/blackrock-cuts-byju-s-valuation-again-this-time-by-62-to-8-4-billion-123053000627_1.html"
+      },
+      {
+       "t": "TechCrunch (BlackRock marks stake to zero, June 2024)",
+       "u": "https://techcrunch.com/2024/06/07/blackrock-has-slashed-the-value-of-stake-in-byjus-once-worth-22-billion-to-zero"
+      },
+      {
+       "t": "Inc42 (Delaware Supreme Court upholds Term Loan B default, 37 lenders, amendments of October 2022 to January 2023)",
+       "u": "https://inc42.com/buzz/delaware-supreme-court-rules-byjus-defaulted-on-1-2-bn-loan/"
+      },
+      {
+       "t": "Business Today (Delaware Supreme Court ruling, 23 September 2024)",
+       "u": "https://www.businesstoday.in/amp/latest/corporate/story/setback-for-byjus-delaware-supreme-court-upholds-ruling-that-found-byjus-in-default-on-12-bn-term-loan-b-447221-2024-09-24"
+      },
+      {
+       "t": "TechCrunch (Aakash deal reported at about $1 billion, 2021)",
+       "u": "https://techcrunch.com/2021/01/12/byjus-is-reportedly-buying-indian-brick-and-mortar-institute-aakash-for-1-billion/amp"
+      },
+      {
+       "t": "YourStory (FY22 revenue ₹5,014.6 crore and loss ₹8,245 crore, filed January 2024)",
+       "u": "https://yourstory.com/2024/01/byjus-reports-fy22-numbers-losses-widen"
+      },
+      {
+       "t": "The Wire (FY22 losses driven by WhiteHat Jr and Osmo)",
+       "u": "https://m.thewire.in/article/business/byjus-incurs-over-rs-8000-crore-in-losses-in-fy22-driven-by-whitehat-jr-and-osmo"
+      },
+      {
+       "t": "Gulf News, from Bloomberg (Deloitte resigns as auditor)",
+       "u": "https://gulfnews.com/business/markets/deloitte-quits-as-byjus-auditor-piling-pressure-on-tech-startup-1.96577463"
+      },
+      {
+       "t": "LiveLaw (Supreme Court sets aside NCLAT order on BCCI settlement)",
+       "u": "https://www.livelaw.in/amp/top-stories/supreme-court-sets-aside-nclat-order-closing-insolvency-process-against-byjus-based-on-settlement-with-bcci-273311"
+      },
+      {
+       "t": "Business Today (23 October 2024 Supreme Court ruling)",
+       "u": "https://www.businesstoday.in/amp/latest/corporate/story/byjus-bcci-sc-sets-aside-nclats-verdict-stopping-insolvency-proceedings-against-edtech-451168-2024-10-23"
+      },
+      {
+       "t": "IBBI corporate process record for Think & Learn (admission into insolvency)",
+       "u": "https://ibbi.gov.in/claims/order-process/U80903KA2011PTC061427"
+      },
+      {
+       "t": "ANI (NCLT pauses Form G bidding, ₹11,433 crore claim, July 2026)",
+       "u": "https://aninews.in/news/business/in-relief-to-founders-nclt-stays-byjus-form-g-bidding-process-till-next-hearing20260724102746/"
+      },
+      {
+       "t": "LiveLaw Biz (Supreme Court directs impleadment of the committee of creditors, September 2026)",
+       "u": "https://www.livelawbiz.com/amp/top-stories/supreme-court-directs-impleadment-of-coc-in-plea-to-remove-glas-trust-from-byjus-coc-551860"
+      },
+      {
+       "t": "LiveLaw Biz (NCLT dismisses founders’ pleas to join the insolvency, 18 November 2026)",
+       "u": "https://www.livelawbiz.com/nclt/national-company-law-tribunal-bengaluru-dismisses-byju-reveendran-riju-plea-join-think-and-learn-insolvency-proceedings-558927"
+      },
+      {
+       "t": "Insolvency Tracker (Aakash settlement, stake from 13.72% to 32%, resolution professional Shailendra Ajmera, 1 December 2026)",
+       "u": "https://insolvencytracker.in/2026/12/01/manipal-byjus-lenders-settle-aakash-educational-services-dispute-think-learn-stake-to-rise-to-32/"
+      },
+      {
+       "t": "Chip Dispatch (no cash in the Aakash settlement)",
+       "u": "https://chipdispatch.com/articles/byju-s-manipal-reach-aakash-settlement-stake-rises-to-32"
+      },
+      {
+       "t": "Business Standard (Delaware $1.07 billion default judgment, November 2025)",
+       "u": "https://www.business-standard.com/companies/news/us-court-orders-byju-raveendran-to-pay-over-1-bn-in-alpha-glas-trust-case-125112200334_1.html"
+      },
+      {
+       "t": "Business Standard (judgment amended, damages phase from January 2026)",
+       "u": "https://www.business-standard.com/companies/news/byjus-founder-says-delaware-court-amends-judgment-sets-damages-phase-for-jan-2026-125121000669_1.html"
+      },
+      {
+       "t": "“₹1.64 lost per rupee of revenue” is our arithmetic (₹8,245 crore ÷ ₹5,014.6 crore)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "teardown",
+   "name": "Business model teardown",
+   "blurb": "One company a day, taken apart: who pays whom, what one unit earns, and what could break it.",
+   "item": {
+    "id": "asian-paints",
+    "company": "Asian Paints",
+    "ticker": "NSE: ASIANPAINT",
+    "cos": [
+     {
+      "n": "Asian Paints",
+      "u": "https://www.screener.in/company/ASIANPAINT/",
+      "k": "screener"
+     }
+    ],
+    "title": "Asian Paints once ran on 11 days of working capital; it now needs 38, while Birla Opus has offered dealers 20 days to pay against its five",
+    "dek": "India’s biggest paint company still sets prices: it raised them by roughly 16% in 2026 and sold 6.4% more decorative paint in the September quarter. What has changed is how much capital each rupee of sales needs, with return on capital down from 42% in FY15 to 26% in FY26.",
+    "stat": {
+     "v": "38 days",
+     "l": "working capital days in FY26, up from 11 in FY15 (Screener, consolidated)"
+    },
+    "facts": [
+     {
+      "l": "Revenue",
+      "v": "₹35,584 cr",
+      "n": "FY26 consolidated, up 5%; 86.8% from decorative paints and home décor"
+     },
+     {
+      "l": "Net profit",
+      "v": "₹4,395 cr",
+      "n": "FY26 consolidated, up 18.5%"
+     },
+     {
+      "l": "Q2 FY27 revenue and profit",
+      "v": "₹9,977 cr / ₹1,068 cr",
+      "n": "July–September 2026, up 17% and 7.5%; EBITDA margin 15.6%, from 17.6%"
+     },
+     {
+      "l": "Decorative volume vs value",
+      "v": "6.4% vs 14.5%",
+      "n": "Q2 FY27 growth; FY26 ran the other way, about 9% volume vs 4.3% value"
+     },
+     {
+      "l": "Gross margin",
+      "v": "39.7%",
+      "n": "Q2 FY27 consolidated, down 347 basis points; new guidance 41–43%, against a historical 44–45%"
+     },
+     {
+      "l": "Retail touchpoints",
+      "v": "1,69,000+",
+      "n": "India, about 6,000 added in FY26"
+     }
+    ],
+    "money": {
+     "title": "Follow ₹100 of Asian Paints’ FY26 revenue",
+     "rows": [
+      {
+       "l": "Raw and packing materials",
+       "v": 49.9
+      },
+      {
+       "l": "Freight, power, dealer schemes, royalties and other costs",
+       "v": 18.5
+      },
+      {
+       "l": "Staff (₹2,800 crore)",
+       "v": 7.9
+      },
+      {
+       "l": "Advertising and promotion (₹1,744 crore)",
+       "v": 4.9
+      },
+      {
+       "l": "Depreciation, interest and tax, net of ₹2.05 of other income",
+       "v": 6.4
+      },
+      {
+       "l": "Net profit (₹4,395 crore)",
+       "v": 12.4
+      }
+     ],
+     "note": "Base is FY26 consolidated revenue of ₹35,584 crore. Materials (49.87%) is Screener’s material-cost ratio. Staff (2,799.59 ÷ 35,584), advertising (1,743.6 ÷ 35,584, from ICICI Securities’ table), profit (4,395 ÷ 35,584) and operating profit (6,700 ÷ 35,584 = 18.8) are our sums. “Freight, power…” is our sum, the remainder down to operating profit; the depreciation, interest and tax row is our sum, operating profit minus net profit. Rows are rounded to add to 100."
+    },
+    "parts": [
+     {
+      "h": "The short version",
+      "body": [
+       "Asian Paints makes the paint on most Indian walls and sells it through more than 1,69,000 retail touchpoints, mostly neighbourhood hardware and paint shops. Decorative paints and home décor (kitchens, bath fittings, furniture under the Beautiful Homes banner) brought in ₹30,830 crore of FY26’s ₹35,584 crore consolidated revenue, or 86.8%. International business added about ₹3,354 crore; industrial coatings are a small slice.",
+       "The money is made in the gap between petrochemicals and a finished colour. Roughly half of every rupee goes on raw materials, which follow crude oil and titanium dioxide (TiO2, the white pigment). The rest pays for a distribution system that supplies shops directly from company warehouses, so that a dealer can mix almost any shade at the counter on a tinting machine. In FY26 the company kept ₹12.40 of profit out of every ₹100 of revenue (our sum)."
+      ]
+     },
+     {
+      "h": "Where it came from",
+      "body": [
+       "Four friends, Champaklal Choksey, Chimanlal Choksi, Suryakant Dani and Arvind Vakil, started the company in a garage in Girgaon, Mumbai, in February 1942, when wartime import curbs left Indian buyers with Shalimar or expensive foreign brands. The founding families still control it: promoters held 52.65% at the end of September 2026.",
+       "The bet that worked was information. Tickertape’s history says Asian Paints bought a mainframe computer in 1970 for demand forecasting, and Outlook Business has described it using mainframes to forecast demand as early as the 1970s. Forecasting shade-by-shade demand across thousands of small shops let the company keep its own and its dealers’ stock lean and ask dealers to pay quickly, which is how a paint maker ran on 11 days of working capital as late as FY15 (Screener; our reading on the cause)."
+      ]
+     },
+     {
+      "h": "How the money moves",
+      "body": [
+       "Dealers buy on short credit and earn a thin margin plus schemes. Outlook Business reported that Asian Paints gives dealers five days to pay and that its dealer margins are about 4%, while Birla Opus offered 20 days and 12–16% margins, plus tinting machines free where dealers normally pay ₹1.5–2 lakh. Those are reported figures that neither company has confirmed. Asian Paints’ auditor treats dealer discounts and incentive schemes as a key audit matter, so the headline 4% is not the whole of what a dealer earns (our reading).",
+       "The cash cycle has lengthened anyway. Screener’s consolidated ratios show debtor days rising from 32 in FY15 to 46 in FY26, payable days falling from 84 to 79 and working capital days going from 11 to 38, after a peak of 57 in FY22. The group figure includes projects, industrial and overseas customers, who pay more slowly than shop dealers (our reading). FY26 itself was a good year for cash: operating cash flow rose to ₹7,088 crore from ₹4,424 crore, helped by a ₹976 crore cut in inventory, though receivables still rose to ₹4,462 crore from ₹4,314 crore.",
+       "The other change is fixed capital. Asian Paints is building its own raw materials: its 1.5 lakh tonne vinyl acetate ethylene (VAE, a binder) plant at Dahej, part of a project now budgeted at ₹3,250 crore, started production in September 2026. Fixed assets went from ₹2,660 crore in FY15 to ₹9,640 crore in FY26 and borrowings reached ₹4,596 crore by September 2026. Our sum: each ₹100 of capital employed (equity plus debt) produced ₹264 of sales in FY15 and ₹141 in FY26, which is most of why return on capital fell from 42% to 26%."
+      ]
+     },
+     {
+      "h": "The dealer as a unit",
+      "body": [
+       "Spread FY26 standalone revenue of ₹30,680 crore across 1,69,000 touchpoints and the average shop moves about ₹18 lakh of Asian Paints product a year, or ₹1.5 lakh a month (our sum; the real spread is very uneven). At the reported 4% margin that is about ₹73,000 a year before schemes (our sum), less than half the ₹1.5–2 lakh a dealer pays for a tinting machine.",
+       "This is the arithmetic Birla Opus attacked. Fifteen extra days of credit on ₹18 lakh a year is worth about ₹75,000 of free working capital to the dealer (our sum), roughly what the dealer earns in a year at Asian Paints’ headline margin. Add a free machine and a margin three times as high and a shop has a reason to stock a second brand. The Aditya Birla Group says Opus had close to 50,000 dealers by FY25 and Outlook counted more than 45,000 tinting machines placed, against about 75,000 for Asian Paints."
+      ]
+     },
+     {
+      "h": "The flywheel",
+      "body": [
+       "Scale pays for direct supply from company depots, which lets dealers carry little stock, and lean stock lets Asian Paints ask for fast payment and still be the brand a dealer cannot drop (our reading). The pricing power shows in 2026: the company raised prices by about 7% in the June quarter, about 5% in September and 3.5% in November, roughly 16% compounded (our sum), and decorative volume still grew 6.4% in Q2 FY27 after about 9% in Q1. Management also said rural markets were still growing faster than cities.",
+       "Birla Opus, the strongest challenger, slowed. Its Q2 FY27 revenue was ₹1,337 crore, up 35%, on 20% volume growth, and Grasim’s management acknowledged it did not gain revenue market share in the quarter because some competitors sold more into the trade than expected. For scale, Opus’s quarter was about 16% of Asian Paints’ standalone Q2 sales of ₹8,424 crore (our sum)."
+      ]
+     },
+     {
+      "h": "What could break it",
+      "body": [
+       "The regulator. On 1 July 2025 the Competition Commission of India (CCI) ordered its Director General to investigate a complaint from Grasim’s Birla Opus, finding a prima facie case that Asian Paints restrained dealers from dealing with rivals through exclusivity rewards and pressed suppliers, transporters and warehouses. The Bombay High Court refused to quash the probe and the Supreme Court declined to hear Asian Paints’ appeal; a legal roundup for April–May 2026 still described the investigation as under way. We could not find a DG report or a final order. A penalty can reach 10% of turnover, but the bigger risk is a remedy that bans the incentive structure the dealer network runs on (our reading).",
+       "Share and margin. A Geojit analyst cited by Outlook puts Asian Paints’ share at 47% in 2024–25, down from 51%. Opus is targeting double-digit revenue share in the second half of FY27 and a ₹10,000 crore brand by the end of FY28; JSW Paints took control of Akzo Nobel India in December 2025, renamed it JSW Dulux and is aiming for the top two by FY27. Meanwhile gross margin fell to 39.7% in Q2 FY27 on raw material inflation of about 25% in Q1, and management cut its gross margin band to 41–43%. On the Q2 call management also described heavier competition at the dealer level through sales promotions.",
+       "The shareholder register has already moved. Reliance Industries, through Siddhant Commercials, sold 3.64% to SBI Mutual Fund for ₹7,703 crore at about ₹2,201 a share in June 2025 and sold another 85 lakh shares for ₹1,876 crore days later; reports differ on whether it exited completely. Domestic institutions’ holding rose from 15.51% to 21.74% over FY26, and the share price has fallen about 5% a year over five years (Screener)."
+      ]
+     }
+    ],
+    "verdict": "Our take: Asian Paints has not lost its pricing power; it passed on about 16% of price rises in 2026 and still grew volume while Birla Opus stalled on share in the September quarter. What it has lost is the cheap business model: a company that once needed almost no working capital and little fixed capital now carries 38 days of working capital, a ₹3,250 crore chemicals project and rising debt, and its return on capital has fallen from 42% to 26%. We think returns in the mid-20s, not the old 40%, are the new normal, because the money now goes into dealer credit, schemes and backward integration to hold share. The CCI probe is the real swing factor, since it goes after the dealer incentives at the centre of the model.",
+    "watch": [
+     "Decorative volume against value growth in Q3 FY27 (due around late January): 6.4% vs 14.5% in Q2, against the 8–9% volume guidance",
+     "Gross margin returning to the 41–43% band, from 39.7% in Q2 FY27, as the November price rise and TiO2 duty flow through",
+     "Birla Opus revenue market share in H2 FY27 against its double-digit target, and JSW Dulux’s growth after the merger",
+     "Any Director General report or final order in the CCI case, and working capital days and ROCE in the FY27 accounts (38 days and 26% in FY26)"
+    ],
+    "sources": [
+     {
+      "t": "Screener, Asian Paints consolidated (quarterly and annual P&L, balance sheet, cash flow, debtor/payable/working capital days, ROCE, shareholding, stock CAGR, market cap)",
+      "u": "https://www.screener.in/company/ASIANPAINT/consolidated/"
+     },
+     {
+      "t": "Asian Paints Annual Report 2025-26, financial review (decorative and home décor ₹30,830.4 cr, 86.8%; international ₹3,353.6 cr)",
+      "u": "https://static.asianpaints.com/content/dam/annual-report-2526/pdf/Financial-review.pdf"
+     },
+     {
+      "t": "Whalesbook (FY26 consolidated revenue ₹35,583.54 cr)",
+      "u": "https://www.whalesbook.com/corporate-news/English/consumer-products/Asian-Paints-Declares-Final-Dividend-of-indian-rupee23-Reports-FY26-Consolidated-Revenue-of-indian-rupee35583-Cr/6a1950a16ec823f1f29111c2"
+     },
+     {
+      "t": "Whalesbook (FY26 consolidated profit ₹4,394.69 cr, up 18.5%)",
+      "u": "https://www.whalesbook.com/corporate-news/English/consumer-products/Asian-Paints-FY26-Profit-Jumps-185percent-to-indian-rupee4394-Cr-Declares-indian-rupee23-Final-Dividend/6a19570e6ec823f1f291259a"
+     },
+     {
+      "t": "Whalesbook (FY26 standalone revenue ₹30,680.2 cr)",
+      "u": "https://www.whalesbook.com/corporate-news/English/consumer-products/Asian-Paints-FY26-Revenue-Grows-43percent-to-indian-rupee30680-Cr-Profit-Up/6a2be515fc2170b28e1ad096"
+     },
+     {
+      "t": "Scribd copy of FY26 consolidated statements (employee cost ₹2,799.59 cr)",
+      "u": "https://www.scribd.com/document/1074977170/Asian-Paints-2025-26-Consolidated"
+     },
+     {
+      "t": "ICICI Securities Q4 FY26 result update (advertising and promotion ₹1,743.6 cr; FY26 volume growth 8.5%)",
+      "u": "https://www.icicidirect.com/mailcontent/idirect_asianpaints_q4fy26.pdf"
+     },
+     {
+      "t": "Yahoo Finance Q4 FY26 call highlights (FY26 decorative volume about 9%, value 4.3%)",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/asian-paints-ltd-bom-500820-230052885.html"
+     },
+     {
+      "t": "ChartAlert (FY26 operating cash flow, ₹976 cr inventory drawdown, receivables)",
+      "u": "https://chartalert.in/2026/05/30/asianpaint-asian-paints-q4-fy26-financial-results-29-may-26/"
+     },
+     {
+      "t": "Business Standard (Q2 FY27 profit ₹1,068 cr, revenue up 17%)",
+      "u": "https://www.business-standard.com/companies/quarterly-results/asian-paints-q2-net-profit-rises-7-45-to-1-068-crore-revenue-up-17-126102901472_1.html"
+     },
+     {
+      "t": "Business Upturn (Q2 FY27 EBITDA margin 15.6% vs 17.6%)",
+      "u": "https://businessupturn.com/finance/stock-market/quarterly-results/asian-paints-q2-fy27-net-profit-rises-7-5-to-rs1-068-crore-misses-estimates-as-ebitda-margin-falls-to-15-6/"
+     },
+     {
+      "t": "ICICI Securities Q2 FY27 result update (consolidated gross margin 39.7%, down 347 bps)",
+      "u": "https://mailcontent.icicidirect.com/mailcontent/idirect_asianpaints_q2fy27.pdf"
+     },
+     {
+      "t": "GuruFocus Q2 FY27 call highlights (6.4% volume, 14.5% value; price rises of about 7% and 5%; rural ahead of urban)",
+      "u": "https://www.gurufocus.com/news/9152541/asian-paints-ltd-bom500820-q2-fy27-earnings-call-highlights-value-growth-outpaces-volume-as-margins-face-inflation-test"
+     },
+     {
+      "t": "Gloom Q2 FY27 call summary (41–43% gross margin and 18–20% EBITDA guidance, 8–9% volume, 3.5% November increase including anti-dumping duty)",
+      "u": "https://gloom.sh/stocks/asianpaint:nse/transcripts/q2-2027"
+     },
+     {
+      "t": "Tulsian AI (Q2 FY27 standalone net sales ₹8,424 cr)",
+      "u": "https://news.tulsian.ai/news/company-results/asian-paints-q2-fy27-results-and-strategic-outlook.html"
+     },
+     {
+      "t": "Trade Brains (dealer-level competition through sales promotions, Q2 FY27 call)",
+      "u": "https://tradebrains.in/premium/is-asian-paints-biggest-threat-really-competition-or-is-there-something-investors-are-missing-12842556"
+     },
+     {
+      "t": "Yahoo Finance Q1 FY27 call highlights (9% volume, 16.6% value, raw material inflation)",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/asian-paints-ltd-bom-500820-010234656.html"
+     },
+     {
+      "t": "Multibagg (H1 FY27 decorative value 15.6% vs volume 7.7%)",
+      "u": "https://www.multibagg.ai/market-pulse/articles/asian-paints-decorative-value-growth-ppt-cmwxo9hpt00042mo17yat0b7q"
+     },
+     {
+      "t": "Multibagg (169,000+ retail touchpoints, from the investor presentation)",
+      "u": "https://www.multibagg.ai/market-pulse/articles/asian-paints-distribution-network-scale-ppt-cmwxo9hvp00052mo1plj4m9cx"
+     },
+     {
+      "t": "Upstox (about 6,000 touchpoints added in FY26)",
+      "u": "https://upstox.com/news/market-news/stocks/asian-paints-remains-upbeat-on-long-term-prospects-stock-jumps-25-in-a-year/article-195305/"
+     },
+     {
+      "t": "Multibagg (VAE plant commissioned September 2026, 150 kilotonnes)",
+      "u": "https://www.multibagg.ai/market-pulse/articles/asian-paints-vae-capacity-q2fy27-ppt-cmwxo9jb600062mo12tm9frxx"
+     },
+     {
+      "t": "Angel One (Dahej project budget raised to ₹3,250 cr)",
+      "u": "https://www.angelone.in/news/share-market/asian-paints-increases-investment-in-dahej-manufacturing-rs-3250-crore"
+     },
+     {
+      "t": "Outlook Business (Opus: free tinting machines, 45,000+ placed, 20 vs 5 days credit, 12–16% vs 4% margins, Asian Paints about 75,000 machines, Geojit share 51% to 47%)",
+      "u": "https://www.outlookbusiness.com/magazine/how-birla-opus-broke-into-indias-paints-industry-with-scale-capital-and-45000-tinting-machines"
+     },
+     {
+      "t": "Asian Paints standalone audit report (dealer discounts and incentive schemes as a key audit matter)",
+      "u": "https://www.asianpaints.com/content/dam/annual-report/pdf/Standalone_Ind_Audit_report.pdf"
+     },
+     {
+      "t": "Aditya Birla Group (Opus close to 50,000 dealers by FY25)",
+      "u": "https://www.adityabirla.com/media/stories/birla-opus-how-a-new-brand-changed-the-rules-in-decorative-paints/"
+     },
+     {
+      "t": "GuruFocus Grasim Q2 FY27 call highlights (Opus revenue and volume growth, no share gain in Q2, targets)",
+      "u": "https://www.gurufocus.com/news/9199211/grasim-industries-ltd-grsxy-q2-2027-earnings-call-highlights-record-revenue-of-inr50105-crores-birla-opus-and-birla-pivot-surge-but-exceptional-pulp-mill-charge-weighs-on-profit"
+     },
+     {
+      "t": "Aditya Birla Group press release (Grasim Q2 FY27 results)",
+      "u": "https://www.adityabirla.com/media/press-releases/grasim-industries-q2-fy27-results-continued-growth-momentum-across-core-and-growth-businesses/"
+     },
+     {
+      "t": "Multibagg (Opus double-digit share target for H2 FY27)",
+      "u": "https://www.multibagg.ai/market-pulse/articles/birla-opus-h2fy27-share-target-ppt-cmwerezk200982npi7y1sgj3r"
+     },
+     {
+      "t": "Business Standard (CCI orders probe, 1 July 2025)",
+      "u": "https://www.business-standard.com/industry/news/cci-orders-probe-asian-paints-abuse-dominant-position-complaint-grasim-125070101088_1.html"
+     },
+     {
+      "t": "Storyboard18 (CCI prima facie findings, suppliers and transporters)",
+      "u": "https://www.storyboard18.com/how-it-works/cci-finds-prima-facie-abuse-of-dominance-by-asian-paints-in-grasim-paints-case-72708.htm"
+     },
+     {
+      "t": "Bar and Bench (Bombay High Court refuses to set aside probe)",
+      "u": "https://www.barandbench.com/news/litigation/bombay-high-court-refuses-to-set-aside-cci-probe-against-asian-paints"
+     },
+     {
+      "t": "Storyboard18 (Supreme Court declines Asian Paints’ plea)",
+      "u": "https://www.storyboard18.com/how-it-works/supreme-court-refuses-to-entertain-asian-paints-plea-against-cci-probe-82479.htm"
+     },
+     {
+      "t": "Lexology, Indian competition law roundup April–May 2026 (investigation still under way)",
+      "u": "https://www.lexology.com/library/detail.aspx?g=5bb4848a-4cef-46b0-863e-18ef9c5d8561"
+     },
+     {
+      "t": "Business Standard (Reliance sells 3.64% for ₹7,703 cr)",
+      "u": "https://www.business-standard.com/companies/news/reliance-sells-asian-paints-shares-crore-block-deal-125061200780_1.html"
+     },
+     {
+      "t": "Business Standard (Reliance sells 85 lakh more shares for ₹1,876 cr)",
+      "u": "https://www.business-standard.com/companies/news/reliance-industries-sells-85-lakh-shares-of-asian-paints-for-rs-1-876-cr-125061601024_1.html"
+     },
+     {
+      "t": "MarketScreener/Reuters (residual Reliance holding; reports conflict on full exit)",
+      "u": "https://in.marketscreener.com/quote/stock/ASIAN-PAINTS-LIMITED-13891348/news/Reliance-Industries-further-sells-stake-in-Asian-Paints-50251581/"
+     },
+     {
+      "t": "Entrepreneur India (JSW Paints completes Akzo Nobel India stake purchase)",
+      "u": "https://india.entrepreneur.com/news-and-trends/jsw-paints-completes-acquisition-of-majority-stake-in-akzo/500744"
+     },
+     {
+      "t": "JSW Dulux Annual Report 2025-26 (deal closed 10 December 2025)",
+      "u": "https://jswin.s3.ap-south-1.amazonaws.com/production/uploads/2026/06/JSW-Dulux-AR-2025-26.pdf"
+     },
+     {
+      "t": "Multibagg (JSW Dulux top-two target by FY27)",
+      "u": "https://www.multibagg.ai/market-pulse/articles/jsw-dulux-top-two-plan-cmrf0rdfn9v1jnp0j573pet9x"
+     },
+     {
+      "t": "Wikipedia (1942 founding by four friends in a Girgaon garage)",
+      "u": "https://en.wikipedia.org/wiki/Asian_Paints"
+     },
+     {
+      "t": "The Better India (wartime import ban, Shalimar or foreign brands)",
+      "u": "https://www.thebetterindia.com/235561/independence-day-quit-india-asian-paints-garage-success-story-swadeshi-brand-india-gop94"
+     },
+     {
+      "t": "Tickertape (1970 mainframe for demand forecasting)",
+      "u": "https://tickertape.in/blog/?p=5867"
+     },
+     {
+      "t": "Outlook Business, Saurabh Mukherjea (mainframes for demand forecasting in the 1970s)",
+      "u": "https://www.outlookbusiness.com/magazine/story/saurabh-mukherjea-3323"
+     },
+     {
+      "t": "Sources differ on Q2 FY27 revenue (₹9,977 cr revenue from operations vs ₹9,954 cr net sales), on gross margin (39.7% consolidated vs 40.3% standalone) and on FY27 volume guidance (8–9% vs 8–10%). Our sums: all Follow ₹100 rows, about 16% compounded price rises, ₹18 lakh revenue per touchpoint, ₹73,000 headline dealer margin, ₹75,000 value of 15 extra credit days, ₹264 and ₹141 of sales per ₹100 of capital employed, Opus at about 16% of Asian Paints’ standalone Q2 sales, and ₹12.40 profit per ₹100."
+     }
+    ]
+   }
+  },
+  {
+   "key": "hidden-giant",
+   "name": "Hidden giant",
+   "blurb": "A company you’ve probably never heard of that makes serious money.",
+   "items": [
+    {
+     "id": "shaily",
+     "title": "A Gujarat plastics moulder that grew up making parts for IKEA now earns 55% of its revenue from weight-loss pens",
+     "dek": "Shaily Engineering Plastics made 10.4 million injection pens in July to September, many of them for generic semaglutide in India and Canada. FY26 profit rose 82% to ₹169.9 crore.",
+     "stat": {
+      "v": "55%",
+      "l": "share of Shaily’s Q2 FY27 revenue from healthcare, up from about 40% in FY26"
+     },
+     "body": [
+      "Shaily Engineering Plastics, based in Halol, near Vadodara, spent decades as a precision plastic moulder for global consumer brands, above all IKEA, plus clients such as P&G and Gillette. In FY25 one customer, generally taken to be IKEA, bought ₹506 crore of its ₹787 crore of sales, about 64% (our arithmetic). Its newer business is drug-delivery devices: pen injectors and auto-injectors that it designs itself, through Shaily Healthcare and a UK design arm, and sells to drug makers who fill them with insulin or GLP-1 drugs such as semaglutide, the molecule in Ozempic and Wegovy.",
+      "FY26, the year to March 2026: revenue rose 26% to ₹990.67 crore and net profit rose 82% to ₹169.91 crore, from ₹93.12 crore. Healthcare revenue rose about 139% to roughly ₹393 crore, about 40% of the total. Shaily kept about ₹17 of every ₹100 of sales as profit (our arithmetic), a high figure for a company that works with plastic.",
+      "The latest quarter, July to September 2026 (Q2 FY27), shows how quickly the mix is changing. Consolidated revenue rose 24% to a record ₹319.5 crore and EBITDA (profit before interest, tax and depreciation) crossed ₹100 crore in a quarter for the first time, at a 31.9% margin. Net profit rose 20% to ₹61.3 crore. Healthcare revenue rose 78% to about ₹175 crore, 55% of the total, on 10.4 million devices, and management says it will beat its full-year target of 36 million. Consumer revenue, mostly home furnishings, fell 14% to about ₹116 crore on weak demand in Europe and America.",
+      "The trigger was the end of a patent. Novo Nordisk’s semaglutide patent in India lapsed on 20 March 2026 and dozens of generic brands launched, some at about $14 a month, with Alkem’s pen from ₹1,800 a month. Health Canada approved its first generic on 28 April, and Dr. Reddy’s launched on 15 May. Shaily’s spring-driven ShailyPen Neo is inside a generic semaglutide sold in India since March and in Canada through its partner Orbicular Pharmaceutical Technologies, and the pen has US FDA tentative approval. A 25 million-pen line was due to begin commercial supply this month, and the company has said it is running at 52% utilisation, ahead of demand.",
+      "Why it is hard to copy: a pen injector is approved as part of a combination product, so the drug maker’s filing names the device. Once a generic is approved with a ShailyPen inside it, switching to another pen would mean new testing and a new filing, and Shaily owns the pen designs, some with their own patents (our reading). The same platform can be sold to many generic makers who would rather not design a dose mechanism themselves (our reading). The risk is price: Indian semaglutide prices have fallen by half or more since March, and those drug makers will push their device costs down with them. The US, the largest market, is not expected to allow generics until around 2031 or 2032."
+     ],
+     "cos": [
+      {
+       "n": "Shaily Engineering Plastics",
+       "u": "https://www.screener.in/company/SHAILY/",
+       "k": "screener"
+      }
+     ],
+     "sources": [
+      {
+       "t": "Investywise, from the FY26 annual report (revenue ₹990.67 crore, profit ₹169.91 crore)",
+       "u": "https://www.investywise.com/shaily-engineering-plastics-limited-updates-annual-report-for-fy-2025-26"
+      },
+      {
+       "t": "Investywise (FY26 revenue growth 25.91%)",
+       "u": "https://www.investywise.com/shaily-engineering-plastics-limited-fy26-annual-report-and-agm-details/"
+      },
+      {
+       "t": "Multibagg (Q4 FY26 results, FY26 healthcare growth)",
+       "u": "https://www.multibagg.ai/market-pulse/articles/shaily-q4-fy26-results-cmpqamnqc39jxoh0jn6xt0pn7"
+      },
+      {
+       "t": "Univest (Q2 FY27 consolidated profit ₹61.27 crore)",
+       "u": "https://univest.in/blogs/shaily-engineering-plastics-q2-results-fy27-pat-61-crore"
+      },
+      {
+       "t": "Multibagg (Q2 FY27 revenue ₹319.5 crore, segment split)",
+       "u": "https://www.multibagg.ai/market-pulse/articles/shaily-q2-revenue-healthcare-growth-cmw4n9idm000v2gqqb53g2sg2"
+      },
+      {
+       "t": "Investing.com (Q2 FY27 slides, healthcare growth)",
+       "u": "https://www.investing.com/news/company-news/shaily-q2-fy27-slides-healthcare-surge-drives-24-revenue-growth-93CH-4989640"
+      },
+      {
+       "t": "Stock Analysis, Q2 FY27 earnings call transcript (10.4 million devices, 36 million guidance, 52% utilisation)",
+       "u": "https://stockanalysis.com/quote/bom/501423/transcripts/729134-q2-26-27/"
+      },
+      {
+       "t": "Multibagg (new 25 million-pen line, December 2026 supply)",
+       "u": "https://www.multibagg.ai/market-pulse/articles/shaily-new-pen-line-sales-concall-cmw4n9xou000x2gqq8vm9wvwd"
+      },
+      {
+       "t": "Ventura Securities (one customer ₹505.97 crore in FY25)",
+       "u": "https://www.venturasecurities.com/invest/stocks/shaily-engineering-plastics-ltd-share-price/valuation"
+      },
+      {
+       "t": "Substack analysis (largest customer about 64% of FY25 revenue)",
+       "u": "https://divasheth7.substack.com/p/2026-03-29-shaily-engineering-plastics"
+      },
+      {
+       "t": "FinancePulse (consumer clients including P&G and Gillette)",
+       "u": "https://financepulse.ai/deep-dives/shaily-engineering/"
+      },
+      {
+       "t": "Shaily exchange intimation, 20 May 2026 (ShailyPen Neo semaglutide approval and launch)",
+       "u": "https://static.shaily.com/A2d9oM8IQsq31EUdQO8v-intimation-of-announcement-of-shailypen-signed-pdf"
+      },
+      {
+       "t": "BW Healthcare World (ShailyPen Neo US FDA tentative approval)",
+       "u": "https://www.bwhealthcareworld.com/article/shailypen-neo-gains-usfda-tentative-approval-for-generic-semaglutide-607726"
+      },
+      {
+       "t": "Business Today (India semaglutide patent lapsed 20 March 2026)",
+       "u": "https://www.businesstoday.in/industry/pharma/story/indias-weight-loss-drug-moment-what-happens-when-semaglutide-goes-generic-521612-2026-03-20"
+      },
+      {
+       "t": "Bloomberg Law (Indian copies at $14 a month)",
+       "u": "https://news.bloomberglaw.com/health-law-and-business/ozempic-copies-to-cost-14-in-india-as-generic-glp-1-era-starts"
+      },
+      {
+       "t": "Deccan Herald (Alkem pen from ₹1,800 a month)",
+       "u": "https://www.deccanherald.com/health/indian-companies-launch-generic-versions-of-popular-anti-obesity-medicine-3940081"
+      },
+      {
+       "t": "Multibagg (Dr. Reddy’s Canada approval and launch)",
+       "u": "https://www.multibagg.ai/market-pulse/articles/dr-reddys-generic-semaglutide-canada-cmp7u3y4gnbajnv0jyp91h3l9"
+      },
+      {
+       "t": "The Peptide Catalog (US generic timeline around 2031)",
+       "u": "https://thepeptidecatalog.com/articles/generic-semaglutide-us-timeline"
+      },
+      {
+       "t": "Profit margin (about 17%) and 64% customer share are our arithmetic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vc-desk",
+   "name": "VC desk",
+   "blurb": "What investors are saying and doing, summed up, with links to the original.",
+   "items": [
+    {
+     "id": "elevation-paytm",
+     "title": "Elevation sells ₹2,000 crore of Paytm at 20% below the IPO price, and is still sitting on a fortune",
+     "dek": "Three Elevation-linked funds sold 1.82% of Paytm’s parent at ₹1,709.15 a share on 9 December, the firm’s third cut this year. It first came in 2007, when One97 was valued at about ₹100 crore.",
+     "stat": {
+      "v": "₹2,000 cr",
+      "l": "Paytm shares sold by Elevation-linked funds, 9 December"
+     },
+     "cos": [
+      {
+       "n": "Elevation Capital",
+       "u": "https://elevationcapital.com/",
+       "k": "site"
+      },
+      {
+       "n": "Paytm (One 97 Communications)",
+       "u": "https://www.screener.in/company/PAYTM/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "On 9 December, three funds linked to Elevation Capital (formerly SAIF Partners, which still holds Paytm through SAIF-named vehicles) sold about 1.17 crore shares of One 97 Communications, Paytm’s parent, in the pre-open block window at ₹1,709.15 each. That was about 1.82% of the company for ₹1,999.71 crore (Business Today, Inc42). SAIF III Mauritius sold the biggest piece, about 76.5 lakh shares for ₹1,307.6 crore; SAIF Partners India IV and Elevation Capital V FII Holdings sold the rest. The floor price was a 3.1% discount to the previous close, and the stock fell about 3% on the day. Morgan Stanley, Societe Generale, BNP Paribas and domestic mutual funds were among the buyers; reports disagree on which of them bought the most.",
+      "This is Elevation’s third sale of Paytm shares in 2026. In August its two SAIF vehicles sold 2.33% for ₹2,038 crore (YourStory). The same week as this deal, on 2 December, Resilient Asset Management, owned by founder Vijay Shekhar Sharma, sold 1.98% for ₹2,233 crore. So two of the oldest insiders put about ₹4,233 crore of stock on the market in eight days (our sum).",
+      "How much is left: at the end of June the two SAIF entities held 3.63% and 8.55%. Take away the August and December sales and that leaves roughly 8% (our sum); one report puts it at about 8.3%. At the block price, the whole company is worth about ₹1.1 lakh crore (₹1,999.71 crore ÷ 1.82%, our sum).",
+      "The odd part is the price. ₹1,709 is about 20% below the ₹2,150 at which Paytm listed in November 2021 (our sum), so anyone who bought in the IPO is still sitting on a loss five years later. It barely matters to Elevation. SAIF led One97’s first large institutional round in 2007, when the company was valued at about ₹100 crore. By 2017 it had put about $70 million in. YourStory estimated in November 2025 that the fund was making about 85 times its money on Paytm. We think this is the clearest Indian example of who gains from a startup IPO: early VCs make most of their return between the first cheque and listing day, then sell, a block at a time, to public investors."
+     ],
+     "sources": [
+      {
+       "t": "Business Today (block of up to 1.17 crore shares, 9 December)",
+       "u": "https://www.businesstoday.in/markets/stocks/story/paytm-block-deal-today-up-to-1-17-crore-shares-on-offer-says-report-572045-2026-12-09"
+      },
+      {
+       "t": "Inc42 (Elevation sells Paytm shares worth nearly ₹2,000 crore)",
+       "u": "https://inc42.com/buzz/elevation-capital-again-sells-paytm-shares-worth-nearly-%E2%82%B92000-cr/"
+      },
+      {
+       "t": "Indian Startup News (price, seller entities, third sale this year)",
+       "u": "https://indianstartupnews.com/news/paytms-early-investor-cashes-out-again-elevation-capital-sells-shares-worth-rs-2000-crore-12888104"
+      },
+      {
+       "t": "IIFL (shares fall 3%, buyers)",
+       "u": "https://www.indiainfoline.com/news/companies/paytm-shares-fall-3-after-rs-2000-crore-block-deal"
+      },
+      {
+       "t": "YourStory (August sale of 2.33% for ₹2,038 crore; June holdings)",
+       "u": "https://yourstory.com/2026/08/saif-partners-elevation-capital-sell-paytm-shares-2038-crore"
+      },
+      {
+       "t": "YourStory (2007 entry at about ₹100 crore valuation; about 85x return, November 2025)",
+       "u": "https://yourstory.com/2025/11/elevation-capital-fund-bags-847x-return-on-paytm-stock-as-fintech-charts-comeback"
+      },
+      {
+       "t": "Business Insider (SAIF had invested about $70 million in Paytm by 2017)",
+       "u": "https://businessinsider.in/saif-partners-to-invest-400m-in-india/articleshow/58607778.cms"
+      },
+      {
+       "t": "Business Standard (IPO price band ₹2,080–2,150, 2021)",
+       "u": "https://www.business-standard.com/article/markets/paytm-ipo-price-band-set-at-rs-2-080-2-150-subscription-to-open-on-nov-8-121102800743_1.html"
+      },
+      {
+       "t": "₹4,233 crore, about 8% remaining, ₹1.1 lakh crore value and 20% below IPO price are our sums; the conclusion is our reading"
+      },
+      {
+       "t": "Elevation Capital’s own site (homepage confirmation)",
+       "u": "https://elevationcapital.com/philosophy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "not-in-india-yet",
+   "name": "Not in India yet",
+   "blurb": "A business that is big abroad but doesn’t exist in India yet.",
+   "items": [
+    {
+     "id": "sci-funerals",
+     "title": "America’s biggest funeral chain holds $17 billion of prepaid funerals. India cremates within a day, often at a municipal ghat",
+     "dek": "Service Corporation International earned $543 million on $4.3 billion of revenue in 2025, and 44% of its revenue came from cemeteries (our sum). India’s Hindu majority needs no grave, which removes the most profitable half of the model.",
+     "stat": {
+      "v": "$17 bn",
+      "l": "SCI backlog of prepaid funeral and cemetery contracts, 31 Dec 2025"
+     },
+     "cos": [
+      {
+       "n": "Service Corporation International",
+       "u": "https://www.sci-corp.com/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Service Corporation International (SCI), from Houston, owns funeral homes and cemeteries across North America, mostly under the Dignity Memorial brand. On 31 March 2026 it had 1,487 funeral service locations and 503 cemeteries, 314 of them combined sites with a funeral home on the cemetery grounds, in 44 American states, eight Canadian provinces, Washington DC and Puerto Rico. It makes money in two ways: services when someone dies (embalming, viewing, the funeral, cremation) and cemetery property and merchandise (plots, mausoleum spaces, headstones), much of it sold years before it is used.",
+      "The numbers. In 2025 revenue was $4,309.2 million, up 3%; operating income $978.1 million, a margin of about 22.7% (our sum); and net income for shareholders $542.6 million. Cemeteries brought in $1,903.7 million of that revenue at a gross profit of $644.3 million, about 34% (our sum). 2026 has been flat to slightly up: quarterly revenue of $1,096.5 million, $1,103 million and $1,107.3 million, and net income of $135.8 million, $124.8 million and $141.3 million, so $401.9 million in nine months (our sums). In the September quarter, operating income was $252.9 million, a 22.8% margin (our sum). Volumes are weak: comparable funeral services fell 6% in the March quarter. Growth now comes from prepaid sales: comparable preneed funeral sales rose 6% and cemetery preneed sales 5% in the September quarter.",
+      "Why it works. “Preneed” means selling a funeral or a plot to someone who is still alive. At the end of 2025 SCI had a $17.0 billion backlog of these contracts, $11.97 billion for funerals and $5.04 billion for cemeteries; management put it at about $18 billion on its September-quarter call. About $8.28 billion is funded through trusts and $8.73 billion through insurance policies. State law makes SCI deposit a set share of each payment in a trust that it can withdraw only when it delivers the service or the contract is cancelled, but the investment returns are SCI’s, and the customer is locked in decades ahead. A cemetery is also a slowly depleting stock of land bought cheaply long ago and sold plot by plot. Density helps too: hearses, embalmers and crematories are shared across nearby homes (our reading). The risk is the shift to cremation, which needs no plot: America’s cremation rate was about 63.4% in 2025 and the National Funeral Directors Association projects 82.3% by 2045.",
+      "Why it isn’t in India. A Hindu funeral, the commonest kind in India, is a cremation, usually within a day, with the ashes immersed in a river. So there is no plot to sell, no headstone, and no time for embalming or a viewing, and those are exactly SCI’s highest-margin products (our reading). The cremation itself is cheap and run by the municipality. Delhi’s municipal corporation says it charges only for wood, at ₹7 a kilo, and nothing for the cremation. Kolkata’s schedule lists ₹220 for an adult cremation, and Thiruvananthapuram charges ₹1,500 for an electric one. Mumbai’s civic body has supplied pyre wood free at its Hindu crematoriums, though we couldn’t confirm that this still applies everywhere in 2026. Rites are led by family priests and community groups rather than paid directors. Land in Indian cities is far too dear to bank for decades as cemetery stock (our reading). And we couldn’t find an Indian rule like the American state laws that make prepaid funeral money sit in a trust, which makes advance plans a harder sell.",
+      "Indian startups have tried a lighter version: coordinators who book the ghat slot, hearse, freezer box and priest, and charge a fee. Mokshshil started in Ahmedabad in 2015, founded by professors Bilva Desai and Abhijeet Singh. It was self-funded, had served over 300 families by one early count, and planned franchises in the metros; we couldn’t find later figures. Anthyesti, founded by Shruthi Reddy in Kolkata in 2016 or 2017 and now based in Bengaluru, says it was bootstrapped with about ₹10 lakh. Last Journey, set up in 2019 by Ferns N Petals founder Vikaas Gutgutia, began taking advance bookings in June 2020 and said in June 2023 that it had passed a ₹20 crore annual revenue run-rate; that figure is the company’s own. The newest is Delhi’s Moksh Voyage, which sells pre-booked last rites in packages of ₹29,999, ₹69,999 and ₹1,49,999 and reported about 300 sign-ups at the India International Trade Fair in November 2026, along with plenty of online scorn. Sukhant Funeral Management drew a similar mix of curiosity and criticism at the same fair in 2022. We found no disclosed venture round for any of them. All of them are service brokers. None owns the land, the trusts or the funeral homes where SCI makes its margin (our reading)."
+     ],
+     "sources": [
+      {
+       "t": "SCI fourth-quarter and full-year 2025 results (revenue, net income)",
+       "u": "https://investors.sci-corp.com/2026-02-11-SERVICE-CORPORATION-INTERNATIONAL-ANNOUNCES-FOURTH-QUARTER-2025-FINANCIAL-RESULTS-AND-PROVIDES-2026-GUIDANCE"
+      },
+      {
+       "t": "Finviz reprint of the 2025 results (operating income $978.1 million)",
+       "u": "https://finviz.com/news/308099/service-corporation-international-announces-fourth-quarter-2025-financial-results-and-provides-2026-guidance"
+      },
+      {
+       "t": "SCI 10-K for 2025 (cemetery revenue and gross profit, $17.0 billion backlog and its split, trust definition) (SEC)",
+       "u": "https://www.sec.gov/Archives/edgar/data/89089/000162828026007695/sci-20251231.htm"
+      },
+      {
+       "t": "SCI first-quarter 2026 results (1,487 funeral locations, 503 cemeteries, 314 combined; revenue, net income, funeral volumes −6%)",
+       "u": "https://investors.sci-corp.com/2026-04-29-SERVICE-CORPORATION-INTERNATIONAL-ANNOUNCES-FIRST-QUARTER-2026-FINANCIAL-RESULTS-AND-CONFIRMS-2026-GUIDANCE"
+      },
+      {
+       "t": "Quiver Quant (second-quarter 2026 revenue $1.103 billion)",
+       "u": "https://www.quiverquant.com/news/SCI+Q2+revenue+rises+4%25+to+%241.1+billion"
+      },
+      {
+       "t": "SCI second-quarter 2026 results (net income $124.8 million)",
+       "u": "https://www.barchart.com/story/news/3534235/service-corporation-international-announces-second-quarter-2026-financial-results-confirms-2026-earnings-per-share-midpoint-guidance-and-raises-2026-cash-flow-guidance"
+      },
+      {
+       "t": "SCI third-quarter 2026 results (revenue, preneed sales production)",
+       "u": "https://investors.sci-corp.com/2026-10-28-SERVICE-CORPORATION-INTERNATIONAL-ANNOUNCES-THIRD-QUARTER-2026-FINANCIAL-RESULTS-AND-UPDATES-FOURTH-QUARTER-OUTLOOK"
+      },
+      {
+       "t": "Stockhouse reprint of third-quarter 2026 results (operating income, net income)",
+       "u": "https://stockhouse.com/news/press-releases/2026/10/28/service-corporation-international-announces-third-quarter-2026-financial-results"
+      },
+      {
+       "t": "Webull, SCI third-quarter 2026 earnings call (backlog about $18 billion)",
+       "u": "https://www.webull.com/news/15833254214247424"
+      },
+      {
+       "t": "NFDA 2025 Cremation & Burial Report (63.4% in 2025, 82.3% by 2045)",
+       "u": "https://www.nfda.org/nfda-releases-2025-cremation-burial-report-comprehensive-insights-to-guide-the-future-of-funeral-service/"
+      },
+      {
+       "t": "PSU Watch, MCD on Nigambodh Ghat (wood at ₹7 a kg, no cremation charge)",
+       "u": "https://psuwatch.com/press-releases/dl-mcd-nigambodh-ghat"
+      },
+      {
+       "t": "Swargarath Kolkata (municipal schedule ₹220)",
+       "u": "https://www.swargarathkolkata.in/post/funeral-cost-in-kolkata"
+      },
+      {
+       "t": "Thiruvananthapuram Municipal Corporation (electric cremation ₹1,500)",
+       "u": "https://tmc.lsgkerala.gov.in/en/crematorium"
+      },
+      {
+       "t": "Open magazine (Mumbai civic body supplies pyre wood free; undated)",
+       "u": "https://openthemagazine.com/shorts/the-funeral-pyre-economics"
+      },
+      {
+       "t": "YourStory (Mokshshil, Ahmedabad, 2018)",
+       "u": "https://yourstory.com/2018/10/ahmedabad-mokshshil-helps-organising-funerals"
+      },
+      {
+       "t": "Open magazine (Mokshshil founder Bilva Desai)",
+       "u": "https://openthemagazine.com/features/profile/wealth-issue-2016-the-originals/funeral-services-bilva-desai-32-founder-mokshshil"
+      },
+      {
+       "t": "eChai (Mokshshil franchise plan)",
+       "u": "https://echai.in/interviews/mokshshil-a-personalized-end-to-end-funeral-management-services"
+      },
+      {
+       "t": "SheThePeople (Anthyesti founder Shruthi Reddy)",
+       "u": "https://www.shethepeople.tv/shruthi-reddy-founder-of-anthyesti-funeral-services/"
+      },
+      {
+       "t": "ISB case (Anthyesti founded in Kolkata)",
+       "u": "https://cases.isb.edu/isb422.html"
+      },
+      {
+       "t": "CXO Today (Last Journey revenue run-rate over ₹20 crore, June 2023)",
+       "u": "https://cxotoday.com/press-release/ferns-n-petals-last-journey-announces-unveiling-employee-welfare-program-by-2023-end/"
+      },
+      {
+       "t": "Inc42 (advance funeral bookings; Last Journey from June 2020)",
+       "u": "https://inc42.com/buzz/last-rites-booked-in-advance-indias-new-funeral-business/"
+      },
+      {
+       "t": "Indian Startup News (Moksh Voyage at IITF, reactions)",
+       "u": "https://indianstartupnews.com/news/delhi-startup-lets-people-book-their-own-funeral-while-alive-netizens-ask-what-if-they-dont-show-up-12845977"
+      },
+      {
+       "t": "Tupaki (Moksh Voyage package prices)",
+       "u": "https://english.tupaki.com/business/moksh-voyage-pre-booked-funeral-packages-1516993"
+      },
+      {
+       "t": "The CSR Journal (Sukhant Funeral Management at IITF)",
+       "u": "https://thecsrjournal.in/sukhant-funeral-management-company-netizens-surprised/"
+      },
+      {
+       "t": "Margins, 44% cemetery share and nine-month totals are our sums; why the model doesn’t fit India is our reading"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "opportunities",
+   "name": "Opportunities",
+   "blurb": "Business ideas hiding in this week’s news.",
+   "items": [
+    {
+     "id": "shared-dark-store",
+     "title": "Instamart left 10 towns where each pair of dark stores lost ₹4–5 crore a year. One store shared by rival apps might have stayed",
+     "dek": "The idea: a neutral operator that runs one dark store in a small city and fills orders for two or three quick-commerce apps at once. The trigger is from 8–9 December, outside this week, because none of this week’s candidates passed our test.",
+     "stat": {
+      "v": "₹4–5 crore",
+      "l": "estimated yearly loss in each city Instamart is leaving, two stores apiece (Elara)"
+     },
+     "cos": [
+      {
+       "n": "Swiggy",
+       "u": "https://www.screener.in/company/SWIGGY/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "The trigger, and why it is not from this week. On 8–9 December it was reported that Swiggy’s Instamart is closing in about 10 smaller cities, taking its footprint from 133 cities to 123. Brokerage Elara Capital, citing management, says each of those cities had just two dark stores (small warehouses that serve only online orders) and was losing ₹4–5 crore a year. That is ₹2–2.5 crore a year per store (our sum). On 16 December Bloomberg wrote that Swiggy’s $1 billion share rally now needs proof of profit, and the same day Flipkart was reported to be reviewing its loss-making side businesses. We tested six ideas from 14–21 December news first; none survived, so we fell back to this one, which is 12–13 days old.",
+      "The pain and the payer. A dark store costs roughly the same in rent, staff and stock whether it sends out few orders or many, so the second and third app in a small town carry a full store’s cost on a fraction of the orders (our reading). The payers are few and specific: the city-expansion heads at the apps that are not the local leader, such as Instamart, Zepto and Flipkart Minutes. For scale, Instamart’s adjusted EBITDA loss of ₹895 crore in July–September works out to about ₹72 lakh per store for the quarter across its 1,240 stores (our sum, and that includes head-office costs, not just stores). The first market is the 10 towns Instamart just left, plus any town where no app has the density to make money alone.",
+      "Why the apps won’t do it themselves. Each app can run its own store, and the exits show what that costs. Two rivals can’t share a store that one of them runs, because the operator would see the other’s orders, prices and customers, so sharing needs a third party that belongs to neither (our reading). In large cities a dark store is the core of the business and no app will share it. This only works where the alternative is leaving.",
+      "Why the current fixes fail. Today the fix is to exit, which hands the town to whoever stays: trade reports say Blinkit may gain from Instamart’s retreat. Regional fulfilment warehouses run for brands are built to ship in a day or two from one stock, not to hand an order to a rider within minutes from three apps’ separate order feeds (our reading).",
+      "Rough economics, our assumptions except where named. Suppose one shared store did 1,500 orders a day across three apps and charged ₹40 an order to pick, pack and hand over. That is about ₹2.19 crore a year (our sum), about what Elara says one of Instamart’s exited stores was losing. So the operator works only if one set of rent and staff costs far less than two or three, and we couldn’t find any published fixed cost for an Indian dark store to prove that. The way in is direct contracts with three or four expansion teams, not marketing.",
+      "The strongest objection: the apps compete on the same 10-minute promise, so a shared store makes their speed and stock identical, the local leader has no reason to join, and with three customers one walking away empties the store. Elara also said these towns had far fewer orders a day than the rest of the network, so pooled demand may still be too thin. We think the objection nearly kills it: it lives only if two trailing apps sign minimum-volume contracts before the operator signs a lease, and it is likelier to become a line of business for an existing logistics firm than a startup of its own."
+     ],
+     "sources": [
+      {
+       "t": "Business Standard (Instamart preparing to shut in about 10 smaller cities)",
+       "u": "https://www.business-standard.com/companies/news/swiggy-s-instamart-prepares-to-shut-operations-in-about-10-smaller-cities-126120801642_1.html"
+      },
+      {
+       "t": "Forbes India (two stores per city and ₹4–5 crore yearly loss per city, per Elara)",
+       "u": "https://www.forbesindia.com/business/retail-and-ecommerce/swiggy-instamart-plans-to-exit-about-10-cities-to-cut-losses-article/3001494"
+      },
+      {
+       "t": "Bestmediainfo (133 to 123 cities, Blinkit may gain)",
+       "u": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/swiggys-instamart-eyes-exits-from-10-cities-chooses-profitability-over-expansion-blinkit-may-gain-12879204"
+      },
+      {
+       "t": "Indian Startup News (₹895 crore adjusted EBITDA loss)",
+       "u": "https://indianstartupnews.com/news/swiggys-instamart-pulls-back-from-10-tier-ii-and-iii-cities-as-quarterly-loss-hits-rs-895-crore-report-12879627"
+      },
+      {
+       "t": "Bloomberg (16 December, rally needs profit proof)",
+       "u": "https://bloomberg.com/news/articles/2026-12-16/swiggy-s-1-billion-rally-needs-profit-proof-to-sustain-revival"
+      },
+      {
+       "t": "Inc42 (16 December, Flipkart reviews Shopsy and other units)",
+       "u": "https://inc42.com/buzz/flipkart-weighs-shopsy-shutdown-amid-profitability-push/"
+      },
+      {
+       "t": "The ₹2–2.5 crore per store, ₹72 lakh per store per quarter and ₹2.19 crore revenue figures are our sums; the 1,500 orders and ₹40 fee are our assumptions"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "shut-down",
+   "name": "Shut down",
+   "blurb": "Startups that closed, and why.",
+   "items": [
+    {
+     "id": "cedent-hike-insolvency",
+     "title": "Hike once raised $175 million at a $1.4 billion valuation. The company behind it is now in insolvency over ₹11.88 crore of debt",
+     "dek": "On 14 December the Delhi bench of the NCLT admitted a voluntary insolvency plea from Cedent, formerly Hike Private Limited, whose real-money gaming app Rush was undone by the 2025 gaming law.",
+     "stat": {
+      "v": "₹11.88 crore",
+      "l": "financial debt Cedent disclosed in its insolvency plea"
+     },
+     "body": [
+      "What shut. Cedent Private Limited, the company Kavin Bharti Mittal founded as Hike Private Limited, asked the National Company Law Tribunal (NCLT) to put it into insolvency, and the Delhi bench agreed in an order dated 14 December, LiveLaw Biz reported on 18 December. That starts a corporate insolvency resolution process: an outside resolution professional takes control from the board, and creditors decide between a buyer and liquidation. Cedent disclosed financial debt of ₹11.88 crore and operational debt (money owed to suppliers) of ₹39.65 lakh. Most of the financial debt is a ₹10 crore loan from Deber Technologies taken in 2023, which the company did not repay after two demands. Its board approved the filing and shareholders passed a special resolution by more than a three-fourths majority.",
+      "Why. Cedent ran Rush Gaming Universe, a real-money app for games such as Ludo and Carrom, and the tribunal accepted that the Promotion and Regulation of Online Gaming Act, 2025, which banned real-money games, had directly hit the business. Mittal announced in September 2025 that he would wind down Hike completely: “For the first time in 13 years, my answer is no.” Rush had already shut its India business and laid off its whole workforce. This is the legal end of a company that raised $175 million by 2016 at a $1.4 billion valuation, from backers including Tiger Global, Bharti SoftBank, Tencent and Foxconn, and that shut its messenger in January 2021. We couldn’t confirm Cedent’s revenue or loss for the year to March 2026 from filings.",
+      "Why it went this way. Indian insolvency law lets a company close itself quietly through voluntary liquidation only if its directors declare it can pay its debts in full. A company that cannot repay a ₹10 crore loan cannot make that declaration, so the route left was to file for insolvency itself, which also stops creditors suing it one by one while the process runs (our reading of the law). The lesson in the numbers: a company once valued at $1.4 billion ended up unable to meet a single ₹10 crore loan, within about 15 months of one law changing (our reading)."
+     ],
+     "sources": [
+      {
+       "t": "LiveLaw Biz (first reported the NCLT admission, 14 December order, debt figures)",
+       "u": "https://www.livelawbiz.com/ibc/nclt-admits-cedents-voluntary-insolvency-plea-after-online-gaming-law-hits-business-563201"
+      },
+      {
+       "t": "LiveLaw Biz (corporate legal round-up, 18 December)",
+       "u": "https://www.livelawbiz.com/digests/corporate-legal-news-daily-round-up-december-18-2026-563330"
+      },
+      {
+       "t": "Business Today (Mittal’s “my answer is no” quote, September 2025)",
+       "u": "https://www.businesstoday.in/amp/tech-today/news/story/first-time-in-13-years-my-answer-is-no-kavin-mittal-announces-hike-closure-amid-real-money-game-ban-493887-2025-09-13"
+      },
+      {
+       "t": "TechCrunch (Hike shuts down after real-money gaming ban, 2025)",
+       "u": "https://techcrunch.com/2025/09/13/hike-once-a-unicorn-shuts-down-as-india-cracks-down-on-real-money-gaming"
+      },
+      {
+       "t": "Storyboard18 (Rush Gaming shuts India business, lays off whole workforce)",
+       "u": "https://www.storyboard18.com/gaming-news/kavin-bharti-mittals-rush-gaming-shuts-india-business-lays-off-100-workforce-80884.htm"
+      },
+      {
+       "t": "Indian Startup Times ($175 million at $1.4 billion in 2016, messenger shut January 2021)",
+       "u": "https://www.indianstartuptimes.com/startup-deep-dive/hike-deep-dive/"
+      },
+      {
+       "t": "The point about voluntary liquidation and the 15-month span are our reading"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "just-launched",
+   "name": "Just launched",
+   "blurb": "New products and apps that just came out.",
+   "items": [
+    {
+     "id": "xev-9e-stiluxe",
+     "title": "Renting the battery cuts ₹9.1 lakh off Mahindra’s new XEV 9e. At ₹3.75 a km, the rent takes about 2.4 lakh km to catch up",
+     "dek": "Mahindra launched the XEV 9e Stiluxe electric SUV on 8 December at ₹22.75–30.45 lakh ex-showroom, or from ₹13.65 lakh with Battery-as-a-Service. Deliveries start in January 2027.",
+     "stat": {
+      "v": "2.4 lakh km",
+      "l": "driving needed before battery rent equals the upfront saving (our sum)"
+     },
+     "cos": [
+      {
+       "n": "Mahindra & Mahindra",
+       "u": "https://www.screener.in/company/M&M/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "What it is: a new range of Mahindra’s XEV 9e electric SUV, sold through Mahindra dealers, with two battery sizes. The 70 kWh versions cost ₹22.75–29.35 lakh and the 79 kWh versions ₹23.85–30.45 lakh, ex-showroom. The entry price is ₹85,000 higher than the outgoing model’s. Deliveries begin in January 2027.",
+      "The other price: under Battery-as-a-Service (BaaS), you buy the car without owning the battery, from ₹13.65 lakh for the ONE variant, and pay ₹3.75 for every km you drive. Reports put BaaS prices slightly below the older XEV 9e’s.",
+      "Why it’s interesting: comparing the two entry prices, renting saves ₹9.1 lakh upfront, and at ₹3.75 a km you would have to drive about 2,42,700 km before the rent adds up to that (our sum, ignoring interest and charging costs). At an assumed 15,000 km a year, that is about 16 years (our sum). So for a typical private owner the rental is the cheaper way to buy, and the fee is set so that only very high-mileage users, such as fleets, pay back the battery’s full price (our reading). We couldn’t confirm that the ₹13.65 lakh and ₹22.75 lakh prices are for the same battery size, so treat the break-even as approximate."
+     ],
+     "sources": [
+      {
+       "t": "MotorBeam (launch at ₹22.75 lakh, ₹30.45 lakh top model)",
+       "u": "https://www.motorbeam.com/mahindra-xev-9e-stiluxe-launched-price-features/"
+      },
+      {
+       "t": "Deccan Herald (launch, 8 December)",
+       "u": "https://www.deccanherald.com/business/companies/mahindra-launches-xev-9e-stiluxe-electric-suv-starting-at-rs-2275-lakh-4247240"
+      },
+      {
+       "t": "CarToq (price by battery size, BaaS ₹13.65 lakh plus ₹3.75 a km)",
+       "u": "https://www.cartoq.com/car-news/mahindra-xev-9e-stiluxe-edition-price-launch/"
+      },
+      {
+       "t": "Autopunditz (₹85,000 higher entry price, January 2027 deliveries)",
+       "u": "https://www.autopunditz.com/post/mahindra-xev-9e-stiluxe-launched-at-22-75-lakh-new-70-kwh-battery-more-luxury-features"
+      },
+      {
+       "t": "The ₹9.1 lakh saving, 2,42,700 km and 16 years are our sums; 15,000 km a year is our assumption"
+      }
+     ]
+    },
+    {
+     "id": "alexa-for-shopping-india",
+     "title": "Amazon’s new free shopping assistant shows a year of price history, so Indian shoppers can check a ‘deal’ without leaving the app",
+     "dek": "Alexa for Shopping, launched in India at Amazon’s Smbhav summit on 10 December, is free on Amazon.in and the Amazon shopping app. It combines the Rufus shopping assistant with Alexa+.",
+     "stat": {
+      "v": "1 year",
+      "l": "of price history shown on a product"
+     },
+     "cos": [
+      {
+       "n": "Amazon India",
+       "u": "https://www.amazon.in/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "What it does: answers questions about products, compares them, shows a year of price history, sets deal alerts and reorders things you buy regularly. Amazon says it merges Rufus’s product knowledge with Alexa+’s personalisation. It is free for signed-in customers on Amazon.in and the shopping app, opened from the Alexa icon in the app’s bottom bar, according to one outlet. Another says it was already available in November and Smbhav marked its formal launch.",
+      "At the same event Amazon launched Seller Assistant Workflows, an AI tool that runs routine seller tasks such as order management and price tracking from plain-language instructions, and said it would extend it to GST compliance, export documentation and banking reconciliation.",
+      "Why it’s interesting: price history has been the job of outside trackers and browser extensions, which pull shoppers off Amazon to check a price (our reading). Putting it inside the app means Amazon will now show customers when a sale price is not the lowest of the year, a cost it accepts to keep the comparison on its own pages. The seller-side plan matters as much: GST compliance and export paperwork for Amazon sellers is work that many small Indian software startups sell today (our reading)."
+     ],
+     "sources": [
+      {
+       "t": "About Amazon India (official Smbhav 2026 announcements)",
+       "u": "https://www.aboutamazon.in/news/company-news/amazon-smbhav-2026-highlights"
+      },
+      {
+       "t": "Fonearena (availability on Amazon.in and app)",
+       "u": "https://www.fonearena.com/blog/498498/amazon-smbhav-2026-announcements.html"
+      },
+      {
+       "t": "The Mobile Indian (features, Rufus and Alexa+, November availability)",
+       "u": "https://themobileindian.com/news/amazon-smbhav-2026-new-ai-tools-export-plans-logistics-expansion-announced-in-india"
+      },
+      {
+       "t": "UnboxDailyHQ (free for signed-in users, Alexa icon)",
+       "u": "https://unboxdailyhq.com/amazon-brings-built-in-price-history-and-ai-shopping-tools-to-india/"
+      },
+      {
+       "t": "YourStory (Seller Assistant Workflows and planned GST, export features)",
+       "u": "https://yourstory.com/2026/12/amazon-bets-on-ai-exports-and-rail-as-it-outlines-india-push-at-smbhav-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fun-corner",
+   "name": "Fun corner",
+   "blurb": "Two games. Guess the company from five clues, then see how much of today’s paper stuck.",
+   "guess": {
+    "answer": "Wipro",
+    "aliases": [
+     "wipro",
+     "wipro limited",
+     "wipro ltd",
+     "western india vegetable products",
+     "western india vegetable products limited"
+    ],
+    "clues": [
+     "It was incorporated on 29 December 1945, and its first business was cooking oil.",
+     "Its first plant was a vegetable-oil mill in Amalner, in Maharashtra’s Jalgaon district.",
+     "In 1977 it dropped its long original name for a short one, and in 1982 it changed it again to the name it uses today.",
+     "It moved into computers after IBM left India in the late 1970s, rather than share ownership as the government demanded.",
+     "Its chairman took over in 1966 at the age of 21, after his father died, leaving his studies at Stanford."
+    ],
+    "reveal": "Wipro began as Western India Vegetable Products, an oil company founded by M.H. Hasham Premji. Azim Premji took charge at 21 in 1966, renamed it Wipro Products in 1977 and Wipro Limited in 1982, and used IBM’s exit to build a computer business that became one of India’s largest IT services firms."
+   },
+   "quiz": [
+    {
+     "q": "For every 100 ACC shares, how many Ambuja Cements shares will ACC shareholders get under the merger the tribunal cleared on 18 December?",
+     "o": [
+      "33",
+      "150",
+      "328",
+      "500"
+     ],
+     "a": 2,
+     "why": "The swap ratio is 328 Ambuja shares for every 100 ACC shares; Orient Cement holders get 33 for 100.",
+     "ref": "acc-ambuja-merger"
+    },
+    {
+     "q": "What share of Shaily Engineering Plastics’ July–September 2026 revenue came from healthcare, mostly injection pens?",
+     "o": [
+      "About 25%",
+      "55%",
+      "About 40%",
+      "70%"
+     ],
+     "a": 1,
+     "why": "Healthcare was 55% of Q2 FY27 revenue, up from about 40% in FY26.",
+     "ref": "shaily"
+    },
+    {
+     "q": "How many days of working capital did Asian Paints need in FY26, by Screener’s consolidated figures?",
+     "o": [
+      "38",
+      "11",
+      "20",
+      "5"
+     ],
+     "a": 0,
+     "why": "It needed 38 days in FY26, against 11 in FY15.",
+     "ref": "asian-paints"
+    },
+    {
+     "q": "Cedent, the company that ran Hike, went into insolvency. What app was it running before that?",
+     "o": [
+      "A grocery-delivery app",
+      "A UPI payments app",
+      "An exam-prep app",
+      "Rush, a real-money gaming app"
+     ],
+     "a": 3,
+     "why": "Cedent, formerly Hike Private Limited, ran the Rush real-money gaming app.",
+     "ref": "cedent-hike-insolvency"
+    },
+    {
+     "q": "Through which arm did Bajaj Finance invest $1 million in Vaani AI?",
+     "o": [
+      "Bajaj Finserv Ventures",
+      "IndiaAI Mission",
+      "Finserv Intelligence",
+      "Bajaj Capital"
+     ],
+     "a": 2,
+     "why": "The money went through Finserv Intelligence, which also joined Soket AI’s $27 million seed.",
+     "ref": "vaani-ai"
+    }
+   ]
+  }
+ ]
+}
