@@ -55,6 +55,13 @@ If the push fails, do not pretend to publish. Say plainly that the publish step 
 - **Prefer primary sources:** exchange filings (NSE/BSE), RBI, SEBI, MoSPI/PIB, company press releases, investor presentations, annual reports and earnings-call transcripts. Next come outlets with original reporting: Economic Times, Mint, Business Standard, Moneycontrol, Reuters, Inc42, Entrackr, The Ken, The Arc, TechCrunch, YourStory, Business Today and CNBC-TV18. For market ideas, read Zerodha's The Daily Brief and Aftermarket Report, and Upstox and Angel One market wraps.
 - **Check key numbers against two sources** where you can. If sources disagree, say so in the story and use the figure from the more primary one.
 - **Label your own work.** Any arithmetic of yours is marked "(our sum)" or "(our arithmetic)". Any interpretation of yours is marked "(our reading)" or "We think…". This is the paper's signature, so keep it consistent.
+- **Company links (the reader asked for these, 20 Dec 2026).** Every company a story is about gets a clickable link in that story's `cos` list, shown just under the headline. This means the company the story is about, not every passing mention.
+  - Private company or startup: its official homepage, `{"n": "Sugar.fit", "u": "https://www.sugarfit.com/", "k": "site"}`.
+  - Company listed in India (NSE or BSE): its Screener page, `{"n": "Titan", "u": "https://www.screener.in/company/TITAN/", "k": "screener"}`. Use the NSE symbol (for a BSE-only stock, the BSE code). Find the symbol in a search result (screener.in, NSE, Zerodha or Tickertape pages show it). Use the plain `/company/SYMBOL/` address, not `/consolidated/`.
+  - Company listed only abroad (Screener covers only Indian listings): its official homepage with `"k": "site"`. A subsidiary of an Indian listed parent (Instamart, Blinkit, Tanishq) gets the parent's Screener page, named as the parent (`"n": "Swiggy"`).
+  - Funds and VC firms in VC desk get their homepage.
+  - **Never guess a domain.** Confirm it from a search result: either a page on that domain, or the domain written out in a filing, app-store listing, Tracxn/Crunchbase profile or news report. Most site fetches are blocked here, so search results are how you confirm. Search `"<company>" website`, then `<company> tracxn`, then `<company> <founder name>`. If you still can't confirm an official homepage after three searches, link the company's Tracxn page instead, named `"<company> (Tracxn)"`, and say so in the run summary. Never leave a startup with no link.
+  - Required: every Who raised round, the Teardown, Hidden giant, Not in India yet and every Just launched product. For other sections, add links whenever the story is about specific companies. A company that no longer exists gets no link.
 - **Never invent a number, quote, date or timestamp.** If you can't confirm something, leave it out or write "we couldn't confirm". If a section has no verified material today, drop that section from the `sections` array. Don't fill it with something weak.
 - **Freshness:**
   - Who raised: rounds announced in the last 1–3 days (since the previous edition's research, at most 3 days back).
@@ -173,6 +180,7 @@ If no idea from this week's news passes, use the 30-day fallback in section 3. N
   "sections": [
     {"key": "who-raised", "name": "Who raised", "blurb": "Startups that just raised money, and what they actually do.",
      "items": [{"id": "kebab-id", "amount": "$10 million", "title": "...", "dek": "...", "stat": {"v": "₹3,881", "l": "label"},
+                "cos": [{"n": "Company", "u": "https://company.com/", "k": "site"}],
                 "body": ["para", "para"], "extra": {"title": "Who puts in what", "items": ["..."], "note": "..."},
                 "sources": [{"t": "Outlet (what)", "u": "https://..."}, {"t": "“x” is our sum"}]}]},
     {"key": "markets", "name": "Markets desk", "blurb": "Yesterday on Dalal Street: what actually moved, and why it matters.",
@@ -184,7 +192,7 @@ If no idea from this week's news passes, use the 30-day fallback in section 3. N
     {"key": "explained", "name": "Explained", "blurb": "The week’s business news, and the hidden reason behind it.", "items": []},
     {"key": "case-study", "name": "Business case study", "blurb": "One company each issue: how it won, or where it went wrong.", "items": []},
     {"key": "teardown", "name": "Business model teardown", "blurb": "One company a day, taken apart: who pays whom, what one unit earns, and what could break it.",
-     "item": {"id": "...", "company": "...", "ticker": "NSE: X", "title": "...", "dek": "...", "stat": {"v": "...", "l": "..."},
+     "item": {"id": "...", "company": "...", "ticker": "NSE: X", "cos": [{"n": "Company", "u": "https://www.screener.in/company/X/", "k": "screener"}], "title": "...", "dek": "...", "stat": {"v": "...", "l": "..."},
               "facts": [{"l": "...", "v": "...", "n": "..."}],
               "money": {"title": "Follow ₹100 ...", "rows": [{"l": "...", "v": 92.15}], "note": "..."},
               "parts": [{"h": "The short version", "body": ["..."]}], "verdict": "...", "watch": ["..."], "sources": []}},
@@ -201,7 +209,7 @@ If no idea from this week's news passes, use the 30-day fallback in section 3. N
 }
 ```
 
-Ids are lower-case kebab-case and unique within the edition. Text is plain: no HTML and no Markdown.
+`cos` works on any story (lead, items, market stories, teardown). Each entry is `{n, u, k}` with `k` either `site` or `screener`. Ids are lower-case kebab-case and unique within the edition. Text is plain: no HTML and no Markdown.
 
 ---
 
@@ -228,7 +236,9 @@ for(const s of E.sections){const k=keys.indexOf(s.key);need(k>=0,'bad key '+s.ke
  const st=[...(s.items||[]),...(s.stories||[]),...(s.item?[s.item]:[])];
  if(s.key!=='fun-corner')for(const x of st){need(x.id&&!ids.has(x.id),'dup/missing id '+x.id);ids.add(x.id);need(x.title,'title '+x.id);
    need((x.body&&x.body.length)||(x.parts&&x.parts.length),'body '+x.id);need(x.sources&&x.sources.length,'sources '+x.id);
-   for(const so of x.sources||[])need(so.t&&(!so.u||/^https?:\/\//.test(so.u)),'source '+x.id);}
+   for(const so of x.sources||[])need(so.t&&(!so.u||/^https?:\/\//.test(so.u)),'source '+x.id);
+   for(const c of x.cos||[]){need(c.n&&/^https:\/\//.test(c.u||'')&&['site','screener'].includes(c.k),'company link '+x.id);if(c.k==='screener')need(/^https:\/\/www\.screener\.in\/company\/[A-Z0-9&_.-]+\/$/.test(c.u),'screener url '+x.id+' '+c.u);}
+   if(['who-raised','teardown','hidden-giant','not-in-india-yet','just-launched'].includes(s.key))need((x.cos||[]).length>=1,'company link missing (website or Screener) '+x.id);}
  if(s.key==='teardown'){const t=s.item;need(t.parts.length===6,'teardown needs 6 parts');need(t.facts&&t.facts.length>=4,'facts');need(t.money&&t.money.rows.length,'money');need(t.verdict,'verdict');}
  if(s.key==='markets'){need(s.strip&&s.strip.length>=4,'strip');need(s.stories&&s.stories.length>=1,'mkt stories');}
  if(s.key==='fun-corner'){need(s.guess&&s.guess.clues.length===5,'5 clues');need(s.quiz&&s.quiz.length===5,'5 quiz');for(const q of s.quiz||[]){need(q.o.length===4&&q.a>=0&&q.a<4,'quiz opts');need(!q.ref||ids.has(q.ref),'quiz ref '+q.ref)}}
