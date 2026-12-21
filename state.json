@@ -1,9 +1,9 @@
 {
  "lastEdition": {
-  "no": 6,
-  "date": "2026-12-21"
+  "no": 7,
+  "date": "2026-12-22"
  },
- "lastMarketSession": "2026-12-18",
+ "lastMarketSession": "2026-12-21",
  "teardownDone": [
   {
    "company": "DMart (Avenue Supermarts)",
@@ -28,10 +28,13 @@
   {
    "company": "Asian Paints",
    "date": "2026-12-21"
+  },
+  {
+   "company": "Zepto",
+   "date": "2026-12-22"
   }
  ],
  "teardownQueue": [
-  "Zepto",
   "Bajaj Finance",
   "Swiggy",
   "PhonePe",
@@ -91,6 +94,10 @@
   {
    "answer": "Wipro",
    "date": "2026-12-21"
+  },
+  {
+   "answer": "Britannia",
+   "date": "2026-12-22"
   }
  ],
  "recent": [
@@ -332,10 +339,54 @@
     "Mahindra XEV 9e Stiluxe battery rental",
     "Amazon Alexa for Shopping India price history"
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "ids": [
+    "nuplay-indigo",
+    "nootie",
+    "epicure-robotics",
+    "mkt-psu-bank-rout",
+    "mkt-gqg-adani-flows",
+    "patanjali-buyback",
+    "kotak-indusind",
+    "rcb-sale",
+    "nirma-wheel",
+    "zepto",
+    "gravita",
+    "honasa-peak-xv",
+    "public-storage",
+    "maharashtra-bike-plates",
+    "bbdaily",
+    "instarem-consumer",
+    "garbasy",
+    "viobe",
+    "indoormark"
+   ],
+   "topics": [
+    "NuPlay AI IndiGo Ventures strategic investment (also Lymph Labs ₹38 cr upGrad, Kharesiya ₹20 cr mentioned)",
+    "Nootie ₹11.3 cr Kairon Capital",
+    "Epicure Robotics $1M Anicut Capital-A",
+    "Bank of Maharashtra ₹92.54 cr MahaPay cyber fraud, PSU Bank −4.3% 21 Dec",
+    "GQG ₹9,244 cr Adani Enterprises block vs FII −₹9,430 cr 21 Dec",
+    "Patanjali Foods ₹965 cr buyback paused, Regulation 15 75% minimum",
+    "RBI lets Kotak hold 9.99% of IndusInd",
+    "United Spirits closes ₹16,660 cr RCB sale",
+    "Case study: Nirma vs HUL Wheel",
+    "Zepto teardown",
+    "Hidden giant: Gravita India",
+    "Peak XV and Sequoia ₹1,636 cr Honasa block",
+    "Not in India yet: Public Storage (self-storage)",
+    "Opportunity: Maharashtra delivery bike yellow-plate conversion service",
+    "BigBasket bbDaily shut 18 cities",
+    "Nium closes Instarem consumer and Amaze card",
+    "Garbasy Bengaluru garbage pickup app",
+    "Viobe 90-day dating app India",
+    "Mozark IndoorMark indoor signal app"
+   ]
   }
  ],
  "caseStudyQueue": [
-  "Nirma against HUL's Wheel",
   "Royal Enfield's revival under Siddhartha Lal",
   "Café Coffee Day after V.G. Siddhartha",
   "Jet Airways' grounding",
@@ -354,7 +405,6 @@
   "Paper Boat and the packaged-drinks shelf"
  ],
  "hiddenGiantQueue": [
-  "Gravita India (lead recycling)",
   "Tega Industries (mining consumables)",
   "Elgi Equipments (air compressors)",
   "Galaxy Surfactants",
@@ -373,7 +423,6 @@
   "Thermax"
  ],
  "notInIndiaQueue": [
-  "Public Storage (self-storage)",
   "Rollins (Orkin pest control)",
   "Waste Management (US rubbish collection)",
   "Toast (restaurant software and payments)",
