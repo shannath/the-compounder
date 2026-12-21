@@ -52,13 +52,14 @@ header.mast{max-width:1200px;margin:0 auto;padding:0 1.5rem}
 .motto{margin:.6rem auto 0;max-width:40em;font:italic 400 16px/1.5 var(--font-body);color:var(--ink-muted)}
 .motto b{font-style:normal;font-weight:600;color:var(--ink-primary)}
 nav.secs{position:sticky;top:0;z-index:4;background:var(--bg-paper);border-bottom:1px solid var(--rule-hairline);margin-bottom:2rem}
-nav.secs .scroll{display:flex;justify-content:safe center;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 1.5rem;max-width:1200px;margin:0 auto;-webkit-mask-image:linear-gradient(90deg,#000 94%,transparent);mask-image:linear-gradient(90deg,#000 94%,transparent)}
+nav.secs .scroll{display:flex;justify-content:safe center;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 1.5rem;margin:0 auto}
+@media(max-width:1300px){nav.secs .scroll{justify-content:flex-start;-webkit-mask-image:linear-gradient(90deg,#000 92%,transparent);mask-image:linear-gradient(90deg,#000 92%,transparent)}}
 nav.secs .scroll::-webkit-scrollbar{display:none}
-nav.secs a{flex:none;text-decoration:none;font:500 13px/1 var(--font-ui);color:var(--ink-primary);padding:14px 10px;white-space:nowrap;border-bottom:2px solid transparent}
+nav.secs a{flex:none;text-decoration:none;font:500 13px/1 var(--font-ui);color:var(--ink-primary);padding:14px 9px;white-space:nowrap;border-bottom:2px solid transparent}
 nav.secs a:hover{color:var(--accent);border-bottom-color:var(--accent)}
 
 /* 12-column asymmetric front page */
-.lead{display:grid;grid-template-columns:repeat(12,1fr);gap:2.5rem;padding-bottom:2.5rem;border-bottom:1px solid var(--ink-heading)}
+.lead{display:grid;grid-template-columns:repeat(12,1fr);gap:2.5rem;padding-bottom:.5rem}
 .lead-story{grid-column:span 8;padding-right:2.5rem;border-right:1px solid var(--rule-hairline)}
 .briefings-rail{grid-column:span 4}
 .lead h2{font:500 clamp(34px,4.4vw,52px)/1.06 var(--font-display);letter-spacing:-.025em;margin-bottom:16px}
@@ -67,10 +68,10 @@ nav.secs a:hover{color:var(--accent);border-bottom-color:var(--accent)}
 .stat{background:var(--bg-surface);border-top:3px double var(--ink-heading);padding:18px 20px 20px}
 .stat::before{content:"By the numbers";display:block;font:600 11px/1 var(--font-ui);text-transform:uppercase;letter-spacing:.12em;color:var(--ink-muted);margin-bottom:14px}
 .stat b{font:500 clamp(44px,5vw,64px)/1 var(--font-display);letter-spacing:-.03em;color:var(--accent);display:block;margin-bottom:12px;overflow-wrap:anywhere;font-variant-numeric:lining-nums}
-.stat span{font:400 15.5px/1.5 var(--font-body);color:var(--ink-muted);display:block}
+.stat>span{font:400 15.5px/1.5 var(--font-body);color:var(--ink-muted);display:block}
 .mini{display:flex;gap:14px;align-items:baseline;margin:4px 0 18px;padding:10px 0;border-top:1px solid var(--ink-heading);border-bottom:1px solid var(--rule-hairline)}
 .mini b{font:500 22px/1 var(--font-mono);font-variant-numeric:tabular-nums;color:var(--accent);flex:none;letter-spacing:-.02em}
-.mini span{font:400 13.5px/1.4 var(--font-ui);color:var(--ink-muted)}
+.mini>span{font:400 13.5px/1.4 var(--font-ui);color:var(--ink-muted)}
 
 /* also in this issue (inside the rail) */
 .also{margin-top:2rem}
@@ -82,12 +83,12 @@ nav.secs a:hover{color:var(--accent);border-bottom-color:var(--accent)}
 .alsog a:hover h3{color:var(--accent)}
 
 /* sections */
-section.sec{padding:0 0 8px;margin-top:2.5rem;border-top:3px double var(--ink-heading)}
+section.sec{padding:0 0 4px;margin-top:2.25rem;border-top:3px double var(--ink-heading)}
 .sech{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 20px;padding:14px 0 14px;margin-bottom:24px;border-bottom:1px solid var(--rule-hairline)}
 .sech h2{font:500 clamp(26px,3vw,34px)/1.1 var(--font-display);letter-spacing:-.025em}
 .sech p{margin:0;font:400 15px/1.45 var(--font-ui);color:var(--ink-muted)}
 article.story{padding:0 0 24px;margin-bottom:24px;border-bottom:1px solid var(--rule-hairline)}
-article.story:last-child{border-bottom:0;margin-bottom:6px}
+article.story:last-child{border-bottom:0;margin-bottom:0;padding-bottom:12px}
 article.story h3{font:500 clamp(23px,2.4vw,29px)/1.15 var(--font-display);letter-spacing:-.02em;margin-bottom:10px}
 .rest[hidden]{display:none}
 .more{background:none;border:0;border-radius:0;padding:0;font:500 13px/1 var(--font-ui);color:var(--accent);min-height:32px;margin:0 0 10px;text-decoration:underline;text-underline-offset:4px}
@@ -107,6 +108,26 @@ details.extra li{margin-bottom:6px;color:var(--deep)}
 .backto a{color:var(--accent);font:500 13px var(--font-ui);font-style:normal}
 .two{display:grid;gap:0}
 @media(min-width:1000px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}.two>*:nth-child(odd){padding-right:2.5rem}.two>*:nth-child(even){padding-left:2.5rem;border-left:1px solid var(--rule-hairline)}.two>article.story:nth-last-child(-n+2):nth-child(odd),.two>article.story:last-child{border-bottom:0}}
+
+
+/* single story: 8 + 4 broadsheet layout */
+.one>article.story{border-bottom:0;margin-bottom:0}
+.solo{display:grid;grid-template-columns:repeat(12,1fr);column-gap:2.5rem}
+.solo-main{grid-column:span 8;padding-right:2.5rem;border-right:1px solid var(--rule-hairline)}
+.solo-rail{grid-column:span 4}
+.solo-rail .stat{margin-bottom:18px}
+.solo-rail .stat b{font-size:clamp(38px,3.6vw,52px)}
+.solo-rail details.extra{margin-top:0}
+.solo-rail .src{margin-top:0;padding-top:12px;border-top:1px solid var(--ink-heading)}
+.two>.solo{grid-column:1/-1;padding:0!important;border-left:0!important}
+.backto{margin:0 0 20px;padding:0 0 16px;border-bottom:1px solid var(--rule-hairline)}
+/* teardown close */
+.td-foot{display:grid;grid-template-columns:repeat(12,1fr);column-gap:2.5rem;margin-top:8px}
+.td-take{grid-column:span 8;padding-right:2.5rem;border-right:1px solid var(--rule-hairline)}
+.td-side{grid-column:span 4}
+.td-take .verdict{margin:0}
+.td-side .watch li{font-size:16px;line-height:1.5}
+.td-src{grid-column:1/-1;margin-top:18px;padding-top:4px;border-top:1px solid var(--rule-hairline)}
 
 /* markets */
 .mkt-top{display:grid;grid-template-columns:repeat(12,1fr);gap:2.5rem;margin-bottom:24px}
@@ -145,7 +166,7 @@ details.extra li{margin-bottom:6px;color:var(--deep)}
 .facts div:nth-child(4n+1){border-left:0;padding-left:0}.facts div:nth-child(n+5){border-top:1px solid var(--rule-hairline)}
 .facts small{display:block;font:500 11px/1.3 var(--font-ui);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-muted)}
 .facts b{display:block;font:500 21px/1.15 var(--font-mono);font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin:7px 0 4px;color:var(--ink-heading)}
-.facts span{display:block;font:400 13px/1.45 var(--font-ui);color:var(--ink-muted)}
+.facts div>span{display:block;font:400 13px/1.45 var(--font-ui);color:var(--ink-muted)}
 .money{background:var(--bg-surface);border-top:3px double var(--ink-heading);padding:18px 20px 14px;margin:0 0 30px}
 .money h4{font:500 22px/1.2 var(--font-display);letter-spacing:-.02em;margin-bottom:16px}
 .mrow2{margin-bottom:12px}
@@ -218,6 +239,11 @@ footer p{max-width:640px;margin-left:auto;margin-right:auto}
 .err h2{font:500 40px/1.1 var(--font-display);margin-bottom:14px}
 
 @media(max-width:900px){
+  .solo{display:flex;flex-direction:column}
+  .solo-main,.solo-rail{display:contents}
+  .solo-head{order:0}.solo-rail .stat{order:1;margin:2px 0 18px}.solo-body{order:2}.solo-rail details.extra{order:3}.solo-rail .src{order:4;padding-top:0;border-top:0;margin-top:8px}
+  .td-foot{display:block}
+  .td-take{padding-right:0;border-right:0}
   .lead-story,.briefings-rail{grid-column:span 12;padding-right:0;border-right:none}
   .briefings-rail{border-top:1px solid var(--ink-heading);padding-top:2rem}
   .lead{gap:0}
@@ -304,10 +330,18 @@ function cos(list){
   return a.length?`<p class="cos">${a.join('')}</p>`:'';
 }
 function mini(st){return st?`<div class="mini"><b>${esc(st.v)}</b><span>${rich(st.l)}</span></div>`:''}
-function story(s,sec){
+function story(s,sec,solo){
   const extra=s.extra?`<details class="extra"><summary>${esc(s.extra.title)}</summary><ul>${(s.extra.items||[]).map(i=>`<li>${esc(i)}</li>`).join('')}</ul>${s.extra.note?`<p class="note">${esc(s.extra.note)}</p>`:''}</details>`:'';
   const link=s.link&&url(s.link.u)?`<p><a href="${url(s.link.u)}" target="_blank" rel="noopener">${esc(s.link.t)} →</a></p>`:'';
+  if(solo){
+    const st=s.stat?`<div class="stat"><b>${esc(s.stat.v)}</b><span>${rich(s.stat.l)}</span></div>`:'';
+    return `<article class="story solo" id="${esc(s.id)}"><div class="solo-main"><div class="solo-head">${s.amount?`<span class="amt">${esc(s.amount)}</span>`:''}<h3>${esc(s.title)}</h3>${s.dek?`<p class="dek">${rich(s.dek)}</p>`:''}${cos(s.cos)}</div><div class="solo-body">${paras(s.body,3)}${link}</div></div><aside class="solo-rail">${st}${extra}${sources(s.sources)}</aside></article>`;
+  }
   return `<article class="story" id="${esc(s.id)}">${s.amount?`<span class="amt">${esc(s.amount)}</span>`:''}<h3>${esc(s.title)}</h3>${s.dek?`<p class="dek">${rich(s.dek)}</p>`:''}${cos(s.cos)}${mini(s.stat)}${paras(s.body)}${link}${extra}${sources(s.sources)}</article>`;
+}
+function grid(list,sec){
+  if(list.length===1)return `<div class="one">${story(list[0],sec,true)}</div>`;
+  return `<div class="two">${list.map((s,i)=>story(s,sec,list.length%2===1&&i===list.length-1)).join('')}</div>`;
 }
 function findStory(id){
   for(const sec of E.sections){
@@ -334,7 +368,7 @@ function markets(sec){
   <div class="mkt-top"><div><span class="sess">${esc(sec.session||'')}</span><h3>${esc(sec.headline||'')}</h3><p class="dek">${rich(sec.dek||'')}</p></div>
   <div class="bars"><h4>Sectors, % change</h4>${bars}<p class="note">${esc(sec.sectorNote||'')}</p></div></div>
   <div class="strip">${strip}</div>
-  <div class="two">${st.map(s=>story(s,sec)).join('')}</div>
+  ${grid(st,sec)}
   ${(sec.tidbits||[]).length?`<h3 class="tidh">Tidbits</h3><ul class="tid">${sec.tidbits.map(t=>`<li>${rich(t.t)}${t.s?sources([t.s]):''}</li>`).join('')}</ul>`:''}
   ${sources(sec.sources)}</section>`;
 }
@@ -351,9 +385,9 @@ function teardown(sec){
   <div class="facts">${facts}</div>
   ${money}
   <div class="td-body"><div>${col(ps.slice(0,half))}</div><div>${col(ps.slice(half))}</div></div>
-  <div class="read">${t.verdict?`<div class="verdict"><h4>Our take</h4>${rich(t.verdict)}</div>`:''}
-  ${(t.watch||[]).length?`<h4 class="watchh">What to watch</h4><ul class="watch">${t.watch.map(w=>`<li>${rich(w)}</li>`).join('')}</ul>`:''}
-  ${sources(t.sources)}</div></section>`;
+  <div class="td-foot"><div class="td-take">${t.verdict?`<div class="verdict"><h4>Our take</h4>${rich(t.verdict)}</div>`:''}</div>
+  <aside class="td-side">${(t.watch||[]).length?`<h4 class="watchh">What to watch</h4><ul class="watch">${t.watch.map(w=>`<li>${rich(w)}</li>`).join('')}</ul>`:''}
+  </aside><div class="td-src">${sources(t.sources)}</div></div></section>`;
 }
 function deadlines(sec){
   return `<section class="sec" id="${esc(sec.key)}">${secHead(sec)}<ul class="dl read">${(sec.items||[]).map(d=>`<li><span class="dd">${esc(d.date)}</span><div><h3>${esc(d.title)}</h3><p>${esc(d.d)}</p>${url(d.u)?`<a class="go" href="${url(d.u)}" target="_blank" rel="noopener">${esc(d.cta||'Details')} →</a>`:''}</div></li>`).join('')}</ul>${sec.note?`<p class="note read" style="padding-bottom:24px">${esc(sec.note)}</p>`:''}</section>`;
@@ -370,13 +404,9 @@ function fun(sec){
   </div><div class="score" id="score"><b id="stxt">Play both to get your score.</b><button class="btn" type="button" id="share">Copy my score</button></div><p class="msg" id="smsg" aria-live="polite" style="padding-bottom:20px"></p></section>`;
 }
 function generic(sec){
-  const lead=E.lead;
-  const items=(sec.items||[]).map(s=>{
-    if(s.id===lead)return `<p class="backto">${esc(s.title)}, leads the paper today. <a href="#top-story">Back to it ↑</a></p>`;
-    return story(s,sec);
-  }).join('');
-  const many=(sec.items||[]).filter(s=>s.id!==lead).length>1;
-  return `<section class="sec" id="${esc(sec.key)}">${secHead(sec)}<div class="${many?'two':'read'}">${items}</div></section>`;
+  const lead=E.lead,list=(sec.items||[]).filter(s=>s.id!==lead),led=(sec.items||[]).find(s=>s.id===lead);
+  const back=led?`<p class="backto">${esc(led.title)}, leads the paper today. <a href="#top-story">Back to it ↑</a></p>`:'';
+  return `<section class="sec" id="${esc(sec.key)}">${secHead(sec)}${back}${list.length?grid(list,sec):''}</section>`;
 }
 
 function render(){
