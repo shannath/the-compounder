@@ -1,9 +1,9 @@
 {
  "lastEdition": {
-  "no": 7,
-  "date": "2026-12-22"
+  "no": 8,
+  "date": "2026-12-23"
  },
- "lastMarketSession": "2026-12-21",
+ "lastMarketSession": "2026-12-22",
  "teardownDone": [
   {
    "company": "DMart (Avenue Supermarts)",
@@ -32,10 +32,13 @@
   {
    "company": "Zepto",
    "date": "2026-12-22"
+  },
+  {
+   "company": "Bajaj Finance",
+   "date": "2026-12-23"
   }
  ],
  "teardownQueue": [
-  "Bajaj Finance",
   "Swiggy",
   "PhonePe",
   "Lenskart",
@@ -98,6 +101,10 @@
   {
    "answer": "Britannia",
    "date": "2026-12-22"
+  },
+  {
+   "answer": "Dabur",
+   "date": "2026-12-23"
   }
  ],
  "recent": [
@@ -384,10 +391,46 @@
     "Viobe 90-day dating app India",
     "Mozark IndoorMark indoor signal app"
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "ids": [
+    "traya-verlinvest",
+    "metafin-lightrock",
+    "decapods",
+    "mkt-yield-gap",
+    "mkt-sagar-ipo",
+    "sebi-sme-overhaul",
+    "copper-lg-ac",
+    "royal-enfield",
+    "bajaj-finance",
+    "tega",
+    "artha-fund-ii",
+    "dollar-general",
+    "agent-shelf-audit",
+    "peppertap-archive",
+    "google-connected-apps"
+   ],
+   "topics": [
+    "Traya ₹500 cr Series C Verlinvest, ₹350 cr secondary (Mainrōse ₹15 cr Unilever Ventures mentioned)",
+    "Metafin ₹150 cr Series B Lightrock rural solar NBFC",
+    "Decapods ₹10 cr pre-Series A shrimp farming",
+    "Bond yield 7.27% vs Nifty earnings yield gap ~2 pts, 22 Dec",
+    "Sagar Defence IPO day 1 0.11x, GMP ₹28 to ₹2.75",
+    "SEBI SME IPO overhaul ₹1 lakh ticket, market makers scrapped 22 Dec",
+    "LG Electronics India copper fall, AC price hikes January",
+    "Case study: Royal Enfield revival under Siddhartha Lal",
+    "Bajaj Finance teardown",
+    "Hidden giant: Tega Industries and Molycop",
+    "Artha Venture Fund II ₹619 cr, 80% family offices",
+    "Not in India yet: Dollar General",
+    "Opportunity: AI-assistant shelf audit for brands on quick commerce (Google Connected Apps)",
+    "From the archive: PepperTap shutdown 2016 (Samsung microwave exit mentioned)",
+    "Google Connected Apps in AI Mode and Gemini India"
+   ]
   }
  ],
  "caseStudyQueue": [
-  "Royal Enfield's revival under Siddhartha Lal",
   "Café Coffee Day after V.G. Siddhartha",
   "Jet Airways' grounding",
   "Tata Nano: the ₹1 lakh car",
@@ -405,7 +448,6 @@
   "Paper Boat and the packaged-drinks shelf"
  ],
  "hiddenGiantQueue": [
-  "Tega Industries (mining consumables)",
   "Elgi Equipments (air compressors)",
   "Galaxy Surfactants",
   "Ratnamani Metals & Tubes",
@@ -430,7 +472,6 @@
   "Lemonade (app-based insurance)",
   "Carvana (used cars online)",
   "Trader Joe's (private-label grocer)",
-  "Dollar General (small-town discount stores)",
   "Hims & Hers (telehealth brands)",
   "Chick-fil-A (chicken chain)",
   "Aldi (hard-discount grocer)",
