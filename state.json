@@ -1,9 +1,9 @@
 {
  "lastEdition": {
-  "no": 8,
-  "date": "2026-12-23"
+  "no": 9,
+  "date": "2026-12-24"
  },
- "lastMarketSession": "2026-12-22",
+ "lastMarketSession": "2026-12-23",
  "teardownDone": [
   {
    "company": "DMart (Avenue Supermarts)",
@@ -36,10 +36,13 @@
   {
    "company": "Bajaj Finance",
    "date": "2026-12-23"
+  },
+  {
+   "company": "Swiggy",
+   "date": "2026-12-24"
   }
  ],
  "teardownQueue": [
-  "Swiggy",
   "PhonePe",
   "Lenskart",
   "IndiGo (InterGlobe Aviation)",
@@ -105,6 +108,10 @@
   {
    "answer": "Dabur",
    "date": "2026-12-23"
+  },
+  {
+   "answer": "Havells",
+   "date": "2026-12-24"
   }
  ],
  "recent": [
@@ -428,10 +435,49 @@
     "From the archive: PepperTap shutdown 2016 (Samsung microwave exit mentioned)",
     "Google Connected Apps in AI Mode and Gemini India"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "ids": [
+    "bounce-sofina-eicher",
+    "hocco-sofina",
+    "bergner-a91",
+    "mkt-delhi-ebus",
+    "mkt-liquidity-crunch",
+    "belgian-family-money",
+    "core-sector-fertiliser",
+    "reliance-network18",
+    "cafe-coffee-day",
+    "swiggy",
+    "elgi-equipments",
+    "growthcap-fund-two",
+    "waste-management",
+    "ev-repossession-battery",
+    "shoffr-halt",
+    "ownly-seven-cities"
+   ],
+   "topics": [
+    "Bounce ₹245 cr Sofina, Eicher up to ₹43 cr for 4.8%",
+    "Hocco ₹460 cr Sofina, ₹170 cr secondary",
+    "Bergner India ₹250 cr A91 Partners",
+    "Delhi 6,130 e-bus plan, JBM Auto 20% upper circuit, Olectra +15% 23 Dec",
+    "Liquidity deficit ₹3.4 lakh cr 17-year high, VRR undersubscribed",
+    "Belgian family money: Verlinvest and Sofina ₹1,205 cr in two days",
+    "Core sector 4.5% November, fertiliser −20.5%",
+    "Reliance buys 50.94% of Network18 from own promoter entities, Web18 for ₹1 lakh",
+    "Case study: Café Coffee Day after Siddhartha, vending machines",
+    "Swiggy teardown",
+    "Hidden giant: Elgi Equipments",
+    "GrowthCap Fund II ₹1,000 cr launch, ₹300 cr first close target",
+    "Not in India yet: WM (Waste Management) (Rollins skipped: Orkin India franchise)",
+    "Opportunity: EV repossession battery check and remarketing for fleet lenders",
+    "Shoffr premium EV cabs halt, NCLT",
+    "Rapido Ownly zero-commission expands to seven cities",
+    "Bosch split/bonus ex-date; SEBI bars 12 algo-tip sellers"
+   ]
   }
  ],
  "caseStudyQueue": [
-  "Café Coffee Day after V.G. Siddhartha",
   "Jet Airways' grounding",
   "Tata Nano: the ₹1 lakh car",
   "Dunzo's fall",
@@ -448,7 +494,6 @@
   "Paper Boat and the packaged-drinks shelf"
  ],
  "hiddenGiantQueue": [
-  "Elgi Equipments (air compressors)",
   "Galaxy Surfactants",
   "Ratnamani Metals & Tubes",
   "Fine Organic Industries",
@@ -466,7 +511,6 @@
  ],
  "notInIndiaQueue": [
   "Rollins (Orkin pest control)",
-  "Waste Management (US rubbish collection)",
   "Toast (restaurant software and payments)",
   "Chime (US neobank)",
   "Lemonade (app-based insurance)",

@@ -1,0 +1,1247 @@
+{
+ "no": 9,
+ "date": "2026-12-24",
+ "dateLabel": "Thursday 24 December 2026",
+ "lead": "belgian-family-money",
+ "alsoIn": [
+  "swiggy",
+  "mkt-delhi-ebus",
+  "bounce-sofina-eicher",
+  "shoffr-halt",
+  "cafe-coffee-day",
+  "mkt-liquidity-crunch"
+ ],
+ "sections": [
+  {
+   "key": "who-raised",
+   "name": "Who raised",
+   "blurb": "Startups that just raised money, and what they actually do.",
+   "items": [
+    {
+     "id": "bounce-sofina-eicher",
+     "amount": "About ₹245 crore ($27 million)",
+     "title": "Royal Enfield’s parent is paying up to ₹43 crore for 4.8% of Bounce, which rents electric scooters to delivery riders and made ₹44 crore of revenue last year",
+     "dek": "Sofina led the round and Eicher Motors joined as a strategic investor. The round reportedly values Bounce at about ₹1,000 crore, roughly 23 times FY26 revenue but about six times the run rate its CEO now claims.",
+     "stat": {
+      "v": "15,000 → 1 lakh",
+      "l": "electric scooters Bounce plans to run within 24 months"
+     },
+     "cos": [
+      {
+       "n": "Bounce",
+       "u": "https://www.bounceinfinity.com/",
+       "k": "site"
+      },
+      {
+       "n": "Eicher Motors",
+       "u": "https://www.screener.in/company/EICHERMOT/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "Bounce rents electric scooters by the day, mostly to gig workers and office commuters. A rider pays a daily plan (YourStory reported ₹230–285 a day when the service relaunched in Bengaluru in 2025) and the scooter simply won’t start once the plan runs out. On 23 December Entrackr reported that Bounce had raised $27 million, about ₹240–245 crore, led by Belgium’s Sofina, with Eicher Motors, Razor Capital and existing backers Accel and B Capital.",
+      "The interesting part is Eicher. It will put up to ₹43 crore into WickedRide Adventure Services, the company behind Bounce, for up to 4.8%. That implies a value of about ₹900 crore for the whole company (our arithmetic: ₹43 crore ÷ 4.8%), close to the roughly ₹1,000 crore valuation that Entrackr reported and the companies wouldn’t confirm.",
+      "The price only makes sense on the future. FY26 operating revenue was ₹44.05 crore, of which rentals were ₹35.78 crore, with EBITDA of ₹9.59 crore and a group net loss of ₹5.48 crore. The CEO now claims an annualised run rate of about ₹160 crore. So ₹1,000 crore is about 23 times last year’s revenue but about six times the claimed run rate (our arithmetic). The money is meant to take the fleet from 15,000 scooters to 1 lakh in two years.",
+      "Our reading: this is a rental business, so every new scooter is bought or leased before it earns, and the risk sits in the financing. The same week, Shoffr, an electric cab operator, stopped running after lenders began taking back its cars (see Shut down). Bounce has the advantage of a positive EBITDA line to borrow against; it will need it to buy 85,000 more scooters."
+     ],
+     "extra": {
+      "title": "Who puts in what",
+      "items": [
+       "Sofina: led the round (about ₹150 crore, per one report)",
+       "Eicher Motors: up to ₹43 crore for up to 4.8%",
+       "Razor Capital: new investor",
+       "Accel and B Capital: existing investors"
+      ],
+      "note": "Individual amounts other than Eicher’s are as reported, not confirmed by the companies."
+     },
+     "sources": [
+      {
+       "t": "Entrackr (first reported the round, FY26 financials)",
+       "u": "https://entrackr.com/news/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-the-round-12940405"
+      },
+      {
+       "t": "Inc42 (investors, Eicher as strategic investor)",
+       "u": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/"
+      },
+      {
+       "t": "INVC (Eicher’s up to ₹43 crore for 4.8%)",
+       "u": "https://www.internationalnewsandviews.com/bounce-raises-27-million-eicher-motors-to-take-up-to-4-8-stake-691c4dddfb37b2af3296/"
+      },
+      {
+       "t": "The Terminal (fleet plan 15,000 to 1 lakh)",
+       "u": "https://theterminal.space/startups/bounce-27-million-sofina-eicher-15000-to-100000-scooters"
+      },
+      {
+       "t": "YourStory, 2025 (Bounce Daily rental model and prices)",
+       "u": "https://yourstory.com/2025/06/bounce-daily-scooter-rentals-vivekananda-hallekere"
+      },
+      {
+       "t": "Implied value from Eicher’s stake and the revenue multiples are our arithmetic"
+      }
+     ]
+    },
+    {
+     "id": "hocco-sofina",
+     "amount": "₹460 crore (about $50 million)",
+     "title": "Hocco took ₹460 crore from Sofina, and ₹170 crore of it lets early angels cash out of a three-year-old ice cream brand",
+     "dek": "The Ahmedabad ice cream maker gets ₹290 crore of fresh money; the rest is a secondary sale. It reported net sales of over ₹530 crore in FY26, according to one media report.",
+     "stat": {
+      "v": "₹782 cr",
+      "l": "fresh capital Hocco has now raised in total"
+     },
+     "cos": [
+      {
+       "n": "Hocco",
+       "u": "https://www.hocco.in/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Hocco makes packaged ice cream: cones, kulfis, cake-sandwich bars and tubs, sold in shops in Gujarat and, outside it, largely through Blinkit, Zepto and Instamart. On 23 December Entrackr and YourStory reported a ₹460 crore investment from Sofina, the Brussels-listed holding company controlled by the Boël family. About ₹290 crore is primary capital and ₹170 crore buys shares from early angel investors.",
+      "Why the founder matters. Ankit Chona ran Havmor, the ice cream company his grandfather founded, until the family sold it to South Korea’s Lotte in 2017 for ₹1,020 crore; he started Hocco once his non-compete ended, so this is a second run at the same freezer cabinets. The pace shows it: the brand launched in October 2023, reached 20 states, more than 50,000 retail points and over 400 exclusive distributors, and reportedly crossed ₹530 crore of net sales in FY26. The cumulative fresh capital is now ₹782 crore.",
+      "The price moved too. In April Sauce VC put in ₹100 crore at a ₹2,500 crore valuation; this round’s valuation wasn’t disclosed. Our reading: ice cream is a cold-chain business, and the ₹290 crore is earmarked for factories and distribution, the costs that keep most new ice cream brands regional. The secondary slice, 37% of the round (our sum: ₹170 crore ÷ ₹460 crore), is the second big consumer round in two days to pay out early holders, after Traya on 22 December."
+     ],
+     "sources": [
+      {
+       "t": "Entrackr (first reported the round and its split)",
+       "u": "https://entrackr.com/news/ice-cream-brand-hocco-raises-rs-460-cr-from-sofina-12938683"
+      },
+      {
+       "t": "YourStory (round, Sofina)",
+       "u": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina"
+      },
+      {
+       "t": "StartupTalky (₹782 crore cumulative, footprint, 2028 target)",
+       "u": "https://startuptalky.com/news/hocco-sofina-rs-460-crore-investment-ice-cream-expansion/"
+      },
+      {
+       "t": "Storyboard18 (April 2026 round at ₹2,500 crore, FY26 sales report)",
+       "u": "https://www.storyboard18.com/brand-marketing/ice-cream-maker-hocco-raises-rs-460-crore-from-sofina-ws-l-117323.htm"
+      },
+      {
+       "t": "Social Samosa (October 2023 launch in Gujarat)",
+       "u": "https://www.socialsamosa.com/interviews/whats-new-question-that-drives-hocco-marketing-strategy-9635337"
+      },
+      {
+       "t": "YourStory, 2025 (Ankit Chona and Hocco)",
+       "u": "https://yourstory.com/2025/05/startup-ankit-chona-hocco-india-ice-cream-market"
+      },
+      {
+       "t": "Business Standard (Lotte buys Havmor for ₹1,020 crore, 2017)",
+       "u": "https://business-standard.com/article/companies/south-koreas-lotte-buys-havmor-ice-cream-for-rs-1-020-crore-117112300743_1.html"
+      },
+      {
+       "t": "Inc42 (Hocco after the non-compete)",
+       "u": "https://inc42.com/startups/decoding-hoccos-%E2%82%B91k-cr-road-map-in-the-next-three-years/"
+      },
+      {
+       "t": "Tracxn (Hocco profile and website)",
+       "u": "https://tracxn.com/d/companies/hocco/__hXEJ-bO-hzc4TgIf2U4aqzlWaXRWwjjbqeV9MHHq7R0"
+      },
+      {
+       "t": "Secondary share of the round is our sum"
+      }
+     ]
+    },
+    {
+     "id": "bergner-a91",
+     "amount": "₹250 crore (about $27 million)",
+     "title": "A91 put ₹250 crore into Bergner, a cookware company that earned ₹4 crore of profit on ₹255 crore of sales",
+     "dek": "The growth fund behind Blue Tokai and Giva is betting a Mumbai pots-and-pans brand can move from marketplaces into its own stores. The cheque is about the size of a year’s revenue.",
+     "stat": {
+      "v": "1.6%",
+      "l": "Bergner’s FY25 net margin (our sum: ₹4 crore ÷ ₹255 crore)"
+     },
+     "cos": [
+      {
+       "n": "Bergner India",
+       "u": "https://bergner.in/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Bergner India, based in Mumbai, sells stainless-steel, tri-ply and non-stick cookware through Amazon, Flipkart, retailers and its own site. On 22 December Business Standard reported that A91 Partners had invested ₹250 crore, partly new money and partly a purchase of shares from existing holders. Moneycontrol first reported the talks in May, at ₹200–250 crore.",
+      "The numbers explain the bet and the risk. Revenue rose 27% to ₹255 crore in FY25 from ₹200 crore, and profit rose to ₹4 crore from ₹1.5 crore, a margin of about 1.6% (our sum). Managing director Umesh Gupta has since cited about 30% growth, led by premium cookware. The plan is to reach 500 retail outlets by FY27.",
+      "Our reading: cookware is a category where listed rivals such as TTK Prestige and Stovekraft (Pigeon) already own the shelves, so A91 is paying for Bergner’s premium end, where prices are higher and the margins should be too. The test is whether the new stores lift that 1.6% margin or eat it."
+     ],
+     "sources": [
+      {
+       "t": "Business Standard (round, structure)",
+       "u": "https://www.business-standard.com/companies/news/a91-partners-invests-250-crore-in-premium-kitchenware-maker-bergner-india-126122201478_1.html"
+      },
+      {
+       "t": "YourStory (round)",
+       "u": "https://yourstory.com/2026/12/bergner-india-raises-rs-250-crore-from-a91-partners"
+      },
+      {
+       "t": "Inc42 (round)",
+       "u": "https://inc42.com/buzz/a91-partners-invests-%E2%82%B9250-cr-in-bergner-india/"
+      },
+      {
+       "t": "Whalesbook (FY25 revenue and profit, 500-outlet target)",
+       "u": "https://www.whalesbook.com/news/English/consumer-products/Bergner-Indias-Aggressive-Retail-Pivot-Faces-Scale-Hurdles/6a18097bc7466b1ac3b95674"
+      },
+      {
+       "t": "BW Retail World (Umesh Gupta on 30% growth)",
+       "u": "https://bwretailworld.com/fmcg/bergner-india-eyes-premium-growth-with-tri-ply-push"
+      },
+      {
+       "t": "bizzbuzz (bergner.in as official site)",
+       "u": "https://www.bizzbuzz.news/bizz-talk/from-budget-to-benefits-middle-income-buyers-seek-durable-safe-cookware-built-for-indian-kitchens-1385765"
+      },
+      {
+       "t": "Net margin is our sum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "markets",
+   "name": "Markets desk",
+   "blurb": "Yesterday on Dalal Street: what actually moved, and why it matters.",
+   "session": "Wednesday 23 December",
+   "headline": "A written answer in the Delhi Assembly, not an order, sent JBM Auto up 20%, while the Nifty rose 0.24% and IT was the only sector to fall",
+   "dek": "The Nifty closed at 25,526 and the Sensex at 82,965.33, snapping a two-day fall. Smallcaps rose 1.22%. Banks are short of cash on a scale not seen since 2010, and the RBI’s offers of money are not being fully taken.",
+   "strip": [
+    {
+     "n": "Nifty 50",
+     "v": "25,526.00",
+     "c": 0.24
+    },
+    {
+     "n": "Sensex",
+     "v": "82,965.33",
+     "c": 0.16
+    },
+    {
+     "n": "Nifty Midcap 100",
+     "v": "",
+     "c": 0.3
+    },
+    {
+     "n": "Nifty Smallcap 100",
+     "v": "",
+     "c": 1.22
+    },
+    {
+     "n": "Foreign investors (cash, provisional)",
+     "v": "+₹14 cr",
+     "flow": 1
+    },
+    {
+     "n": "Indian institutions (cash, provisional)",
+     "v": "+₹161 cr",
+     "flow": 1
+    },
+    {
+     "n": "Bank Nifty",
+     "v": "62,990.50",
+     "c": 0.4
+    }
+   ],
+   "sectors": [
+    {
+     "n": "Realty",
+     "c": 1.02
+    },
+    {
+     "n": "Auto",
+     "c": 0.9
+    },
+    {
+     "n": "Pharma",
+     "c": 0.6
+    },
+    {
+     "n": "Financial Services",
+     "c": 0.46
+    },
+    {
+     "n": "Bank",
+     "c": 0.4
+    },
+    {
+     "n": "IT",
+     "c": -1.28
+    }
+   ],
+   "sectorNote": "Index closes are from Kotak Neo’s closing bell and Business Today; midcap and smallcap moves from DSIJ and Business Today. Realty, Auto (ANI’s 0.90%; another source has 0.97%), Financial Services and IT are from ANI and DSIJ; Pharma from Multibagg’s market wrap; Bank Nifty from ANI. FII and DII figures are NSE provisional data as carried by Kotak Neo, Trendlyne and 5paisa.",
+   "stories": [
+    {
+     "id": "mkt-delhi-ebus",
+     "title": "JBM Auto hit its 20% limit and Olectra rose 15% because Delhi said it wants 6,130 more electric buses, but neither company has an order yet",
+     "dek": "The number came from the transport department’s reply to a question in the Delhi Assembly. Investors priced it as demand; it is a plan.",
+     "stat": {
+      "v": "6,130",
+      "l": "electric buses Delhi plans to add by FY29, on top of a fleet of over 7,000"
+     },
+     "cos": [
+      {
+       "n": "JBM Auto",
+       "u": "https://www.screener.in/company/JBMA/",
+       "k": "screener"
+      },
+      {
+       "n": "Olectra Greentech",
+       "u": "https://www.screener.in/company/OLECTRA/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "JBM Auto opened near ₹409 and closed at its 20% upper limit, around ₹492, on 1.86 crore shares; Olectra Greentech rose 14.9%. The trigger was a written reply in the Delhi Assembly: the transport department said Delhi added 1,383 electric buses in 2025 and 1,803 so far in 2026, and plans more than 6,130 by FY2028-29, taking the fleet towards 14,000.",
+      "The distinction matters for anyone chasing the move. A city’s plan becomes revenue for a bus maker only after a tender is floated and won, and no tender has been announced. Upstox and Business Today both note that the plan is not yet an order for either company.",
+      "What is real is the backlog: JBM Auto says it has orders for more than 10,000 buses and Olectra for over 8,500. Our reading: a 6,130-bus plan is smaller than either company’s existing order book, so the 20% move prices in a big share of a tender that doesn’t exist yet. JBM had touched a 52-week low earlier the same day, so part of the move may be sellers rushing to buy back, not fresh conviction."
+     ],
+     "sources": [
+      {
+       "t": "Upstox (Assembly reply, fleet numbers, no order yet)",
+       "u": "https://upstox.com/news/market-news/stocks/jbm-auto-olectra-greentech-shares-rally-up-to-19-delhi-plans-to-add-6-130-electric-buses-by-fy-29/article-205521/"
+      },
+      {
+       "t": "Business Today (stock moves, order books)",
+       "u": "https://www.businesstoday.in/markets/stocks/story/jbm-auto-olectra-greentech-ltd-shares-rallied-19-today-heres-why-575216-2026-12-23"
+      },
+      {
+       "t": "Business Standard (rally on high volumes)",
+       "u": "https://www.business-standard.com/markets/news/jbm-auto-olectra-shares-rally-up-to-19-in-a-weak-market-on-high-volumes-126122300528_1.html"
+      },
+      {
+       "t": "Equitypandit (52-week low before recovery)",
+       "u": "https://www.equitypandit.com/jbm-auto-shares-rally-19-stock-hits-fresh-52-week-low-before-sharp-recovery/"
+      },
+      {
+       "t": "Comparison of the plan with order books is our reading"
+      }
+     ]
+    },
+    {
+     "id": "mkt-liquidity-crunch",
+     "title": "Banks are short of ₹3.4 lakh crore, the most since March 2010, yet the RBI’s 14-day money auctions are going undersubscribed",
+     "dek": "Advance tax and GST moved cash into government accounts and the government hasn’t spent it back. The RBI held another ₹50,000 crore 14-day repo on 23 December.",
+     "stat": {
+      "v": "₹3.4 lakh cr",
+      "l": "banking system liquidity deficit on 21 December, the widest since March 2010"
+     },
+     "body": [
+      "Liquidity is the spare cash banks hold at the RBI. On 21 December the system was short of about ₹3.4 lakh crore, measured by banks’ net borrowing from the RBI, according to Bloomberg data reported by Business Today; another report put it at ₹3.52 lakh crore on 22 December. The causes are seasonal and structural at once: mid-December advance tax and GST payments moved money from bank accounts to the government’s account at the RBI, the government has been slow to spend, and loans have been growing faster than deposits.",
+      "The puzzle is the auctions. The RBI has offered up to ₹2.25 lakh crore through temporary operations since Monday, and held a ₹50,000 crore 14-day variable-rate repo on 23 December, reversing on 6 January. Yet the previous 14-day auction drew only ₹45,590 crore of bids against ₹50,000 crore on offer.",
+      "Our reading: banks short of cash prefer the RBI’s overnight window over locking in two-week money at a time when government spending could refill the system any day. For investors, the effect shows up in short-term rates: certificates of deposit and commercial paper get more expensive, which hits NBFCs that borrow short. We last covered this on 20 December at ₹2.85 lakh crore; the gap has since grown by about ₹55,000 crore (our arithmetic)."
+     ],
+     "sources": [
+      {
+       "t": "Business Today explainer (₹3.4 lakh crore, causes, ₹2.25 lakh crore offered)",
+       "u": "https://businesstoday.in/latest/economy/story/bt-explainer-indias-banking-liquidity-deficit-hits-17-year-high-of-rs-3-4-lakh-crore-whats-behind-the-cash-crunch-574971-2026-12-22"
+      },
+      {
+       "t": "EconoTimes (₹50,000 crore 14-day repo on 23 December, reversal 6 January)",
+       "u": "https://econotimes.com/RBI-Sets-50-000-Crore-14-Day-Repo-Auction-for-Dec-23-1788829"
+      },
+      {
+       "t": "Tulsian AI (previous auction’s ₹45,590 crore of bids)",
+       "u": "https://news.tulsian.ai/news/macro/rbi-announces-50-000-cr-14-day-vrr-auction.html"
+      },
+      {
+       "t": "Big Breaking Wire (₹3.52 lakh crore on 22 December)",
+       "u": "https://bigbreakingwire.in/rbi-plans-fresh-repo-as-cash-deficit-hits-3-52-lakh-crore/"
+      },
+      {
+       "t": "Why banks skip term repos and the change since 20 December are our reading and arithmetic"
+      }
+     ]
+    }
+   ],
+   "tidbits": [
+    {
+     "t": "Bosch rose about 17% on screens, but only because the stock went ex-date for a 1:5 split and a 3:1 bonus; neither changes what a shareholder owns.",
+     "s": {
+      "t": "Equitypandit",
+      "u": "https://www.equitypandit.com/bosch-shares-surge-12-on-stock-split-and-bonus-ex-date/"
+     }
+    },
+    {
+     "t": "SEBI barred 12 entities and impounded ₹47.59 crore for selling stock tips dressed up as algorithmic trading software.",
+     "s": {
+      "t": "Business Standard",
+      "u": "https://www.business-standard.com/markets/news/sebi-bars-12-over-alleged-stock-tips-in-algo-guise-impounds-47-59-crore-126122300923_1.html"
+     }
+    },
+    {
+     "t": "Shalimar Paints rose 6% after announcing about €10.62 million of export orders and a ₹50.30 crore domestic order, a day after falling nearly 20% on rumours of Enforcement Directorate raids.",
+     "s": {
+      "t": "Business Today",
+      "u": "https://www.businesstoday.in/markets/stocks/story/shalimar-paints-shares-jump-6-as-subsidiaries-bag-orders-worth-eu10-62-million-575201-2026-12-23"
+     }
+    },
+    {
+     "t": "Tech Mahindra led the IT fall, down about 2.2% in early trade; the sector has fallen on 8 of the last 9 sessions. We couldn’t find a single new trigger for Wednesday’s drop.",
+     "s": {
+      "t": "Business Upturn",
+      "u": "https://businessupturn.com/finance/stock-market/it-stocks-today-december-23-tech-mahindra-falls-2-21-wipro-drops-0-91-infosys-down-0-69-intellect-design-gains-1-86/"
+     }
+    },
+    {
+     "t": "Coming up: Sagar Defence’s ₹3,409 crore IPO closes today after bids for only about 0.15 times the shares on offer by day two, with no institutional bids; allotment is due on 28 December and listing on 30 December.",
+     "s": {
+      "t": "ScanX",
+      "u": "https://scanx.trade/stock-market-news/ipo/sagar-defence-engineering-ipo-day-2-subscribed-0-15x-qib-demand-check-allotment-status/59551284"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "t": "Kotak Neo closing bell",
+     "u": "https://www.kotakneo.com/news/market-news/closing-bell-23-december-2026-sensex-snaps-two-day-losing-streak-gains-134-points-nifty-above-25500/"
+    },
+    {
+     "t": "Business Today closing bell",
+     "u": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-settle-with-mild-gains-after-two-day-fall-what-lies-ahead-for-d-street-575354-2026-12-23"
+    },
+    {
+     "t": "DSIJ closing bell",
+     "u": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-and-sensex-end-higher-realty-stocks-gain-102-it-falls-128-61156"
+    },
+    {
+     "t": "ANI market close",
+     "u": "https://www.aninews.in/news/business/indian-markets-erase-opening-losses-sensex-gains-134-points-nifty-rises-61-points-by-closing20261223155416/"
+    },
+    {
+     "t": "Multibagg (pharma, top gainers)",
+     "u": "https://www.multibagg.ai/market-pulse/articles/top-gainers-india-today-2026-12-23-2"
+    },
+    {
+     "t": "Kotak Neo FII/DII data (provisional)",
+     "u": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+    },
+    {
+     "t": "Trendlyne FII/DII data (provisional)",
+     "u": "https://trendlyne.com/macro-data/fii-dii/latest/cash-pastmonth/"
+    }
+   ]
+  },
+  {
+   "key": "explained",
+   "name": "Explained",
+   "blurb": "The week’s business news, and the hidden reason behind it.",
+   "items": [
+    {
+     "id": "belgian-family-money",
+     "title": "Two Belgian family fortunes wrote ₹1,205 crore of cheques to Indian consumer brands in two days, and ₹520 crore of it went to sellers, not the companies",
+     "dek": "Verlinvest (Traya) and Sofina (Hocco and Bounce) are evergreen: they invest their families’ own money and have no fund deadline. That is exactly what lets them buy out VCs who do.",
+     "stat": {
+      "v": "₹1,205 cr",
+      "l": "invested by Verlinvest and Sofina in Traya, Hocco and Bounce on 22–23 December (our sum)"
+     },
+     "cos": [
+      {
+       "n": "Traya",
+       "u": "https://traya.health/",
+       "k": "site"
+      },
+      {
+       "n": "Hocco",
+       "u": "https://www.hocco.in/",
+       "k": "site"
+      },
+      {
+       "n": "Bounce",
+       "u": "https://www.bounceinfinity.com/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "On 22 December Verlinvest put ₹500 crore into Traya, the hair-care company. On 23 December Sofina put ₹460 crore into Hocco and led a ₹245 crore round in Bounce. That is ₹1,205 crore in two days from two Brussels investors (our sum). Of it, ₹520 crore bought existing shares rather than new ones: ₹350 crore in Traya and ₹170 crore in Hocco (our sum).",
+      "The hidden reason is who these investors are. Verlinvest is the investment vehicle of the de Spoelberch family, among the founders of AB InBev, and describes itself as a family-backed evergreen investor founded in 1995. Sofina, founded in 1898, is a Brussels-listed holding company about 55% owned by the Boël family. Neither runs a fund that must return money in ten years. A VC fund in year seven or eight does, which makes it a willing seller, and an evergreen buyer can wait for the IPO the fund can’t.",
+      "Both have done this in India before, with mixed results. Verlinvest backed Sula in 2010 and Epigamia in 2016 and says India is its winning market in Asia. Sofina put money into Byju’s in 2016, an investment since badly impaired. Our reading: the secondary slices are the tell. When patient family money buys out early VCs in consumer brands, it is a bet that these companies will be worth more as private companies for longer, and it gives the VCs the exits that India’s funds have been slow to deliver."
+     ],
+     "sources": [
+      {
+       "t": "Entrackr (Hocco round and split)",
+       "u": "https://entrackr.com/news/ice-cream-brand-hocco-raises-rs-460-cr-from-sofina-12938683"
+      },
+      {
+       "t": "Entrackr (Bounce round)",
+       "u": "https://entrackr.com/news/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-the-round-12940405"
+      },
+      {
+       "t": "Indian Retailer (Traya ₹500 crore round)",
+       "u": "https://indianretailer.com/news/funding-alert-hair-health-startup-traya-raises-rs-500-cr-reports-rs-585-cr-revenue"
+      },
+      {
+       "t": "YourStory (Verlinvest’s evergreen model)",
+       "u": "https://yourstory.com/2023/09/global-investment-firm-verlinvest-evergreen-investments-startup"
+      },
+      {
+       "t": "Business Standard (Verlinvest’s India portfolio, 2017)",
+       "u": "https://www.business-standard.com/article/companies/verlinvest-bets-on-india-s-consumer-story-117110900039_1.html"
+      },
+      {
+       "t": "Business Standard (Verlinvest doubling India bets)",
+       "u": "https://www.business-standard.com/industry/news/belgium-s-verlinvest-to-double-its-bets-in-india-s-growing-consumer-market-124100400381_1.html"
+      },
+      {
+       "t": "Grokipedia (Sofina history, Boël holding, Byju’s)",
+       "u": "https://grokipedia.com/page/Sofina"
+      },
+      {
+       "t": "Totals and secondary amounts are our sums; the reason is our reading"
+      }
+     ]
+    },
+    {
+     "id": "core-sector-fertiliser",
+     "title": "Fertiliser output fell 20.5% in November, the worst of India’s eight core industries, a month after it grew 15.4%",
+     "dek": "Core-sector growth halved to 4.5%. Natural gas output, the main raw material for urea, fell about 11% in the same month.",
+     "stat": {
+      "v": "−20.5%",
+      "l": "fertiliser output in November 2026, year on year"
+     },
+     "body": [
+      "The eight core industries (coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity) are the heavy base of India’s industrial production index, so their monthly number is an early read on factory output. On 21 December the commerce ministry said growth slowed to a six-month low of 4.5% in November from an upwardly revised 11.6% in October, with eight of the nine series it reports weakening.",
+      "The fall was led by fertilisers, down 20.5% after growing 15.4% in October, and down 9.9% for April to November. Natural gas fell about 11%, which one report called its worst reading in the current series. Electricity was the only strong line, up 12.1%, helped by demand during a weak monsoon. ICRA’s Aditi Nayar put the broad slowdown down to more holidays in November than a year earlier.",
+      "Our reading: holidays explain a dip, not a 20% drop in one industry. Urea plants run on natural gas, and gas output fell in the same month, although no source we found has tied the two together, so treat this as a question, not an answer. It matters because India imports what it doesn’t make: an India Ratings economist warned the fertiliser contraction could worsen the current account this year, just as the oil bill is already up."
+     ],
+     "sources": [
+      {
+       "t": "ANI (4.5% growth, fertiliser −20.5%)",
+       "u": "https://www.aninews.in/news/business/indias-core-sector-growth-slows-to-45-in-november-as-fertiliser-cement-output-contracts20261221172913/"
+      },
+      {
+       "t": "The Wire (natural gas and sector detail)",
+       "u": "https://m.thewire.in/article/economy/growth-in-indias-core-industrial-sectors-falls-to-six-month-low-of-4-55-in-november"
+      },
+      {
+       "t": "Dainik Jagran English (October 15.4%, April–November −9.9%)",
+       "u": "https://english.dainikjagranmpcg.com/business/indias-core-sector-growth-slows-to-45-in-november-as/article-53195"
+      },
+      {
+       "t": "Zee Business (electricity 12.1%, eight of nine weaker)",
+       "u": "https://www.zeebiz.com/economy-infra/news-indias-core-sector-growth-nearly-halved-to-45-in-november-from-116-in-october-which-industries-dragged-407430"
+      },
+      {
+       "t": "Univest (India Ratings on the current account)",
+       "u": "https://univest.in/blogs/india-current-account-deficit-at-19-2-billion-dollars-in-q2-fy27-services-surplus-fdi-and-rupee"
+      },
+      {
+       "t": "Gas-to-urea link is our reading, not a sourced finding"
+      }
+     ]
+    },
+    {
+     "id": "reliance-network18",
+     "title": "Reliance paid ₹1,779 crore for 50.94% of Network18 to companies it already controls, and sold Web18 for ₹1 lakh the day before",
+     "dek": "Reliance’s total stake didn’t change. The deal removes six holding entities that sat between Reliance and the media company.",
+     "stat": {
+      "v": "₹1 lakh",
+      "l": "price Reliance’s subsidiary paid Network18 for Web18 Digital Services"
+     },
+     "cos": [
+      {
+       "n": "Network18",
+       "u": "https://www.screener.in/company/NETWORK18/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "On 23 December NSE block-deal data showed Reliance Industries buying 78.55 crore Network18 shares at an average ₹22.65, or ₹1,779 crore, from six promoter-group entities. Before the trade those entities held 50.94% and Reliance itself held nothing directly, even though it counted as a promoter. After it, Reliance holds the 50.94% and the group total is the same.",
+      "A day earlier Network18 sold Web18 Digital Services to Reliance Strategic Business Ventures, a wholly owned Reliance subsidiary, for ₹1 lakh. Web18 had no turnover in FY26 and a net worth of ₹3,059 on the filing’s figures, a dormant shell carrying a name about 20 years old.",
+      "Our reading: these are housekeeping moves that change who signs, not who owns. Holding a listed company through layers of trusts and private companies costs money and makes every related-party approval more complicated; holding it directly makes later moves, a merger or a delisting, simpler. Minority shareholders should watch for that next step, not this one."
+     ],
+     "sources": [
+      {
+       "t": "PSU Watch (block deal, 78.55 crore shares at ₹22.65)",
+       "u": "https://psuwatch.com/newsupdates/ril-acquires-5094-stake-in-network18-for-rs-1779-crore-consolidates-promoter-holding"
+      },
+      {
+       "t": "SquawkNews (six promoter entities)",
+       "u": "https://squawknews.com/news/1147892-ril-acquires-50-94-stake-in-network18-from-six-promoter-entities-for-1-779-crore"
+      },
+      {
+       "t": "afaqs (Web18 sold for ₹1 lakh)",
+       "u": "https://www.afaqs.com/news/media/network18-sells-web18-to-reliance-arm-for-rs-1-lakh-12939616"
+      },
+      {
+       "t": "Network18 BSE filing (Web18 sale terms, turnover, net worth)",
+       "u": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/570e3b75-628a-4bf5-a841-3aabed425c8e.pdf"
+      },
+      {
+       "t": "BestMediaInfo (Web18’s history)",
+       "u": "https://bestmediainfo.com/mediainfo/mediainfo-digital/network18-sells-web18-for-rs-1-lakh-after-20-years-12938844"
+      },
+      {
+       "t": "Why Reliance simplified the holding is our reading"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "case-study",
+   "name": "Business case study",
+   "blurb": "One company each issue: how it won, or where it went wrong.",
+   "items": [
+    {
+     "id": "cafe-coffee-day",
+     "title": "Café Coffee Day now runs 131 vending machines for every café, and that is the business that survived ₹6,550 crore of debt",
+     "dek": "Seven years after V.G. Siddhartha’s death, the café operator is profitable again: ₹14 crore on ₹1,094 crore of revenue in FY26. It got there by selling almost everything that wasn’t coffee.",
+     "stat": {
+      "v": "55,802",
+      "l": "Coffee Day vending machines at March 2026, against 424 cafés"
+     },
+     "cos": [
+      {
+       "n": "Coffee Day Enterprises",
+       "u": "https://www.screener.in/company/COFFEEDAY/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "In July 2019 V.G. Siddhartha, who built Café Coffee Day into India’s largest café chain, died, leaving a letter that described pressure from lenders and a private-equity partner. His group, Coffee Day Enterprises, owed about ₹6,550 crore at March 2019. It was not only a coffee company: it owned a Bengaluru tech park, a logistics firm, hotels and, until that year, 20.32% of the IT company Mindtree.",
+      "The rescue was a fire sale run in order of liquidity. The Mindtree stake had already gone to L&T for about ₹3,200 crore. In August 2019 the Global Village tech park was agreed to Blackstone at a valuation between ₹2,600 crore and ₹3,000 crore, against the ₹3,600 crore Siddhartha’s letter had put on it. Malavika Hegde, his widow, later became chief executive and has led the clean-up since.",
+      "Then came the forensic part. In January 2023 SEBI found that ₹3,535 crore had been moved from seven subsidiaries to Mysore Amalgamated Coffee Estates, a promoter-linked company, fined the listed company ₹26 crore and told it to recover the money. Lenders kept testing the company in court: IndusInd Bank’s insolvency case against the café arm was set aside in 2023, and IDBI Trusteeship’s ₹228 crore claim against the parent ended with the NCLAT setting aside insolvency in early 2025 and a ₹205 crore settlement.",
+      "What is left is smaller and different. Coffee Day Global ended FY26 with 424 cafés, down from 435, and average daily sales per café barely moved, to ₹21,101 from ₹21,016. But it ran 55,802 vending machines, up from 54,100, which is about 131 machines per café (our sum). Revenue rose 5.7% to ₹1,094 crore, EBITDA rose 27% to ₹198 crore and the café company made a ₹14 crore profit. The listed parent reported ₹210 crore of net profit after a ₹143 crore loss the year before.",
+      "The lesson is about what debt does to a consumer brand. Siddhartha financed cafés, real estate and investments from one group, so trouble in one part squeezed everything. Our reading: the cafés, which need steady spending to stay modern, were starved of it while newer chains competed for the same customer, and vending machines in offices needed far less, which is why that business grew while the café count fell.",
+      "The debt is now small: about ₹259 crore of borrowings were outstanding at December 2025, according to one analysis, with covenant breaches on some loans. We think Café Coffee Day has survived as a coffee-supply business with a café brand on top, not as the café chain it was. The vending network, steady and unglamorous, is what made the comeback possible, and it is what any future buyer would actually be paying for."
+     ],
+     "sources": [
+      {
+       "t": "Business Standard (₹6,550 crore debt, March 2019)",
+       "u": "https://www.business-standard.com/article/companies/curious-case-of-ccd-founder-v-g-siddhartha-was-under-heavy-debt-burden-119073000404_1.html"
+      },
+      {
+       "t": "Business Standard (Mindtree stake and finances)",
+       "u": "https://www.business-standard.com/amp/article/companies/v-g-siddhartha-s-financials-stayed-weak-after-selling-his-mindtree-stake-119073001429_1.html"
+      },
+      {
+       "t": "Business Standard (Global Village tech park to Blackstone)",
+       "u": "https://www.business-standard.com/article/companies/coffee-day-to-sell-global-village-tech-park-to-blackstone-for-rs-3-000-cr-119081401860_1.html"
+      },
+      {
+       "t": "The News Minute (Siddhartha’s letter and debt reduction)",
+       "u": "https://www.thenewsminute.com/article/how-coffee-day-s-vg-siddhartha-was-desperately-trying-pare-down-mounting-debt-106376"
+      },
+      {
+       "t": "ThePrint (SEBI order, ₹3,535 crore, ₹26 crore fine)",
+       "u": "https://theprint.in/economy/sebi-slaps-rs-26-crore-fine-on-coffee-day-enterprises/1332783/"
+      },
+      {
+       "t": "LegalIntel (NCLAT sets aside insolvency, IDBI Trusteeship)",
+       "u": "https://www.legalintel.in/nclat-sets-aside-insolvency-proceedings-against-coffee-day-enterprises-ltd-cdel"
+      },
+      {
+       "t": "Business Standard (₹205 crore IDBI Trusteeship settlement)",
+       "u": "https://www.business-standard.com/amp/markets/capital-market-news/coffee-day-rallies-after-board-nod-to-settle-debt-obligation-of-idbi-trusteeship-125031800472_1.html"
+      },
+      {
+       "t": "Deccan Herald (FY26 results, cafés, vending, daily sales)",
+       "u": "https://www.deccanherald.com/business/cafe-coffee-day-brews-a-comeback-swings-back-to-profit-in-fy26-as-revenue-crosses-rs-1094-crore-4022428"
+      },
+      {
+       "t": "HDFC Sky (FY26 results, parent profit)",
+       "u": "https://hdfcsky.com/news/coffee-day-global-returns-to-profit-in-fy26-revenue-rises-5-7percent-to-rs-1094-crore"
+      },
+      {
+       "t": "The CEO Register (Malavika Hegde’s role)",
+       "u": "https://theceoregister.com/malavika-hegde-how-she-helped-cafe-coffee-day-recover-from-%E2%82%B97000-crore-debt/"
+      },
+      {
+       "t": "Corpwhizz (₹259 crore borrowings at December 2025)",
+       "u": "https://corpwhizz.com/2026/03/07/from-indias-coffee-pioneer-to-a-brand-fighting-for-survival/"
+      },
+      {
+       "t": "Machines per café is our sum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "teardown",
+   "name": "Business model teardown",
+   "blurb": "One company a day, taken apart: who pays whom, what one unit earns, and what could break it.",
+   "item": {
+    "id": "swiggy",
+    "company": "Swiggy",
+    "ticker": "NSE: SWIGGY",
+    "cos": [
+     {
+      "n": "Swiggy",
+      "u": "https://www.screener.in/company/SWIGGY/",
+      "k": "screener"
+     }
+    ],
+    "title": "Swiggy’s food business earned ₹341 crore last quarter and Instamart lost ₹895 crore: each grocery order wiped out the profit on about four food orders",
+    "dek": "Food delivery keeps a record ₹3.40 of every ₹100 ordered. Quick commerce, now almost as big by order value, loses about ₹9.70 per ₹100. Swiggy says the Instamart losses peaked in the July–September quarter.",
+    "stat": {
+     "v": "₹3.40",
+     "l": "Swiggy’s adjusted EBITDA on every ₹100 of food ordered, July–September 2026"
+    },
+    "facts": [
+     {
+      "l": "Revenue",
+      "v": "₹23,053 cr",
+      "n": "FY26, up 51%"
+     },
+     {
+      "l": "Net loss",
+      "v": "₹4,154 cr",
+      "n": "FY26, from ₹3,117 cr"
+     },
+     {
+      "l": "Food delivery order value",
+      "v": "₹10,054 cr",
+      "n": "Q2 FY27, up 17.7%"
+     },
+     {
+      "l": "Food take rate",
+      "v": "26.1%",
+      "n": "Q2 FY27, a record, helped by ads"
+     },
+     {
+      "l": "Instamart adjusted EBITDA",
+      "v": "−₹895 cr",
+      "n": "Q2 FY27, about −9.7% of order value"
+     },
+     {
+      "l": "Dark stores",
+      "v": "1,240",
+      "n": "1,192 orders per store per day, Q2 FY27"
+     }
+    ],
+    "money": {
+     "title": "Follow ₹100 of food ordered on Swiggy (July–September 2026)",
+     "rows": [
+      {
+       "l": "Restaurants, taxes and customer discounts",
+       "v": 73.9
+      },
+      {
+       "l": "Delivery riders, payment fees and other per-order costs",
+       "v": 18.4
+      },
+      {
+       "l": "Technology, staff, marketing and overheads",
+       "v": 4.3
+      },
+      {
+       "l": "Adjusted EBITDA kept by Swiggy",
+       "v": 3.4
+      }
+     ],
+     "note": "Swiggy reports a 26.1% take rate, a 7.7% contribution margin and a 3.4% adjusted EBITDA margin, all as shares of food delivery order value. The rows are our sums from those three figures: 100 − 26.1, 26.1 − 7.7 and 7.7 − 3.4. Order value includes taxes and packaging, so the first row is not all restaurant income."
+    },
+    "parts": [
+     {
+      "h": "The short version",
+      "body": [
+       "Swiggy runs three businesses on one app: food delivery from restaurants, Instamart (groceries and more in about ten minutes from dark stores, small warehouses closed to the public) and Dineout (restaurant bookings and events). Customers pay Swiggy the full order value; Swiggy keeps a commission from restaurants, delivery and platform fees from customers, and ad money from brands, and passes the rest to restaurants and riders.",
+       "In FY26 revenue was ₹23,053 crore and the net loss ₹4,154 crore. The split inside that loss is the whole story: food delivery made a record ₹341 crore of adjusted EBITDA in July–September 2026, while Instamart lost ₹895 crore."
+      ]
+     },
+     {
+      "h": "Where it came from",
+      "body": [
+       "Sriharsha Majety and Nandan Reddy, both from BITS Pilani, first built Bundl, an e-commerce shipping service, which they shut in 2014. They kept the logistics idea and pointed it at restaurants, bringing in Rahul Jaimini, who had left Myntra, to build the app. Swiggy launched in Bengaluru in August 2014.",
+       "The bet that worked, in our reading, was owning the delivery: running its own riders let Swiggy promise a delivery time and serve restaurants that had no delivery staff of their own. That fleet is also what made Instamart possible a few years later: the same riders can carry groceries."
+      ]
+     },
+     {
+      "h": "How the money moves",
+      "body": [
+       "On food, Swiggy’s take rate (revenue as a share of order value) was 26.1% in July–September 2026, a record, helped by restaurants paying for ads. Out of that it pays riders, payment gateways and customer support, leaving a contribution margin of 7.7% of order value. After technology, staff, marketing and head office, 3.4% is left as adjusted EBITDA, a measure that excludes share-based pay.",
+       "Instamart works differently. Order value was ₹9,230 crore in the quarter, but revenue only ₹1,307 crore, because until now Swiggy has acted as a marketplace that earns a commission on sellers’ goods. Its contribution margin was −1.0% of order value: on the average order Swiggy lost money even before paying for head office. It is now switching to owning inventory, which it says could add about 0.8 percentage points of margin once complete, over two to three quarters."
+      ]
+     },
+     {
+      "h": "One order of each",
+      "body": [
+       "A food order averaged ₹484 in FY26. At this quarter’s margins, Swiggy keeps about ₹126 of revenue, about ₹37 after delivery and other per-order costs, and about ₹16 of adjusted EBITDA on it (our arithmetic, applying Q2 FY27 margins to the FY26 average order).",
+       "An Instamart order averaged ₹708. Dividing order value by that gives about 13 crore Instamart orders in the quarter, and the ₹895 crore loss works out to about ₹69 per order (our arithmetic). So each Instamart order cost roughly what four food orders earned (our sum: ₹69 ÷ ₹16). The dark stores are busy, 1,192 orders a day each across 1,240 stores, so the problem is margin per order, not volume."
+      ]
+     },
+     {
+      "h": "The flywheel",
+      "body": [
+       "What compounds is the shared fleet and the shared customer. Swiggy had 27.8 million monthly transacting users across the platform in Q2 FY27, up 21%, and 19.8 million on food. A customer who uses both food and Instamart is cheaper to keep, riders get more orders per hour, and restaurants and brands pay more for ads because the audience is bigger. Ads are why the food take rate keeps rising.",
+       "The moat in food is real but narrow: a two-player market with Eternal’s Zomato, where both now earn money, and where the cost of matching their rider networks in hundreds of cities is the barrier to entry. Instamart has no such moat yet: Blinkit and Zepto run the same model, so it still has to buy share with discounts and new stores (our reading)."
+      ]
+     },
+     {
+      "h": "What could break it",
+      "body": [
+       "The bear case is that Instamart keeps losing more than food earns. Eternal’s Blinkit made an adjusted EBITDA profit of ₹184 crore in the same quarter, so the gap is execution and scale, not the model. Swiggy raised ₹10,000 crore through a share sale in late 2025 and sold its Rapido stake for about ₹2,400 crore, giving it pro forma cash of about ₹15,900 crore at December 2025, but losses of close to ₹900 crore a quarter in one business use that up quickly.",
+       "Food has a new threat too. Rapido’s Ownly charges restaurants no commission, and on 16 December expanded from Bengaluru to seven more cities, including Delhi and Mumbai (see Just launched). If restaurants move orders there, Swiggy’s record 26.1% take rate is the number that gets squeezed."
+      ]
+     }
+    ],
+    "verdict": "Swiggy is a profitable food company paying for an unprofitable grocery company, and investors are being asked to trust that the second one turns. We think the food business is worth backing: margins keep rising and management’s 5% steady-state target looks reachable. The stock depends on Instamart, and the evidence so far is mixed: losses grew from ₹778 crore in April–June to ₹895 crore, even as management said this was the peak. The switch to owning inventory is the right move, but it is a two-to-three-quarter project, so the proof arrives in the second half of 2027, not now.",
+    "watch": [
+     "Instamart adjusted EBITDA in Q3 FY27, against management’s promise of about a 1 percentage point improvement",
+     "Instamart contribution margin, now −1.0% of order value",
+     "Food take rate after Ownly’s expansion, now 26.1%",
+     "Cash on the balance sheet against the quarterly Instamart loss"
+    ],
+    "sources": [
+     {
+      "t": "Swiggy Q2 FY27 shareholder letter (segment figures, take rate, margins, dark stores, users)",
+      "u": "https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf"
+     },
+     {
+      "t": "Business Standard (Q2 FY27 loss and revenue)",
+      "u": "https://www.business-standard.com/companies/quarterly-results/swiggy-q2fy27-results-net-loss-narrows-to-922-cr-revenue-rises-36-126102200946_1.html"
+     },
+     {
+      "t": "CIOL (food ₹341 crore, Instamart −₹895 crore)",
+      "u": "https://www.ciol.com/news/swiggy-q2-food-ebitda-hits-341-cr-instamart-loss-895-cr-12741327"
+     },
+     {
+      "t": "Finology Ticker (Instamart revenue and order value, outlook, Blinkit comparison)",
+      "u": "https://ticker.finology.in/discover/market-update/swiggy-q2-fy27-results-analysis"
+     },
+     {
+      "t": "Swiggy FY26 annual report",
+      "u": "https://www.swiggy.com/corporate/wp-content/uploads/2026/07/annual-report-2025-26.pdf"
+     },
+     {
+      "t": "ScanX (FY26 revenue and loss)",
+      "u": "https://scanx.trade/stock-market-news/companies/swiggy-reports-fy26-consolidated-revenue-of-23-053-crore-net-loss-at-4-154-crore-as-quick-commerce-expansion-weighs-on-profitability/39789866"
+     },
+     {
+      "t": "Storyboard18 (FY26 food average order value ₹484)",
+      "u": "https://www.storyboard18.com/advertising/swiggy-boosts-ad-spend-55-revenue-up-51-losses-widen-swiggy-ad-spend-revenue-losses-ws-l-105423.htm"
+     },
+     {
+      "t": "Startup Story Media (December 2025 cash, QIP proceeds)",
+      "u": "https://startupstorymedia.com/with-rs-908-cr-loss-in-q3-fy26-swiggy-instamart-profitability-remains-elusive/"
+     },
+     {
+      "t": "Business Standard (Rapido stake sale)",
+      "u": "https://www.business-standard.com/amp/markets/news/swiggy-sells-rapido-stake-restructures-instamart-to-raise-rs-2-400-crore-125092401204_1.html"
+     },
+     {
+      "t": "Entrepreneur India (founding story)",
+      "u": "https://india.entrepreneur.com/en-in/news-and-trends/decoding-swiggy-the-unfathomable-story/325292"
+     },
+     {
+      "t": "Deccan Herald (Ownly expansion)",
+      "u": "https://www.deccanherald.com/business/companies/rapidos-ownly-expands-zero-commission-model-to-seven-cities-after-1-crore-bengaluru-orders-4256010"
+     },
+     {
+      "t": "Our sums: the ₹100 rows, per-order figures, Instamart order count and the four-to-one ratio"
+     }
+    ]
+   }
+  },
+  {
+   "key": "hidden-giant",
+   "name": "Hidden giant",
+   "blurb": "A company you’ve probably never heard of that makes serious money.",
+   "items": [
+    {
+     "id": "elgi-equipments",
+     "title": "A Coimbatore company is the world’s sixth-largest maker of air compressors, and earned ₹430 crore last year making the part most rivals buy",
+     "dek": "Elgi Equipments’ revenue rose 13% to about ₹3,951 crore in FY26. It designs and builds its own airends, the screw-shaped heart of a compressor, which only a small group of companies worldwide can do.",
+     "stat": {
+      "v": "15.2%",
+      "l": "segment profit margin on Elgi’s ₹3,613 crore of compressor sales in FY26 (our sum)"
+     },
+     "cos": [
+      {
+       "n": "Elgi Equipments",
+       "u": "https://www.screener.in/company/ELGIEQUIP/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "Compressed air drives factory tools, paint guns, packaging lines and dentists’ drills. Elgi Equipments makes the machines that produce it, from small piston units to large oil-free screw compressors, and sells them in India, the US, Europe and Australia. It describes itself as the sixth-largest air compressor supplier in the world and the second-largest in India, with about 20% of the Indian market.",
+      "FY26 was its best year. Consolidated revenue rose about 13% to roughly ₹3,951 crore and profit after tax rose about 23% to ₹430 crore. The compressor business alone sold ₹3,613 crore and earned ₹548 crore of segment profit, a 15.2% margin (our sum); a smaller automotive-equipment arm, which makes garage tools, sold ₹339 crore. India and the US drove growth while Europe and Australia were weaker.",
+      "Why it’s hard to copy. The airend is the pair of meshing screws that actually squeezes the air, and it is where efficiency, noise and life are decided. Elgi says it spent 30 years learning to design and make its own, which puts it in a small group of global firms; many compressor brands buy theirs. It makes them at a plant in Kinathukadavu near Coimbatore set up in 2011–12, and since 2007 it has even built some of its own production machinery.",
+      "Distribution was bought, not built. Elgi acquired Rotair in Italy and Patton’s in the US in 2012–13, and Pulford Air and Gas, a Sydney distributor founded in 1925, in 2018. Our reading: owning both the hardest part to make and the dealers who service the machines is what lets a company from Coimbatore compete with Atlas Copco and Ingersoll Rand. Its stated goal is to be in the global top three by 2035; the risk is that Europe, already weak, stays that way while it spends on expansion."
+     ],
+     "sources": [
+      {
+       "t": "ICICI Direct (FY26 and Q4 results)",
+       "u": "https://www.icicidirect.com/research/equity/trending-news/elgi-equipments-reported-a-healthy-q4fy26-performance-with-consolidated-revenue-growing-12percent-yoy"
+      },
+      {
+       "t": "Whalesbook (FY26 profit ₹430 crore, dividend)",
+       "u": "https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/Elgi-Equipments-FY26-Profit-Jumps-23percent-to-indian-rupee430-Cr-indian-rupee270-Dividend/6a16ed3e0c0232fe81a7b1d1"
+      },
+      {
+       "t": "MarketsMojo (Q4 FY26, segment detail)",
+       "u": "https://www.marketsmojo.com/news/result-analysis/elgi-equipments-q4-fy26-strong-finish-with-record-profitability-despite-premium-valuation-4020582"
+      },
+      {
+       "t": "ELGi (top-three goal, global and India rank)",
+       "u": "https://www.elgi.com/in/news/elgi-aims-to-be-top-3-air-compressor-manufacturers-driven-by-broad-based-growth/"
+      },
+      {
+       "t": "ELGi company history (airends, plants, acquisitions)",
+       "u": "https://www.elgi.com/in/company-history/"
+      },
+      {
+       "t": "ELGi (manufacturing transformation)",
+       "u": "https://www.elgi.com/in/news/elgi-sharpens-competitive-edge-with-manufacturing-transformation/"
+      },
+      {
+       "t": "Segment margin is our sum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vc-desk",
+   "name": "VC desk",
+   "blurb": "What investors are saying and doing, summed up, with links to the original.",
+   "items": [
+    {
+     "id": "growthcap-fund-two",
+     "title": "GrowthCap “launched” a ₹1,000 crore fund with none of the money in yet: its first close target is ₹300 crore by March",
+     "dek": "The operator-led fund, started by former BharatPe executive Pratekk Agarwaal, plans 30 startups at ₹10–15 crore each and keeps half the money for follow-on cheques.",
+     "stat": {
+      "v": "₹300 cr",
+      "l": "GrowthCap’s target first close by mid-March 2027, of a ₹1,000 crore fund"
+     },
+     "cos": [
+      {
+       "n": "GrowthCap Ventures",
+       "u": "https://growthcap.vc/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "In mid-December GrowthCap Ventures announced Fund II, a ₹1,000 crore scheme with a ₹200 crore green-shoe option (permission to take more if demand is there), registered as a Category II alternative investment fund with SEBI. Half is for deeptech (robotics, drones, semiconductors, space, clean energy and biotech) and half for AI-native software and what it calls Fintech 2.0. Its first fund backed TransBnk, Decentro, Vegapay and The ePlane Company.",
+      "Read the plan closely. GrowthCap wants to back 30 startups with first cheques of ₹10–15 crore and reserve half of its investible capital for later rounds in the winners. Thirty first cheques at the midpoint is about ₹375 crore (our arithmetic), so with an equal reserve the fund needs roughly ₹750 crore of investible money, which is about what a ₹1,000 crore fund has left after fees and expenses over its life (our reading). And the first close, the point at which the fund can start investing, is targeted at ₹300 crore by mid-March 2027.",
+      "Our reading: an Indian fund ‘launch’ is often an announcement of a target, not of money raised, and this one says so plainly. Compare Blume’s Fund V, which closed at ₹2,400 crore last week with over 98% of its money from 25 investors. In a year when limited partners have been picky and Indian funds slow to return cash, the gap between launching ₹1,000 crore and closing it is the number to watch."
+     ],
+     "sources": [
+      {
+       "t": "Inc42 (fund launch, ₹200 crore green-shoe)",
+       "u": "https://inc42.com/buzz/growthcap-ventures-launches-₹1000-cr-fund-ii-to-back-deeptech-ai-fintech-startups/"
+      },
+      {
+       "t": "YourStory (30 startups, cheque sizes, follow-on reserve, first close target)",
+       "u": "https://yourstory.com/2026/12/growthcap-ventures-targets-30-startups-for-its-rs-1000-cr-second-fund"
+      },
+      {
+       "t": "Entrackr (launch)",
+       "u": "https://entrackr.com/snippets/growthcap-ventures-launches-rs-1000-cr-fund-ii-to-back-deeptech-ai-and-fintech-startups-12913417"
+      },
+      {
+       "t": "DealStreetAsia ($109 million second fund)",
+       "u": "https://dealstreetasia.com/stories/growthcap-deeptech-ai-startups-504146"
+      },
+      {
+       "t": "YourStory (Blume Fund V close)",
+       "u": "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore"
+      },
+      {
+       "t": "Startup Grants India (growthcap.vc as the official site)",
+       "u": "https://www.startupgrantsindia.com/providers/growthcap-ventures"
+      },
+      {
+       "t": "Cheque arithmetic and the fee estimate are our arithmetic and reading"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "not-in-india-yet",
+   "name": "Not in India yet",
+   "blurb": "A business that is big abroad but doesn’t exist in India yet.",
+   "items": [
+    {
+     "id": "waste-management",
+     "title": "America’s biggest rubbish collector made $25 billion last year by owning the landfills; Indian cities keep the dumps and pay contractors ₹342–967 a tonne",
+     "dek": "WM’s adjusted operating EBITDA margin passed 30% for the first time in 2025. No Indian company owns the disposal end of the chain, which is where WM earns its pricing power.",
+     "stat": {
+      "v": "$25.2 bn",
+      "l": "WM’s 2025 revenue, up 14.2%"
+     },
+     "cos": [
+      {
+       "n": "WM (Waste Management)",
+       "u": "https://www.wm.com/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "WM, formerly Waste Management, picks up rubbish from American homes and businesses and, crucially, owns where it goes. In 2025 revenue was $25,204 million, up 14.2% helped by its purchase of medical-waste firm Stericycle, operating income was $4,308 million (17.1% of revenue), and its adjusted operating EBITDA margin passed 30% for the first time. It expects $26.4–26.6 billion of revenue and $3.75–3.85 billion of free cash flow in 2026.",
+      "The money is in the landfill. A third-party analysis counts about 283 active WM landfills. Our reading: new landfills are hard to permit near American cities, so an existing one works like a local monopoly on disposal, and rivals pay to tip there. That pricing power shows in the 10-K, which credits higher collection and disposal yield for growth.",
+      "Why it isn’t here. In India the city owns the dump and hires contractors, usually paying a tipping fee per tonne. The rates are low and fixed by tender: ₹342 a tonne with 3% annual escalation in one Rajasthan contract, ₹445 at Mumbai’s Deonar (which was challenged as too high), about ₹967 with 5% escalation for Bengaluru construction debris. The contractor owns trucks, not the scarce asset, so it competes on price at every renewal.",
+      "Our reading: the WM model arrives only if Indian cities start handing over landfill ownership or long concessions with rising disposal charges, or if households begin paying for collection directly. Until then, Indian waste companies will look like transport contractors with municipal customers who pay late, not like WM."
+     ],
+     "sources": [
+      {
+       "t": "WM 10-K for 2025 (revenue, operating income, yield)",
+       "u": "https://www.sec.gov/Archives/edgar/data/823768/000110465926012049/wm-20251231x10k.htm"
+      },
+      {
+       "t": "Waste Today (EBITDA, 30% adjusted margin, 2026 outlook)",
+       "u": "https://www.wastetodaymagazine.com/news/wm-reports-revenue-earnings-growth-in-q4-and-full-year-2025/"
+      },
+      {
+       "t": "Omaha Line (283 active landfills, third-party count)",
+       "u": "https://omahaline.com/essays/wm"
+      },
+      {
+       "t": "Down To Earth (Deonar tipping fee ₹445 a tonne)",
+       "u": "https://www.downtoearth.org.in/environment/cost-of-closing-deonar-rs-3500-crore-711"
+      },
+      {
+       "t": "TaxGuru (Rajasthan ₹342 a tonne, 3% escalation)",
+       "u": "https://taxguru.in/goods-and-service-tax/gst-exemption-denied-solid-waste-processing-plant-works-contracts-rajasthan-aar.html"
+      },
+      {
+       "t": "Deccan Herald (Bengaluru ₹967 a tonne, 5% escalation)",
+       "u": "https://www.deccanherald.com/amp/story/india/karnataka/bengaluru/single-firm-awarded-rs-1714-crore-contract-to-handle-debris-in-bengaluru-3865063"
+      },
+      {
+       "t": "WM investor site (wm.com domain)",
+       "u": "https://investors.wm.com/node/30116/pdf"
+      },
+      {
+       "t": "Why the model hasn’t come to India is our reading"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "opportunities",
+   "name": "Opportunities",
+   "blurb": "Business ideas hiding in this week’s news.",
+   "items": [
+    {
+     "id": "ev-repossession-battery",
+     "title": "Lenders who take back electric cabs sell them blind: a battery-check-and-resale service for EV fleet financiers",
+     "dek": "Shoffr’s collapse this week is the second electric cab fleet in two years to end in repossessions. BluSmart cars bought for over ₹10 lakh resold for about ₹2.5 lakh, partly because nobody could vouch for the batteries.",
+     "stat": {
+      "v": "₹10 lakh → ₹2.5 lakh",
+      "l": "reported resale price of repossessed BluSmart EVs against their original value"
+     },
+     "body": [
+      "We tested three ideas from this week’s news. A tender-tracking service for e-bus makers after Delhi’s 6,130-bus plan failed: JBM and Olectra already have bid teams, and there is no tender yet. A tool for SME issuers after SEBI’s rule changes failed for lack of a payer. The third passes, with a strong objection we take seriously below.",
+      "1. Pain and payer. When an EV fleet operator fails, its cars go back to whoever financed them: banks, NBFCs, leasing firms, investment platforms and climate lenders. With BluSmart, lenders repossessed around 5,000 of 8,000 cars by one count, and one report said cars once worth over ₹10 lakh were selling for about ₹2.5 lakh. On 23 December Inc42 reported Shoffr had stopped services amid repossessions of its fleet of more than 250 EVs. The person who signs the cheque is the lender’s collections or remarketing head.",
+      "2. Why lenders won’t do it themselves. Inspecting and reselling cars is not their business; they repossess rarely and in bursts. Unlike, say, complaint handling, no regulator requires them to own it, and outsourcing remarketing is already normal for petrol vehicles.",
+      "3. Why current fixes fail. Generic used-car auctions price EVs on age and kilometres, but an EV’s value is mostly its battery. As of September 2026 there was no rule requiring a battery state-of-health figure to be measured or disclosed when a vehicle changes hands, and Business Standard reported there is no accepted standard. So buyers assume the worst, and a flood of ex-taxi cars pushed prices down further.",
+      "4. Why now. Shoffr’s halt this week, and the scale of what is being financed next: Bounce, which raised ₹245 crore on 23 December, plans to grow from 15,000 rental scooters to 1 lakh in 24 months, and fleets like it run on borrowed vehicles.",
+      "5. Rough economics. A lender recovering ₹2.5 lakh on a car is losing most of the loan; if a certified battery report lifted the sale price by even 5%, that is ₹12,500 a car (our arithmetic), so a fee of a few thousand rupees per vehicle plus a share of the uplift is an easy yes (our reading, untested). Costs are a diagnostic kit, a technician and a yard; customers are reachable directly, since a few dozen lenders finance most fleets (our reading).",
+      "6. The strongest objection. Carmakers hold the battery data and could certify it themselves, and several small firms already sell battery-health reports to used-EV buyers. We think this weakens a pure report business but not the service: what lenders lack is someone who takes the car, tests it, and sells it to the right buyer at scale in the weeks after a fleet fails. That is a remarketing company with a battery test, and it should start with lenders already holding BluSmart and Shoffr cars."
+     ],
+     "sources": [
+      {
+       "t": "Inc42 (Shoffr halt, repossessions)",
+       "u": "https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/"
+      },
+      {
+       "t": "ThePrint (BluSmart fire sale, 5,000 of 8,000 repossessed, ₹2.5 lakh resale)",
+       "u": "https://theprint.in/ground-reports/everyone-wants-a-used-blusmart-ev-its-delhis-biggest-fire-sale/2735796/"
+      },
+      {
+       "t": "Business Today (nearly 2,000 BluSmart EVs on the block)",
+       "u": "https://www.businesstoday.in/latest/corporate/story/nearly-2000-blusmart-evs-on-the-block-as-lessor-look-to-recover-money-report-476335-2025-05-15"
+      },
+      {
+       "t": "Business Standard (no standard for valuing used EV batteries)",
+       "u": "https://www.business-standard.com/industry/auto/india-used-electric-car-resale-market-battery-valuation-challenges-125102400824_1.html"
+      },
+      {
+       "t": "EV Auto India (no state-of-health rule as of September 2026)",
+       "u": "https://evautoindia.co.in/india-ev-battery-health-disclosure-standard-used-evs-morth-eu-passport-california-2026"
+      },
+      {
+       "t": "Entrackr (Bounce fleet plan)",
+       "u": "https://entrackr.com/news/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-the-round-12940405"
+      },
+      {
+       "t": "Fee and uplift figures are our arithmetic and reading, not market data"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "shut-down",
+   "name": "Shut down",
+   "blurb": "Startups that closed, and why.",
+   "items": [
+    {
+     "id": "shoffr-halt",
+     "title": "Shoffr, a premium electric cab service, stopped running in Bengaluru and Delhi after lenders began taking back its cars",
+     "dek": "Founded in November 2022, it grew to more than 250 EVs doing airport runs. It told a tribunal its finances were “precarious” while a co-founder fought it over shareholding.",
+     "stat": {
+      "v": "250+",
+      "l": "electric cars in Shoffr’s fleet before it halted"
+     },
+     "body": [
+      "Shoffr ran premium electric cabs in Bengaluru and Delhi-NCR, best known for airport transfers, with hourly rentals and intercity trips on the side. On 23 December YourStory and Inc42 reported that its services had halted. Customers reported unavailable bookings, cancelled pre-booked rides and pending refunds. The company hasn’t publicly explained the stop.",
+      "Why it stopped. Reports point to the usual failure of an asset-heavy cab company: it borrowed to buy or lease its fleet, struggled to raise new money, and fell behind on loan repayments, after which lenders began repossessing cars. A boardroom fight made it worse. Co-founder Pranath Sisodiya took the company to the National Company Law Tribunal; the Bengaluru bench told Shoffr to keep its shareholding unchanged while the case is heard, and Shoffr asked for more time to file documents, citing its “precarious financial conditions”.",
+      "Our reading: Shoffr is BluSmart in miniature. Both owned the cars instead of signing up drivers who own theirs, which promises a better ride but makes every rupee of the fleet a fixed debt that must be paid whether or not customers come. In April 2025 BluSmart stopped in the same two cities. An operator with 250 cars has no room to absorb a bad quarter, which is why the premium cab model keeps ending in a repossession yard (see Opportunities)."
+     ],
+     "sources": [
+      {
+       "t": "YourStory (first reported services halted)",
+       "u": "https://yourstory.com/2026/12/premium-cab-operator-shoffrs-services-come-to-a-halt"
+      },
+      {
+       "t": "Inc42 (NCLT case, “precarious financial conditions”, fleet size)",
+       "u": "https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/"
+      },
+      {
+       "t": "Lapaas Voice (cash crunch, repossessions, cancelled rides)",
+       "u": "https://lapaasvoice.com/shoffr-suspends-premium-cab-services-amid-cash-crunch"
+      },
+      {
+       "t": "TechCrunch (BluSmart and the Gensol investigation, April 2025)",
+       "u": "https://techcrunch.com/2025/04/15/indian-ride-hailing-startup-blusmart-swept-up-in-gensol-investigation-alleging-misuse-of-ev-loans/"
+      },
+      {
+       "t": "Comparison with BluSmart is our reading"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "just-launched",
+   "name": "Just launched",
+   "blurb": "New products and apps that just came out.",
+   "items": [
+    {
+     "id": "ownly-seven-cities",
+     "title": "Rapido’s Ownly, the food delivery app that charges restaurants no commission, is now in Delhi, Mumbai and five more cities",
+     "dek": "Free for restaurants, with delivery by Rapido’s bike-taxi riders. In Bengaluru it has done 1 crore orders; customers now pay small delivery fees on some orders.",
+     "stat": {
+      "v": "0%",
+      "l": "commission Ownly charges restaurants, against Swiggy’s 26.1% take rate"
+     },
+     "cos": [
+      {
+       "n": "Rapido (Tracxn)",
+       "u": "https://tracxn.com/d/companies/rapido/__u2bFpKhkCp_3jdzw9GH-jkMQR76G6diQhpvtZuTy_kE",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "What it does: Ownly is a food delivery app from Rapido, the bike-taxi company. Restaurants list for free, with no per-order commission, subscription or fixed platform fee, so they can price dishes close to their offline menus; Rapido’s existing riders, which it calls Captains, do the deliveries. On 16 December Rapido said Ownly is now live in Delhi, Mumbai, Hyderabad, Pune, Chennai, Kolkata and Ahmedabad, after 1 crore orders in Bengaluru, and claims 1 lakh restaurants.",
+      "Price and availability: free to download, in the eight cities above. Customers pay the menu price plus fees that Ownly has been adding: in Bengaluru, ₹25 on orders below ₹99 and, from 30 November, ₹70 for deliveries beyond 7 km. We couldn’t find fee details for the new cities. Co-founder Aravind Sanka says the company is well funded after raising $240–250 million this year.",
+      "Our reading: for a restaurant, the pitch is simple arithmetic: on a ₹500 order, a 25% commission is ₹125 it keeps on Ownly. Rapido can afford it because its riders already wait between rides. The question is whether customers follow restaurants there, which is what Swiggy’s and Zomato’s take rates now depend on."
+     ],
+     "sources": [
+      {
+       "t": "Deccan Herald (expansion to seven cities, 1 crore orders)",
+       "u": "https://www.deccanherald.com/business/companies/rapidos-ownly-expands-zero-commission-model-to-seven-cities-after-1-crore-bengaluru-orders-4256010"
+      },
+      {
+       "t": "BW Disrupt (city list, 16 December announcement)",
+       "u": "https://www.bwdisrupt.com/article/rapido-expands-food-delivery-service-ownly-to-8-new-cities-638664"
+      },
+      {
+       "t": "Medianama (eight cities, 1 lakh restaurants)",
+       "u": "https://www.medianama.com/2026/12/223-rapidos-ownly-eight-cities-one-lakh-restaurants/"
+      },
+      {
+       "t": "Business Upturn (zero-commission terms, delivery fees)",
+       "u": "https://businessupturn.com/business/rapidos-ownly-to-retain-zero-commission-model-as-food-delivery-business-expands/"
+      },
+      {
+       "t": "Tracxn (Rapido profile; we couldn’t confirm an official homepage)",
+       "u": "https://tracxn.com/d/companies/rapido/__u2bFpKhkCp_3jdzw9GH-jkMQR76G6diQhpvtZuTy_kE"
+      },
+      {
+       "t": "The ₹125 example is our arithmetic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fun-corner",
+   "name": "Fun corner",
+   "blurb": "Two games. Guess the company from five clues, then see how much of today’s paper stuck.",
+   "guess": {
+    "answer": "Havells",
+    "aliases": [
+     "havells",
+     "havells india",
+     "havells india ltd",
+     "havell's",
+     "havells india limited"
+    ],
+    "clues": [
+     "Its name was picked partly because it sounded like a foreign company.",
+     "In 2007 it borrowed to buy a European lighting company about one and a half times its own size, for roughly €200 million.",
+     "Its founder moved from Malerkotla in Punjab to Old Delhi in 1958 and opened an electrical goods trading shop.",
+     "In 1971 that trader bought the brand from its original owner, whose distributor he had been, for about ₹7 lakh.",
+     "It makes switches, cables, fans and geysers, and its name is a twist on its first owner’s: Haveli Ram Gandhi."
+    ],
+    "reveal": "Havells. Qimat Rai Gupta, a former teacher turned electrical trader, bought the Havells brand from Haveli Ram Gandhi in 1971 for about ₹7 lakh and built it into one of India’s biggest electrical brands. The 2007 Sylvania purchase made it an international lighting company almost overnight."
+   },
+   "quiz": [
+    {
+     "q": "How much is Eicher Motors putting into Bounce, and for what stake?",
+     "o": [
+      "₹245 crore for 24%",
+      "Up to ₹43 crore for up to 4.8%",
+      "₹150 crore for 15%",
+      "₹43 crore for 43%"
+     ],
+     "a": 1,
+     "why": "Eicher will invest up to ₹43 crore in WickedRide Adventure Services for up to 4.8%, implying about ₹900 crore for the company.",
+     "ref": "bounce-sofina-eicher"
+    },
+    {
+     "q": "In July–September 2026, what did Swiggy’s Instamart lose at the adjusted EBITDA level?",
+     "o": [
+      "₹341 crore",
+      "₹184 crore",
+      "₹922 crore",
+      "₹895 crore"
+     ],
+     "a": 3,
+     "why": "Instamart lost ₹895 crore while food delivery earned ₹341 crore; ₹922 crore was the whole company’s net loss.",
+     "ref": "swiggy"
+    },
+    {
+     "q": "What sent JBM Auto to its 20% upper limit on 23 December?",
+     "o": [
+      "A written Delhi Assembly reply about adding 6,130 e-buses",
+      "A ₹6,130 crore order from Delhi",
+      "A stock split and bonus issue",
+      "Quarterly results"
+     ],
+     "a": 0,
+     "why": "It was a plan disclosed in an Assembly reply; no tender or order has been announced. The split and bonus was Bosch.",
+     "ref": "mkt-delhi-ebus"
+    },
+    {
+     "q": "How many vending machines did Coffee Day run at March 2026?",
+     "o": [
+      "424",
+      "5,580",
+      "55,802",
+      "1,094"
+     ],
+     "a": 2,
+     "why": "55,802 machines against 424 cafés, about 131 per café.",
+     "ref": "cafe-coffee-day"
+    },
+    {
+     "q": "Which industry was the worst of India’s eight core industries in November 2026?",
+     "o": [
+      "Cement",
+      "Fertilisers",
+      "Coal",
+      "Steel"
+     ],
+     "a": 1,
+     "why": "Fertiliser output fell 20.5%, a month after growing 15.4%.",
+     "ref": "core-sector-fertiliser"
+    }
+   ]
+  }
+ ]
+}
