@@ -1,9 +1,9 @@
 {
  "lastEdition": {
-  "no": 9,
-  "date": "2026-12-24"
+  "no": 10,
+  "date": "2026-12-25"
  },
- "lastMarketSession": "2026-12-23",
+ "lastMarketSession": "2026-12-24",
  "teardownDone": [
   {
    "company": "DMart (Avenue Supermarts)",
@@ -40,10 +40,13 @@
   {
    "company": "Swiggy",
    "date": "2026-12-24"
+  },
+  {
+   "company": "PhonePe",
+   "date": "2026-12-25"
   }
  ],
  "teardownQueue": [
-  "PhonePe",
   "Lenskart",
   "IndiGo (InterGlobe Aviation)",
   "Trent (Westside and Zudio)",
@@ -112,6 +115,10 @@
   {
    "answer": "Havells",
    "date": "2026-12-24"
+  },
+  {
+   "answer": "Bata",
+   "date": "2026-12-25"
   }
  ],
  "recent": [
@@ -475,10 +482,52 @@
     "Rapido Ownly zero-commission expands to seven cities",
     "Bosch split/bonus ex-date; SEBI bars 12 algo-tip sellers"
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "ids": [
+    "atomberg-innovation",
+    "zouk-tata-capital",
+    "atomgrid-aavishkaar",
+    "mkt-pce-it",
+    "mkt-jubilant-ingrevia",
+    "vedanta-aluminium-buyback-promoters",
+    "affle-perion-own-cash",
+    "crystal-crop-fmc-india-half-price",
+    "jet-airways",
+    "phonepe",
+    "galaxy-surfactants",
+    "triton-fund-two-close",
+    "toast",
+    "dark-pattern-testing-d2c",
+    "doodhwala-archive",
+    "noma-intelliflow",
+    "gabit-band",
+    "trainradar"
+   ],
+   "topics": [
+    "Atomberg Innovation ₹82 cr Series A Mirae and Jungle, Voltas compressor JV",
+    "Zouk ₹75 cr Tata Capital at ₹805 cr valuation",
+    "Atomgrid ₹20 cr Aavishkaar structured financing",
+    "US core PCE 3.4%, Nifty IT −2.38% 24 Dec, FII −₹1,855 cr",
+    "Jubilant Ingrevia ₹7,000 cr 15-year personal-care supply deal",
+    "Vedanta Aluminium ₹3,400 cr buyback, promoters tender",
+    "Affle buys Perion $420m, $227m own cash",
+    "Crystal Crop buys FMC India $244m",
+    "Case study: Jet Airways grounding",
+    "PhonePe teardown",
+    "Hidden giant: Galaxy Surfactants",
+    "Triton Fund II ₹275 cr final close, SIDBI",
+    "Not in India yet: Toast (restaurant POS and payments)",
+    "Opportunity: dark-pattern testing for D2C brands (1 Jan 2027 e-commerce rules)",
+    "From the archive: Doodhwala shutdown 2019",
+    "NOMA IntelliFlow air purifier by Noise",
+    "Gabit screenless band",
+    "TrainRadar live train map"
+   ]
   }
  ],
  "caseStudyQueue": [
-  "Jet Airways' grounding",
   "Tata Nano: the ₹1 lakh car",
   "Dunzo's fall",
   "Paytm Payments Bank and the RBI",
@@ -494,7 +543,6 @@
   "Paper Boat and the packaged-drinks shelf"
  ],
  "hiddenGiantQueue": [
-  "Galaxy Surfactants",
   "Ratnamani Metals & Tubes",
   "Fine Organic Industries",
   "Carborundum Universal",
@@ -511,7 +559,6 @@
  ],
  "notInIndiaQueue": [
   "Rollins (Orkin pest control)",
-  "Toast (restaurant software and payments)",
   "Chime (US neobank)",
   "Lemonade (app-based insurance)",
   "Carvana (used cars online)",

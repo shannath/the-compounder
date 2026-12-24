@@ -1,0 +1,1700 @@
+{
+ "no": 10,
+ "date": "2026-12-25",
+ "dateLabel": "Friday 25 December 2026",
+ "lead": "vedanta-aluminium-buyback-promoters",
+ "alsoIn": [
+  "phonepe",
+  "mkt-pce-it",
+  "atomberg-innovation",
+  "crystal-crop-fmc-india-half-price",
+  "jet-airways",
+  "toast"
+ ],
+ "sections": [
+  {
+   "key": "who-raised",
+   "name": "Who raised",
+   "blurb": "Startups that just raised money, and what they actually do.",
+   "items": [
+    {
+     "id": "atomberg-innovation",
+     "amount": "₹81.99 crore (about $8.8 million)",
+     "title": "Atomberg’s parts arm raised ₹82 crore the day before its parent’s IPO opened, and the prize is a compressor plant it will co-own with Voltas",
+     "dek": "Mirae Asset Venture Investments and Jungle Ventures led a Series A in Atomberg Innovation, the unit that makes motors and electronics for other appliance makers. The round closed on 10 December and came to light on 24 December, after the parent listed at a 31% premium.",
+     "stat": {
+      "v": "2.8 million",
+      "l": "AC compressors a year the Voltas–Atomberg joint venture plans to make at first in Chennai"
+     },
+     "cos": [
+      {
+       "n": "Atomberg Technologies",
+       "u": "https://www.screener.in/company/ATOMBERG/",
+       "k": "screener"
+      },
+      {
+       "n": "Voltas",
+       "u": "https://www.screener.in/company/VOLTAS/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "Atomberg is known for energy-saving ceiling fans. Atomberg Innovation is its business-to-business side: it designs and makes the motors, controllers and electronic boards that go inside other companies’ appliances, and reported customers include Voltas, Godrej and Blue Star. YourStory reported on 24 December that the unit had raised ₹81.99 crore in a Series A led by Mirae Asset Venture Investments (India) and Jungle Ventures, with Aar EM Ventures and Inflexor Ventures joining. The valuation was not disclosed.",
+      "The timing is the interesting part. Dealroom says the all-primary round closed on 10 December, a day before the parent, Atomberg Technologies, opened its ₹1,329 crore IPO. That issue was subscribed 132.55 times and the shares listed on 18 December at ₹166, 30.71% above the ₹127 issue price. Before the round, the listed parent owned 76.53% of the subsidiary and the two co-founders, Manoj Meena and Sibabrata Das, held the rest, according to the red herring prospectus.",
+      "The bet is compressors, the most expensive part of an air conditioner and one India largely imports. In November Atomberg Innovation and Voltas signed a 50:50 joint venture, Atomberg Airtech, with each side committing up to ₹100 crore, to build compressors in Chennai with Voltas as the anchor buyer and freedom to sell to other brands. The Ken has pointed out that Atomberg’s compressor prototype was only about five months old when the deal was struck.",
+      "Our reading: outside investors now own a slice of the unit where the listed company’s most ambitious project sits, so minority shareholders of Atomberg Technologies will get a smaller share of any compressor upside than the IPO prospectus’s 76.53% suggested. How much smaller depends on a valuation nobody has published."
+     ],
+     "extra": {
+      "title": "Who puts in what",
+      "items": [
+       "Mirae Asset Venture Investments (India): co-lead",
+       "Jungle Ventures: co-lead (also a selling shareholder in the parent’s IPO)",
+       "Aar EM Ventures and Inflexor Ventures: participated"
+      ],
+      "note": "Individual amounts and the post-money valuation were not disclosed."
+     },
+     "sources": [
+      {
+       "t": "YourStory (first reported the round, investors)",
+       "u": "https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round"
+      },
+      {
+       "t": "Dealroom (closing date of 10 December, all-primary round)",
+       "u": "https://dealroom.co/news/184601-atomberg-s-b2b-arm-raises-8-83m-from-mirae-asset-jungle-ventures/"
+      },
+      {
+       "t": "Lapaas Voice (76.53% pre-round holding per the RHP, customers)",
+       "u": "https://lapaasvoice.com/atombergs-b2b-arm-raises-%E2%82%B982-crore"
+      },
+      {
+       "t": "Chittorgarh (IPO size and 132.55 times subscription)",
+       "u": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/"
+      },
+      {
+       "t": "Angel One (listing at ₹166, 30.71% premium)",
+       "u": "https://www.angelone.in/news/ipos/atomberg-technologies-share-price-stock-lists-at-166-00-with-a-30-71-premium-on-nse"
+      },
+      {
+       "t": "Inc42 (Voltas–Atomberg joint venture agreement)",
+       "u": "https://inc42.com/buzz/atomberg-voltas-execute-jv-agreement-to-build-ac-compressors/"
+      },
+      {
+       "t": "Sahi (50% stake, up to ₹100 crore each, 2.8 million units in Chennai)",
+       "u": "https://www.sahi.com/news/voltas-partners-with-atomberg-for-2-8-million-ac-compressor-joint-venture-301-PE1_CORP"
+      },
+      {
+       "t": "The Ken (compressor prototype about five months old)",
+       "u": "https://the-ken.com/story/72-year-old-voltas-turns-to-14-year-old-atomberg-for-help/"
+      },
+      {
+       "t": "The dilution point is our reading"
+      }
+     ]
+    },
+    {
+     "id": "zouk-tata-capital",
+     "amount": "₹75 crore (about $8 million)",
+     "title": "Tata Capital paid ₹2.95 lakh a share for 9.32% of Zouk, valuing the vegan-bag maker at about four times its ₹199 crore of revenue",
+     "dek": "Entrackr found the Series C in Zouk’s filings: 2,540 preference shares to Tata Capital Growth Fund at a valuation of about ₹805 crore, up from ₹610 crore six months ago. Revenue grew 59% in FY26 but the loss widened to ₹23 crore.",
+     "stat": {
+      "v": "+32%",
+      "l": "valuation step-up from the June round (our sum: ₹610 crore to ₹805 crore)"
+     },
+     "cos": [
+      {
+       "n": "Zouk",
+       "u": "https://zouk.co.in/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Zouk sells bags, wallets and footwear made from plant-based and fabric materials such as jute and ikat, under a PETA-approved vegan label, through its own site, marketplaces and a growing set of stores. On 23 December Entrackr reported, from regulatory filings, that its board had allotted 2,540 compulsorily convertible preference shares at ₹2,95,360 each to Tata Capital Growth Fund, about ₹75 crore in all (our sum: ₹75.02 crore), for a 9.32% stake. Inc42 reported the same deal as a ₹135 crore Series C by adding the ₹60 crore that existing investors put in during June, which other outlets treat as a separate pre-Series C.",
+      "The numbers behind the price: operating revenue rose 59.2% to ₹199 crore in FY26 from ₹125 crore, and the net loss widened 17.8% to ₹23.13 crore. At about ₹805 crore, Tata Capital is paying roughly four times trailing revenue (our sum: ₹805 crore ÷ ₹199 crore). The money is for offline expansion, working capital and an entry into foreign markets.",
+      "Our reading: a 32% step-up in six months for a brand whose loss is still growing tells you the bet is on stores. Zouk’s earlier plan was to go from 5 stores to 75, and a store-led brand needs working capital for stock in every new outlet, which is exactly what the filing says this money is for."
+     ],
+     "sources": [
+      {
+       "t": "Entrackr (first reported the round from filings: shares, price, stake, valuation, FY26 financials)",
+       "u": "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353"
+      },
+      {
+       "t": "Inc42 (₹135 crore framing including the June round, use of funds)",
+       "u": "https://inc42.com/buzz/zouk-raises-%E2%82%B9135-cr-to-expand-offline-presence/"
+      },
+      {
+       "t": "Women Entrepreneurs Review (₹60 crore pre-Series C)",
+       "u": "https://www.womenentrepreneursreview.com/news/zouk-raises-inr-60-cr-in-pre-series-c-funding-round-nwid-8692.html"
+      },
+      {
+       "t": "Indian Retailer (store expansion plan)",
+       "u": "https://indianretailer.com/news/funding-alert-zouk-bags-10-mn-latest-funding-strengthen-brand-and-expand-presence"
+      },
+      {
+       "t": "Zouk (PETA-approved vegan, product range)",
+       "u": "https://zouk.co.in/blogs/our-journal/zouk-peta-approved-vegan"
+      },
+      {
+       "t": "Total cheque, revenue multiple and step-up are our sums"
+      }
+     ]
+    },
+    {
+     "id": "atomgrid-aavishkaar",
+     "amount": "₹20 crore (about $2.1 million)",
+     "title": "Atomgrid took ₹20 crore from Aavishkaar as structured financing, not equity, for a chemicals business that owns no factories and sells half its output abroad",
+     "dek": "The Bengaluru specialty-chemicals platform gets money from Aavishkaar’s Global Supply Chain Support Fund, which is built for companies that feed Western supply chains. The financing does not dilute the founders.",
+     "stat": {
+      "v": "150+",
+      "l": "active customers in 15 countries; exports are over half of revenue"
+     },
+     "cos": [
+      {
+       "n": "Atomgrid",
+       "u": "https://atomgrid.in/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Atomgrid, run by Truuchem Technologies, develops specialty chemicals for agrochemical, pharmaceutical, electronics and battery makers and has them made by third-party small and mid-sized Indian plants instead of owning factories. Entrackr reported on 23 December that Aavishkaar Capital had committed ₹20 crore through its Global Supply Chain Support Fund, the fund’s tenth deal; Entrepreneur India described it as structured, non-dilutive financing.",
+      "Why the structure fits: an asset-light chemicals company needs cash for inventory and receivables from foreign buyers more than for plant, and debt-like money matches that without selling equity at a seed-stage price. Atomgrid raised $7 million of equity and debt in January, has an R&D centre in Jigani near Bengaluru, and says more than half of its revenue comes from exports to over 150 customers in 15 countries. Our reading: the risk in this model is quality control at plants it does not own, which is the reason multinational buyers usually audit suppliers before they place repeat orders."
+     ],
+     "sources": [
+      {
+       "t": "Entrackr (first reported the deal)",
+       "u": "https://entrackr.com/snippets/aavishkaar-capital-leads-rs-20-cr-in-specialty-chemicals-startup-atomgrid-12937144"
+      },
+      {
+       "t": "Entrepreneur India (Truuchem entity, Global Supply Chain Support Fund, structured non-dilutive financing)",
+       "u": "https://india.entrepreneur.com/business-news/aavishkaar-capital-commits-inr-20-crore-atomgrid"
+      },
+      {
+       "t": "Indian Startup News (tenth transaction of the fund, use of funds)",
+       "u": "https://indianstartupnews.com/funding/specialty-chemicals-startup-atomgrid-raises-rs-20-crore-from-aavishkaar-capital-12937399"
+      },
+      {
+       "t": "Inc42 ($7 million round in January, exports over 50%, 150 customers in 15 countries)",
+       "u": "https://inc42.com/buzz/speciality-chemicals-startup-atomgrid-raises-7-mn-to-increase-exports/"
+      },
+      {
+       "t": "The Machine Maker (Bengaluru R&D centre)",
+       "u": "https://themachinemaker.com/news/atomgrid-opens-bengaluru-rd-centre-to-power-next-phase-of-specialty-chemicals-innovation/"
+      },
+      {
+       "t": "Fundediq (atomgrid.in as company website)",
+       "u": "https://fundediq.co/atomgrid-atomgrid-in-funding/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "markets",
+   "name": "Markets desk",
+   "blurb": "Yesterday on Dalal Street: what actually moved, and why it matters.",
+   "session": "Thursday 24 December",
+   "headline": "A hot American inflation print knocked 2.4% off Indian IT stocks while bank shares barely moved",
+   "dek": "The Nifty fell 0.96% to 25,280.40 before the Christmas break. Foreign investors sold a provisional ₹1,855 crore and domestic funds bought ₹2,211 crore; markets reopen on Monday 28 December.",
+   "strip": [
+    {
+     "n": "Nifty 50",
+     "v": "25,280.40",
+     "c": -0.96
+    },
+    {
+     "n": "Sensex",
+     "v": "82,179.20",
+     "c": -0.95
+    },
+    {
+     "n": "Nifty Midcap 100",
+     "v": "",
+     "c": -0.94
+    },
+    {
+     "n": "Nifty Smallcap 100",
+     "v": "",
+     "c": -0.45
+    },
+    {
+     "n": "Bank Nifty",
+     "v": "",
+     "c": -0.02
+    },
+    {
+     "n": "Foreign investors (cash)",
+     "v": "−₹1,855 cr",
+     "flow": -1
+    },
+    {
+     "n": "Domestic institutions (cash)",
+     "v": "+₹2,211 cr",
+     "flow": 1
+    }
+   ],
+   "sectors": [
+    {
+     "n": "Bank",
+     "c": -0.02
+    },
+    {
+     "n": "Metal",
+     "c": -0.2
+    },
+    {
+     "n": "Auto",
+     "c": -1.63
+    },
+    {
+     "n": "Realty",
+     "c": -1.94
+    },
+    {
+     "n": "FMCG",
+     "c": -2.09
+    },
+    {
+     "n": "IT",
+     "c": -2.38
+    }
+   ],
+   "sectorNote": "Index levels from Kotak Neo’s closing bell and Zee Business; sector moves from Marketcalls and HDFC Sky’s sectoral snapshot; flows are provisional NSE/BSE figures via 5paisa and Trendlyne.",
+   "stories": [
+    {
+     "id": "mkt-pce-it",
+     "title": "America’s core inflation hit a three-year high of 3.4%, and Indian IT stocks paid for it within a day",
+     "dek": "November’s US PCE data, released on 23 December, pushed the odds of a Federal Reserve rate hike in January to about 85%. The Nifty IT index fell 2.38% and Tech Mahindra 3.61%; Bank Nifty slipped just 0.02%.",
+     "stat": {
+      "v": "3.4%",
+      "l": "US core PCE inflation in November, highest since late 2023"
+     },
+     "cos": [
+      {
+       "n": "Tech Mahindra",
+       "u": "https://www.screener.in/company/TECHM/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "The personal consumption expenditures (PCE) index is the inflation measure the US Federal Reserve targets. November’s reading, published on 23 December, showed prices up 3.8% from a year earlier against expectations of 3.7%, and core prices (excluding food and energy) up 3.4%, the highest in about three years. Futures markets moved to price roughly an 85% chance of a quarter-point hike at the Fed’s 26–27 January meeting, after its December move to a 4–4.25% range, and the 10-year US Treasury yield rose above 5.02%.",
+      "Indian IT sold off the next morning. The Nifty IT index fell 2.38%, the worst sector on the day, with Tech Mahindra down 3.61%. The mechanism is direct: Indian IT companies earn most of their revenue from American and European clients, and higher US borrowing costs squeeze the discretionary technology budgets (new projects rather than maintenance) those clients can approve. Kotak Neo made the same argument about the sector’s 1 December fall.",
+      "What did not move is telling. Bank Nifty ended almost flat, down 0.02%, because Indian banks’ earnings depend on Indian rates and loan growth, not on US clients. Our reading: the day was a rotation inside the index rather than a verdict on India, which is also what the flows say. Foreign investors sold a provisional ₹1,855 crore while domestic institutions bought ₹2,211 crore."
+     ],
+     "sources": [
+      {
+       "t": "Invezz (PCE 3.8% vs 3.7% expected, Fed range)",
+       "u": "https://invezz.com/news/2026/12/23/us-inflation-rises-3-8-in-november-keeping-fed-rate-hikes-in-focus/"
+      },
+      {
+       "t": "Yahoo Finance (January hike odds)",
+       "u": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html"
+      },
+      {
+       "t": "Startup Fortune (core PCE 3.4%, three-year high, Treasury yield)",
+       "u": "https://startupfortune.com/core-pce-inflation-hits-34-in-november-a-three-year-high-and-january-hike-odds-climb/"
+      },
+      {
+       "t": "Marketcalls (Nifty IT −2.38%, Tech Mahindra −3.61%, Bank Nifty −0.02%)",
+       "u": "https://www.marketcalls.in/futures-and-options/post-market-report-24-december-2026.html"
+      },
+      {
+       "t": "HDFC Sky (opening report: hot US inflation lifts rate-hike bets)",
+       "u": "https://hdfcsky.com/news/bse-nse-sensex-december-24-2026-open-report-sensex-nifty-decline-in-early-trade-as-hot-us-inflation-lifts-rate-hike-bets"
+      },
+      {
+       "t": "Kotak Neo (higher rates and US discretionary tech spending, 1 December)",
+       "u": "https://www.kotakneo.com/news/sectors/nifty-it-falls-over-1-percent-as-tech-mahindra-persistent-systems-and-infosys-slide-despite-global-ai-rally/"
+      },
+      {
+       "t": "5paisa (provisional FII and DII flows)",
+       "u": "https://www.5paisa.com/share-market-today/fii-dii-data"
+      },
+      {
+       "t": "The rotation point is our reading"
+      }
+     ]
+    },
+    {
+     "id": "mkt-jubilant-ingrevia",
+     "title": "Jubilant Ingrevia rose 14.5% on a 15-year supply deal worth about a tenth of its yearly sales",
+     "dek": "The chemicals maker signed an exclusive deal worth over ₹7,000 crore with an unnamed global personal-care manufacturer, about ₹467 crore a year (our sum). The stock closed at ₹660.10 on a day the Nifty fell nearly 1%.",
+     "stat": {
+      "v": "≈11%",
+      "l": "of FY26 revenue that one year of the deal would add (₹4,388 crore base)"
+     },
+     "cos": [
+      {
+       "n": "Jubilant Ingrevia",
+       "u": "https://www.screener.in/company/JUBLINGREA/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "Jubilant Ingrevia makes pyridine derivatives, vitamins and other specialty chemicals. In an exchange filing on 23 December it disclosed an exclusive manufacturing and supply arrangement with a global personal-care manufacturer it did not name, worth over ₹7,000 crore across 15 years. The stock jumped as much as nearly 20% on NSE in early trade and was up 14.49% at ₹660.10 at the close, the most-traded name among stocks on the upper band list.",
+      "Spread evenly, the deal is worth about ₹467 crore a year (our sum: ₹7,000 crore ÷ 15), roughly 11% of FY26 revenue of ₹4,388 crore; Kotak Neo put it at about ₹476 crore a year. Equirus Securities kept a ₹1,100 target and said the contract could lift its earnings estimates by 8–10%.",
+      "Why the market paid up: a 15-year exclusive contract is closer to a contract manufacturer’s order book than to a commodity chemicals sale, and investors pay higher multiples for visible revenue. Our reading: the missing piece is margin. The filing gives a value, not a price per kilo, and an unnamed customer with exclusivity usually negotiates hard on price. Compare Galaxy Surfactants in today’s Hidden giant, which has spent decades turning such supply relationships into steady margins."
+     ],
+     "sources": [
+      {
+       "t": "Zee Business (filing on 23 December, unnamed customer, NSE high of ₹690.85)",
+       "u": "https://www.zeebiz.com/market-news/news-jubilant-ingrevia-shares-surge-20-whats-fueling-the-rally-407617"
+      },
+      {
+       "t": "DSIJ (over ₹7,000 crore across 15 years)",
+       "u": "https://insights.dsij.in/dsijarticledetail/rekha-jhunjhunwala-portfolio-stock-surges-18-on-rs-7000-crore-deal-is-a-re-rating-on-the-cards"
+      },
+      {
+       "t": "Kotak Neo (about ₹476 crore a year, FY26 revenue ₹4,388 crore)",
+       "u": "https://www.kotakneo.com/news/stocks/jubilant-ingrevia-share-price-rallies-after-securing-new-global-supply-agreement-targeting-over-7000-crore-in-revenue/"
+      },
+      {
+       "t": "Business Standard (Equirus target and 8–10% estimate upgrade)",
+       "u": "https://www.business-standard.com/markets/news/jubilant-ingrevia-up-13-on-personal-care-deal-expert-sees-re-rating-scope-126122400168_1.html"
+      },
+      {
+       "t": "HDFC Sky (closing price ₹660.10, +14.49%)",
+       "u": "https://hdfcsky.com/news/upper-lower-circuit-stocks-december-24-2026-at-3-30-pm"
+      },
+      {
+       "t": "Annual value and revenue share are our sums"
+      }
+     ]
+    }
+   ],
+   "tidbits": [
+    {
+     "t": "FMCG fell 2.09%, with Hindustan Unilever down about 2.9% and ITC about 2.4% among the Nifty’s worst; reports blamed input costs and consumption worries, but we found no company-specific trigger.",
+     "s": {
+      "t": "HDFC Sky (sectoral snapshot)",
+      "u": "https://hdfcsky.com/news/sectoral-snapshot-today-december-24-2026-it-fmcg-realty-stocks-lead-sell-off-as-fed-crude-weigh"
+     }
+    },
+    {
+     "t": "Lord’s Mark Industries hit its 5% upper circuit after filing that it had shipped its first 30 AI-based dialysis machines to the United States.",
+     "s": {
+      "t": "Daily Jagran",
+      "u": "https://www.thedailyjagran.com/business/news/lords-mark-industries-share-price-surge-5pc-hitting-upper-circuit-despite-decline-in-stock-market-10341151"
+     }
+    },
+    {
+     "t": "Brent traded near $90 a barrel and the rupee near 92.71 to the dollar in the session, after US remarks on Iran eased oil; both are intraday levels, not closes.",
+     "s": {
+      "t": "Oneindia",
+      "u": "https://www.oneindia.com/india/indian-rupee-rises-to-92-71-against-us-dollar-trumps-iran-remarks-trigger-oil-price-fall-8298773.html"
+     }
+    },
+    {
+     "t": "Coming up: markets were shut for Christmas on Friday 25 December and reopen on Monday 28 December. The next big US data point for IT stocks is the Fed’s 26–27 January meeting.",
+     "s": {
+      "t": "Zee Business (holiday)",
+      "u": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-fall-sharply-ahead-of-christmas-break-what-triggered-selling-in-stock-market-407645"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "t": "Kotak Neo (closing bell, index levels, midcap and smallcap)",
+     "u": "https://www.kotakneo.com/news/market-news/closing-bell-24-december-2026-sensex-and-nifty-50-tumble-ahead-of-christmas-close-in-negative-territory/"
+    },
+    {
+     "t": "Zee Business (Sensex −786.13 points)",
+     "u": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-fall-sharply-ahead-of-christmas-break-what-triggered-selling-in-stock-market-407645"
+    },
+    {
+     "t": "Marketcalls (sector moves)",
+     "u": "https://www.marketcalls.in/futures-and-options/post-market-report-24-december-2026.html"
+    },
+    {
+     "t": "HDFC Sky (Auto and Metal moves)",
+     "u": "https://hdfcsky.com/news/sectoral-snapshot-today-december-24-2026-it-fmcg-realty-stocks-lead-sell-off-as-fed-crude-weigh"
+    },
+    {
+     "t": "5paisa (provisional FII and DII flows)",
+     "u": "https://www.5paisa.com/share-market-today/fii-dii-data"
+    }
+   ]
+  },
+  {
+   "key": "explained",
+   "name": "Explained",
+   "blurb": "The week’s business news, and the hidden reason behind it.",
+   "items": [
+    {
+     "id": "vedanta-aluminium-buyback-promoters",
+     "title": "About ₹1,900 crore of Vedanta Aluminium’s ₹3,400 crore buyback could go to its own promoter group, which has offered to tender every share it holds",
+     "dek": "The buyback price of ₹425 is 24% above the market but still 19% below where the stock listed in June. The promoter group’s holding companies sit under Vedanta Resources, whose lenders require the group to keep at least 50.1%.",
+     "stat": {
+      "v": "220.47 crore",
+      "l": "shares the promoter group’s companies say they may tender, against a buyback of 8 crore (filing, via StockWatch and Business Today)"
+     },
+     "cos": [
+      {
+       "n": "Vedanta Aluminium Metal",
+       "u": "https://www.screener.in/company/VAML/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "On 22 December the board of Vedanta Aluminium Metal, the aluminium business demerged from Vedanta and listed on 15 June, approved a buyback of up to 8 crore shares at ₹425 each, or ₹3,400 crore, through a tender offer with 29 December as the record date. The price is about 23.6% above the 22 December close of ₹343.85. It is also about 19% below the ₹522 at which the stock debuted on the NSE (our arithmetic); the shares are down about 34% since listing.",
+      "The detail that matters is in the filing: the promoter group’s corporate entities, which held about 56.38% on 30 September, said they intend to tender up to 2,20,47,24,753 shares, which is roughly their entire holding (our reading of the two figures). Anil Agarwal and Finsider International hold no shares and will not take part. In a tender buyback, acceptance is proportionate, so if acceptance tracked holdings the promoter group would receive about ₹1,900 crore (our arithmetic: 56.38% of ₹3,400 crore), and more if public shareholders tender less than their share.",
+      "Why the group would want cash rather than a bigger stake: the filing notes that under Vedanta Resources’ financing arrangements the promoter group has undertaken to keep at least 50.1% of the company. A 2% buyback barely moves a 56% holding, so the floor is not at risk (our arithmetic), and the parent, which has long reduced its debt through moves at the level of its listed companies, gets cash without selling shares in the market.",
+      "The company says it will pay from free reserves and the securities premium account, not from bank borrowing. But money leaving the company raises its net debt either way: CLSA estimates net debt rising to about ₹32,100 crore from ₹28,700 crore after the buyback, while keeping a ₹525 target and calling the buyback earnings-accretive. We think minority holders get a fair price for a small slice, and the bigger winner is the holding structure above them."
+     ],
+     "sources": [
+      {
+       "t": "Upstox (board approval, 8 crore shares at ₹425, 23.6% premium, record date)",
+       "u": "https://upstox.com/news/market-news/stocks/vedanta-aluminium-buyback-stock-offers-23-6-premium-to-market-price-here-s-what-investors-should-know/article-205488/"
+      },
+      {
+       "t": "StockWatch (filing: promoter tender intent of 2,20,47,24,753 shares, 50.1% non-disposal undertaking, 56.38% holding)",
+       "u": "https://www.stockwatch.live/in/reports/vedanta-aluminiums-first-buyback-a-3400-cr-tender-offer-at-425-215-above-the-current-price-34470cb8-c3dd-4db2-ae44-8798e97d7e7f"
+      },
+      {
+       "t": "Business Today (10 things on the buyback, promoter holding)",
+       "u": "https://www.businesstoday.in/markets/stocks/story/vedanta-aluminium-share-buyback-10-things-investors-should-know-575178-2026-12-23"
+      },
+      {
+       "t": "Angel One (₹522 NSE debut, 15 June)",
+       "u": "https://www.angelone.in/news/stocks/vedanta-aluminium-shares-debuts-at-522-post-demerger-combined-value-of-5-entities-surpasses-930-per-share"
+      },
+      {
+       "t": "Kotak Neo (stock down 34% since listing)",
+       "u": "https://www.kotakneo.com/news/stocks/vedanta-aluminium-share-price-trades-flat-after-3-400-crore-buyback-approval-stock-down-34-percent-since-listing"
+      },
+      {
+       "t": "APAC News Network (CLSA: net debt ₹28,700 crore to ₹32,100 crore, ₹525 target)",
+       "u": "https://apacnewsnetwork.com/2026/12/vedanta-aluminium-shares-clsa-53-percent-upside-buyback-eps/"
+      },
+      {
+       "t": "Arihant Plus (funding from reserves, no borrowings; promoters eligible)",
+       "u": "https://www.arihantplus.com/blogs/market-updates/vedanta-aluminium-buyback-2026-425-date-and-eligibility"
+      },
+      {
+       "t": "Business Standard (Vedanta Resources’ past promoter-level debt reduction, 2024)",
+       "u": "https://www.business-standard.com/amp/companies/news/promoter-entity-finsider-international-sells-entire-2-6-stake-in-vedanta-124062601024_1.html"
+      },
+      {
+       "t": "The ₹1,900 crore estimate, the 19% gap to the listing price and the stake effect are our arithmetic; the motive is our reading"
+      }
+     ]
+    },
+    {
+     "id": "affle-perion-own-cash",
+     "title": "$227 million of the $420 million Affle is paying for Perion is Perion’s own cash, and the rival bidder walked away on 20 December",
+     "dek": "Strip out the cash and Affle is paying about $193 million for an ad-tech business whose revenue fell 18% last quarter. Perion’s shareholders vote on 31 December.",
+     "stat": {
+      "v": "$227.1m",
+      "l": "cash, deposits and securities on Perion’s books on 30 September, with no debt, against a $420 million price"
+     },
+     "cos": [
+      {
+       "n": "Affle 3i",
+       "u": "https://www.screener.in/company/AFFLE/",
+       "k": "screener"
+      },
+      {
+       "n": "Perion",
+       "u": "https://perion.com/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "On 1 November Affle, the Indian ad-tech company, agreed to buy Nasdaq-listed Perion for $11.70 a share in cash, a 34.5% premium, valuing its equity at about $420 million, or roughly ₹3,900 crore at ₹92.84 to the dollar (our arithmetic). During the go-shop period, when Perion could look for better offers, an unnamed party made a non-binding proposal. On 20 December Perion told the SEC that the bidder had withdrawn, leaving Affle’s deal alone before the 31 December shareholder vote.",
+      "The hidden number is on Perion’s balance sheet. On 30 September it held $227.1 million in cash, short-term deposits and marketable securities, and no financial debt. Take that out and Affle is paying about $193 million for the operating business (our arithmetic, before deal costs and cash movements since September).",
+      "That business is shrinking. Perion’s third-quarter revenue fell 18% to $90.8 million, with advertising solutions down 21% and search down 7%, and its cash pile was $312.9 million at the end of 2025 before buybacks and a $10.9 million retail-media purchase. At the third quarter’s pace, annual revenue would be about $363 million (our arithmetic), so the operating business is priced at roughly half a year’s sales (our arithmetic).",
+      "Affle says it will fund the deal with committed bank loans and its own cash, and expects to be net-debt free straight after. Its pitch is that Perion’s North American agency relationships and about 600 staff in developed markets give its cost-per-converted-user model, where advertisers pay only when a user converts, a route into the US. We think the price is the easy part; the risk is that the revenue keeps falling while the two ad models are joined."
+     ],
+     "sources": [
+      {
+       "t": "Perion (merger agreement, $11.70 a share)",
+       "u": "https://perion.com/investors/press/perion-enters-into-definitive-merger-agreement-with-affle/"
+      },
+      {
+       "t": "Affle (deal rationale, financing, net-debt free, 600 employees)",
+       "u": "https://affle.com/affle_news/affle-to-acquire-perion-to-scale-its-cpcu-business-across-developed-markets"
+      },
+      {
+       "t": "ppc.land ($420 million, 34.5% premium)",
+       "u": "https://ppc.land/affle-agrees-to-buy-perion-for-420-million-at-a-34-5-premium/"
+      },
+      {
+       "t": "ppc.land (rival bidder withdraws, 20 December)",
+       "u": "https://ppc.land/perions-only-rival-bidder-exits-leaving-affles-11-70-offer-alone/"
+      },
+      {
+       "t": "Storyboard18 (competing bid withdrawn, 31 December vote)",
+       "u": "https://www.storyboard18.com/amp/how-it-works/affles-420-million-perion-acquisition-clears-competing-bid-hurdle-as-rival-withdraws-proposal-117161.htm"
+      },
+      {
+       "t": "Business Wire (Perion third-quarter 2026 results: revenue, cash, no debt, PRN)",
+       "u": "https://www.businesswire.com/news/home/20261116772340/en/Perion-Reports-Third-Quarter-2026-Results"
+      },
+      {
+       "t": "ppc.land (revenue down 18%)",
+       "u": "https://ppc.land/perion-revenue-drops-18-in-its-first-results-since-the-affle-deal/"
+      },
+      {
+       "t": "ETV Bharat (rupee at about 92.83 on 23 December)",
+       "u": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-23-2026-enn26122301027"
+      },
+      {
+       "t": "Rupee conversion, price net of cash, annualised revenue and the sales multiple are our arithmetic; the risk is our reading"
+      }
+     ]
+    },
+    {
+     "id": "crystal-crop-fmc-india-half-price",
+     "title": "$244 million: Crystal Crop bought FMC’s India business for about half what FMC itself said it was worth a year ago, a month after its own IPO",
+     "dek": "The ₹2,268 crore deal closed on 21 December and is about 70% of Crystal’s market value. FMC India’s sales had collapsed after its parent pulled back stock it had pushed onto dealers.",
+     "stat": {
+      "v": "₹3,486 cr to ₹1,683 cr",
+      "l": "FMC India’s turnover in FY24 and FY25, as disclosed in Crystal’s filing; FY26 was reported as negative"
+     },
+     "cos": [
+      {
+       "n": "Crystal Crop Protection",
+       "u": "https://www.screener.in/company/CRYSTALCP/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "On 21 December Crystal Crop Protection, the agrochemical maker that listed on 26 November, completed its purchase of 100% of FMC India for ₹2,268 crore, including a ₹422 crore licence fee for FMC’s intellectual property. It gets the Coragen, Ferterra and Benevia insecticide brands, the Savli plant and research site near Vadodara, and ten years of access to FMC’s new molecules for India. Management says Coragen and Ferterra hold over 30% of India’s diamide insecticide segment.",
+      "Now the price. At ₹92.84 to the dollar the deal is worth about $244 million (our arithmetic). In late 2025 FMC wrote the India business down from a carrying value of about $960 million to an estimated fair value of $450 million and put it up for sale. Crystal paid roughly 54% of that already-reduced figure (our arithmetic), though part of the ₹2,268 crore is deferred and the deal also settles trade payables.",
+      "The hidden reason the seller took it is in the turnover. Crystal’s filing put FMC India’s turnover at ₹3,486 crore in FY24, ₹1,683 crore in FY25 and a negative figure in FY26. FMC told its investors in 2025 that India had too much stock sitting with distributors, and booked $282 million of charges for “channel inventory actions”. A negative turnover is what you would expect when returns of that stock exceed new sales (our reading; one analyst note says the FY26 figure should be verified).",
+      "Crystal is borrowing for it: about ₹1,495 crore of term loans and ₹507 crore of internal cash for the upfront payment. That sits awkwardly beside its IPO, which raised ₹354.77 crore of fresh money, ₹247.94 crore of it earmarked to repay borrowings. Crystal’s market value was about ₹3,260 crore on 24 December, with the stock at ₹200, about 26% below its ₹272 IPO price (our arithmetic). Management expects to double its crop-protection market share from under 4% by FY28. We think Crystal bought brands farmers already know at a distressed seller’s price; the risk is that FMC India’s sales were falling for reasons beyond stuffed dealer shelves."
+     ],
+     "sources": [
+      {
+       "t": "Bar & Bench (₹2,268 crore deal and advisers)",
+       "u": "https://www.barandbench.com/amp/story/dealstreet/shardul-amarchand-mangaldas-khaitan-davis-polk-act-on-crystal-crop-protections-2268-crore-acquisition-of-fmc-india"
+      },
+      {
+       "t": "Sahi (completion on 21 December, brands, ten-year access)",
+       "u": "https://www.sahi.com/news/crystal-crop-protection-finalizes-fmc-india-purchase-with-10-year-innovation-access"
+      },
+      {
+       "t": "Tulsian AI (₹422 crore IP licence fee; FMC India turnover FY24–FY26 from Crystal’s filing)",
+       "u": "https://news.tulsian.ai/news/company-news/crystal-crop-protection-amends-fmc-india-acquisition.html"
+      },
+      {
+       "t": "Perivis (investor presentation: funding split, deferred ₹266 crore; caution on FY26 figure)",
+       "u": "https://blog.perivis.com/2026/12/23/crystal-targets-fmc-led-growth-%E2%82%B91500-crore-debt-by-fy28/"
+      },
+      {
+       "t": "Multibagg (₹1,495 crore term debt, 75% debt funded)",
+       "u": "https://www.multibagg.ai/market-pulse/articles/crystal-fmc-india-debt-acquisition-ppt"
+      },
+      {
+       "t": "Sovrenn (concall: market share under 4% to double, diamide share over 30%)",
+       "u": "https://www.sovrenn.com/concall-summary/crystal-crop-protection/crystal-crop-protection-q2-fy27-concall-fmc-integration-to-double-market-share-outlook"
+      },
+      {
+       "t": "FMC third-quarter 2025 release ($960 million carrying value, $450 million fair value, $282 million channel inventory charges)",
+       "u": "https://www.prnewswire.com/news-releases/fmc-corporation-reports-third-quarter-results-302598915.html"
+      },
+      {
+       "t": "Indian Chemical News (FMC to exit commercial operations in India)",
+       "u": "https://www.indianchemicalnews.com/chemical/fmc-to-exit-commercial-operations-in-india-26974"
+      },
+      {
+       "t": "Upstox (IPO size, ₹354.77 crore fresh issue, ₹247.94 crore for debt)",
+       "u": "https://upstox.com/news/market-news/ipo/crystal-crop-protection-ipo-day-2-issue-booked-nearly-2x-so-far-check-all-subscription-wise-updates/article-203687/"
+      },
+      {
+       "t": "Groww (IPO issue details and use of proceeds)",
+       "u": "https://groww.in/blog/crystal-crop-protection-ipo-day-2-subscription-status-timeline-and-key-issue-details"
+      },
+      {
+       "t": "Screener (market value and price on 24 December)",
+       "u": "https://www.screener.in/company/CRYSTALCP/"
+      },
+      {
+       "t": "ETV Bharat (rupee at about 92.83 on 23 December)",
+       "u": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-23-2026-enn26122301027"
+      },
+      {
+       "t": "Dollar value, share of FMC’s fair value, share of market value and the fall from IPO price are our arithmetic; the inventory link is our reading"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "case-study",
+   "name": "Business case study",
+   "blurb": "One company each issue: how it won, or where it went wrong.",
+   "items": [
+    {
+     "id": "jet-airways",
+     "title": "Jet Airways ran costs 53% above IndiGo’s and papered over the gap by selling its own planes and loyalty miles",
+     "dek": "India’s premium airline stopped flying on 17 April 2019 after lenders refused ₹400 crore of emergency money. Its loss that year was ₹5,536 crore, and seven years on its last aircraft are being auctioned one by one.",
+     "stat": {
+      "v": "₹5,536 crore",
+      "l": "Jet Airways’ loss in the year to March 2019, up from ₹766 crore a year earlier"
+     },
+     "body": [
+      "On 16 April 2019 Jet Airways asked its lenders, led by State Bank of India, for ₹400 crore of emergency money to pay for fuel and other essentials. They said no, and the next day the airline Naresh Goyal had built since 1993 stopped flying. In December 2018 it had run 123 planes and about 650 daily flights; by the end it was down to five aircraft and 37 flights, as lessors repossessed jets it could not pay for. More than 16,000 jobs were at stake.",
+      "The wound that never healed was cost. Jet was a full-service carrier, with lounges, meals and business class, competing on the same domestic routes as IndiGo, a budget airline built around one aircraft type and fast turnarounds. An Outlook Business analysis put Jet’s cost per available seat-kilometre excluding fuel (what it costs to fly one seat one kilometre, before fuel) at ₹3.1, which it said was 53% higher than IndiGo’s and 26% higher than SpiceJet’s, partly because of Jet’s older fleet and higher maintenance bills. IndiGo had already overtaken Jet by passengers in July 2012, with 27% of the domestic market against 26.6% for Jet and its subsidiary JetLite, according to DGCA data reported by Business Standard.",
+      "Goyal’s answers kept adding weight rather than removing it. In 2007 Jet bought Air Sahara for ₹1,450 crore, renamed it JetLite, and later wrote off its entire ₹1,800 crore equity investment in the unit after years of losses. When cash ran short in 2013, Etihad bought 24% of Jet for about ₹2,058 crore, paid $70 million for its Heathrow slots, and in 2014 paid $150 million (over ₹900 crore) for 50.1% of Jet Privilege, the frequent-flyer programme Jet had spun into a separate company. Each deal raised money by selling something Jet owned, not by making each flight cheaper to run (our reading).",
+      "That is the specific mechanism: the profits of the good years leaned on one-off gains. In the January–March 2017 quarter Jet reported a profit of ₹23 crore, and Business Standard noted that other income had jumped by ₹88 crore, made up of profits from sale-and-leaseback of planes (selling an aircraft to a lessor and renting it back), land development and transfers from the frequent-flyer business. ICRA recorded a net gain of about ₹133 crore from selling three aircraft and selling and leasing back six more. By the July–September 2017 quarter, net profit had dropped 91% to ₹49.6 crore. There were only so many planes left to sell.",
+      "Then fuel and the rupee turned. In April–June 2018 Jet’s fuel cost per seat-kilometre rose 37% while revenue per seat-kilometre fell 4%, as fares stayed low and Brent crude rose more than 36%. For the full year to March 2019, expenses were ₹28,141.61 crore against total income of ₹23,314.11 crore, a gap of about ₹4,828 crore (our sum), and the loss reached ₹5,535.75 crore. Net worth was negative ₹12,695 crore. Goyal and Etihad’s nominee left the board on 25 March 2019 under a lender plan that would have given the banks just over half the company; it came too late.",
+      "The insolvency that followed lasted longer than many airlines do. Lenders’ financial claims came to about ₹8,500 crore, and total claims of more than ₹24,000 crore came in from lenders, vendors, travel agents and staff by July 2019. In June 2021 the tribunal approved a revival plan from the Jalan-Kalrock consortium, which promised a cash infusion of ₹1,375 crore. It never completed the deal. On 7 November 2024 the Supreme Court ordered Jet into liquidation, forfeited the ₹200 crore the consortium had paid and let lenders cash its ₹150 crore performance guarantee. In December 2025 the Mumbai tribunal turned down the consortium’s request for a refund of more than ₹370 crore. In March 2026 two Boeing 777-300ERs sold for ₹568.17 crore against a reserve of ₹356.76 crore, about 7% of the lenders’ financial claims (our sum). Goyal, arrested by the Enforcement Directorate in September 2023 over ₹538.62 crore of Canara Bank loans he denies diverting, has been on medical bail since November 2024 and in 2026 sought discharge, arguing the CBI had still not filed a chargesheet; we couldn’t confirm a ruling.",
+      "We think Jet Airways failed because it never closed the cost gap with IndiGo and kept financing that gap by selling assets: an airline, a stake, a loyalty programme, its own planes. That works only while there is something left to sell. When fuel rose in 2018 the cupboard was empty, and an airline whose most valuable asset was once its Mumbai and Delhi slots ended as a list of auction notices."
+     ],
+     "sources": [
+      {
+       "t": "Business Standard (₹400 crore request rejected, grounding)",
+       "u": "https://www.business-standard.com/amp/article/companies/jet-to-temporarily-suspend-ops-after-banks-reject-funding-request-reports-119041700768_1.html"
+      },
+      {
+       "t": "CNBC (operations suspended 17 April 2019, SBI-led lenders)",
+       "u": "https://www.cnbc.com/2019/04/17/indias-jet-airways-suspends-operations-after-banks-reject-funds-plea.html"
+      },
+      {
+       "t": "The Tribune (123 planes and 650 daily flights to five aircraft and 37 flights)",
+       "u": "https://www.tribuneindia.com/news/archive/business/finally-jet-airways-grounds-itself-leaves-20k-jobs-at-stake-759749"
+      },
+      {
+       "t": "People Matters (over 16,000 jobs at stake)",
+       "u": "https://www.peoplematters.in/news/employee-relations/jet-airways-gets-grounded-over-16000-jobs-at-stake-21456"
+      },
+      {
+       "t": "Outlook Business (ex-fuel cost per seat-km ₹3.1, 53% above IndiGo, older fleet)",
+       "u": "https://www.outlookbusiness.com/markets/feature/heavy-lifting-4115"
+      },
+      {
+       "t": "Business Standard (IndiGo passes Jet, July 2012 DGCA data)",
+       "u": "https://www.business-standard.com/article/companies/indigo-flies-past-jet-to-become-largest-airline-112081800006_1.html"
+      },
+      {
+       "t": "Wharton Knowledge (Air Sahara for ₹1,450 crore)",
+       "u": "https://knowledge.wharton.upenn.edu/article/indias-airline-industry-consolidates-but-change-is-still-in-the-air/"
+      },
+      {
+       "t": "Business Standard (₹1,800 crore JetLite write-off)",
+       "u": "https://www.business-standard.com/amp/article/companies/jet-airways-jetlite-to-merge-115090201057_1.html"
+      },
+      {
+       "t": "Business Standard (Etihad’s 24% stake)",
+       "u": "https://www.business-standard.com/article/companies/etihad-checks-into-jet-with-24-stake-113042400180_1.html"
+      },
+      {
+       "t": "Gulf Business ($379 million, about ₹2,058 crore)",
+       "u": "https://gulfbusiness.com/etihad-buys-jet-airways-stake-for-379m/"
+      },
+      {
+       "t": "Business Standard ($150 million for 50.1% of Jet Privilege)",
+       "u": "https://www.business-standard.com/article/companies/etihad-invests-150-million-in-jet-airways-loyalty-biz-114032500747_1.html"
+      },
+      {
+       "t": "Live from a Lounge (Heathrow slots for $70 million)",
+       "u": "https://livefromalounge.com/2013/11/20/etihad-acquires-24-in-jet-airways-and-majority-stake-in-jetprivilege/"
+      },
+      {
+       "t": "Business Standard (Q4 FY17 profit and non-core other income)",
+       "u": "https://www.business-standard.com/amp/article/companies/indian-carriers-q4-numbers-boosted-by-non-core-income-117060101611_1.html"
+      },
+      {
+       "t": "ICRA (sale and sale-and-leaseback gain of about ₹133 crore)",
+       "u": "https://www.icra.in/Rating/ShowRationalReportFilePdf/34396"
+      },
+      {
+       "t": "Business Standard (Q2 FY18 net profit down 91% to ₹49.6 crore)",
+       "u": "https://www.business-standard.com/amp/article/companies/jet-airways-q2-net-profit-plunges-91-117120800038_1.html"
+      },
+      {
+       "t": "Bangalore Aviation (Q1 FY19 fuel cost per seat-km up 37%, revenue per seat-km down 4%)",
+       "u": "https://www.bangaloreaviation.com/2018/08/jet-airways-first-quarter-fy19-results-analysis.html"
+      },
+      {
+       "t": "Business Standard (Q1 FY19 loss, Brent up more than 36%)",
+       "u": "https://www.business-standard.com/article/companies/jet-airways-posts-rs-13-26-billion-loss-in-q1-seeks-capital-infusion-118082800004_1.html"
+      },
+      {
+       "t": "The News Minute (FY19 loss ₹5,535.75 crore, expenses, income, net worth)",
+       "u": "https://www.thenewsminute.com/amp/story/money/jet-airways-loss-widens-rs-5535-crore-fy19-account-rising-expenses-129649"
+      },
+      {
+       "t": "Business Standard (FY19 loss widens)",
+       "u": "https://www.business-standard.com/amp/article/companies/jet-airways-fy19-loss-widens-to-rs-5-535-cr-due-to-surge-in-expenses-120073000090_1.html"
+      },
+      {
+       "t": "Flight Global (Goyal’s resignation, 25 March 2019)",
+       "u": "https://flightglobal.com/strategy/jet-airways-board-approves-resignation-of-founder-goyal/131960.article"
+      },
+      {
+       "t": "Bloomberg (lenders to take just over 50%)",
+       "u": "https://www.bloomberg.com/news/articles/2019-03-25/founder-naresh-goyal-resigns-from-debt-laden-jet-airways"
+      },
+      {
+       "t": "BloombergQuint (nearly ₹8,500 crore owed to financial creditors)",
+       "u": "https://www.bloombergquint.com/business/jet-airways-owes-nearly-rs-8500-crore-to-financial-creditors-resolution-professional-says"
+      },
+      {
+       "t": "Business Standard (claims of over ₹24,000 crore, July 2019)",
+       "u": "https://business-standard.com/article/companies/jet-airways-interim-rp-receives-claims-worth-rs-24-000-cr-from-lenders-119071801538_1.html"
+      },
+      {
+       "t": "Business Today (NCLT approves Jalan-Kalrock plan, June 2021)",
+       "u": "https://www.businesstoday.in/amp/industry/aviation/story/nclt-approves-kalrock-jalans-resolution-plan-for-jet-airways-299317-2021-06-22"
+      },
+      {
+       "t": "Deccan Herald (₹1,375 crore cash infusion)",
+       "u": "https://www.deccanherald.com/business/jalan-kalrock-consortium-to-make-rs-1375-cr-cash-infusion-in-jet-lenders-to-take-steep-haircut-1003523.html"
+      },
+      {
+       "t": "Bar & Bench (Supreme Court orders liquidation)",
+       "u": "https://barandbench.com/news/supreme-court-orders-liquidation-jet-airways-sets-aside-transfer-ownership-jkc"
+      },
+      {
+       "t": "Scroll (₹200 crore forfeited, ₹150 crore guarantee)",
+       "u": "https://scroll.in/latest/1075384/supreme-court-orders-liquidation-of-jet-airways"
+      },
+      {
+       "t": "LiveLaw (NCLT rejects ₹370 crore refund)",
+       "u": "https://www.livelaw.in/ibc-cases/nclt-mumbai-rejects-jalan-consortiums-plea-seeking-refund-of-rs-370-crores-as-cirp-costs-in-jet-airways-liquidation-514482"
+      },
+      {
+       "t": "Business Today (refund refused, December 2025)",
+       "u": "https://www.businesstoday.in/latest/corporate/story/totally-grounded-nclt-bars-rs-370-cr-refund-as-jet-airways-enters-final-liquidation-phase-508353-2025-12-27"
+      },
+      {
+       "t": "Free Press Journal (two Boeing 777s sold for ₹568.17 crore)",
+       "u": "https://www.freepressjournal.in/business/jet-airways-concludes-aircraft-auction-raises-56817-crore-from-asset-sales-in-april-2026"
+      },
+      {
+       "t": "Insolvency Tracker (reserve price ₹356 crore)",
+       "u": "https://insolvencytracker.in/2026/02/24/two-boeing-777-300ers-of-jet-airways-to-go-under-the-hammer-reserve-price-fixed-at-rs-356-crore/"
+      },
+      {
+       "t": "Scroll (ED arrests Goyal, ₹538 crore Canara Bank case)",
+       "u": "https://scroll.in/latest/1055289/jet-airways-founder-naresh-goyal-arrested-by-ed-in-rs-538-crore-canara-bank-fraud-case"
+      },
+      {
+       "t": "Deccan Herald (medical bail, November 2024)",
+       "u": "https://www.deccanherald.com/amp/story/india%2Fmaharashtra%2Fmoney-laundering-case-jet-airways-founder-naresh-goyal-gets-medical-bail-3271160"
+      },
+      {
+       "t": "Free Press Journal (2026 discharge plea, CBI chargesheet pending)",
+       "u": "https://www.freepressjournal.in/mumbai/naresh-goyal-seeks-discharge-in-ed-money-laundering-case-cites-delay-in-cbi-chargesheet"
+      },
+      {
+       "t": "The Economist (Mumbai and Delhi slots as Jet’s most valuable asset)",
+       "u": "https://econ.st/2Xj1ZBq"
+      },
+      {
+       "t": "Gap between FY19 expenses and income, and auction proceeds as a share of financial claims (₹568.17 crore of about ₹8,500 crore) are our sums"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "teardown",
+   "name": "Business model teardown",
+   "blurb": "One company a day, taken apart: who pays whom, what one unit earns, and what could break it.",
+   "item": {
+    "id": "phonepe",
+    "company": "PhonePe",
+    "ticker": "Private",
+    "cos": [
+     {
+      "n": "PhonePe",
+      "u": "https://www.phonepe.com/",
+      "k": "site"
+     }
+    ],
+    "title": "PhonePe handles 45% of India’s UPI payments and earns about 2 paise on every ₹100: its first profit came from loans, not payments",
+    "dek": "Customers moved ₹86.96 lakh crore through PhonePe in April–September 2026; payments revenue was ₹1,977 crore, about 2.3 paise per ₹100 (our sum). Lending revenue jumped 143% to ₹902 crore and the company posted its first half-year profit, ₹201 crore, weeks before a planned listing.",
+    "stat": {
+     "v": "2.3 paise",
+     "l": "PhonePe’s payments revenue per ₹100 its customers moved, April–September 2026 (our sum)"
+    },
+    "facts": [
+     {
+      "l": "Revenue",
+      "v": "₹7,920 cr",
+      "n": "FY26, up 11.5% (FY25: up 40%)"
+     },
+     {
+      "l": "Net loss",
+      "v": "₹2,792 cr",
+      "n": "FY26, incl. ₹2,390 cr ESOP cost"
+     },
+     {
+      "l": "Net profit",
+      "v": "₹201 cr",
+      "n": "H1 FY27, from a ₹1,250 cr loss"
+     },
+     {
+      "l": "UPI volume share",
+      "v": "44.93%",
+      "n": "November 2026, 11.1 bn transactions; NPCI cap is 30%"
+     },
+     {
+      "l": "Revenue per ₹100 moved",
+      "v": "5.6 paise",
+      "n": "H1 FY27, all revenue over customer TPV (our sum)"
+     },
+     {
+      "l": "Lending revenue",
+      "v": "₹902 cr",
+      "n": "H1 FY27, up 143%; 18.4% of revenue"
+     }
+    ],
+    "money": {
+     "title": "Follow ₹100 of PhonePe’s income (April–September 2026)",
+     "rows": [
+      {
+       "l": "Staff pay, including ₹645 crore of share-based pay",
+       "v": 38.1
+      },
+      {
+       "l": "Advertising and promotion",
+       "v": 6.3
+      },
+      {
+       "l": "Losses on loan guarantees given to lenders",
+       "v": 1.9
+      },
+      {
+       "l": "Everything else: payment processing, servers, field force, devices, depreciation, tax",
+       "v": 49.8
+      },
+      {
+       "l": "Net profit kept by PhonePe",
+       "v": 3.9
+      }
+     ],
+     "note": "Income is ₹4,888.7 crore of revenue plus ₹259 crore of other income, mostly RBI and NPCI incentives: ₹5,147.7 crore. Employee cost (₹1,962.2 crore), advertising (₹323 crore), guarantee impairments (₹98.6 crore) and net profit (₹201.2 crore) are reported figures from the H1 FY27 filing addendum as covered by Entrackr and Medianama. Every row is our sum as a share of income, and the “everything else” row is our sum by subtraction (₹2,562.7 crore), because the coverage we found did not break out payment processing or technology costs."
+    },
+    "parts": [
+     {
+      "h": "The short version",
+      "body": [
+       "PhonePe is India’s largest UPI app: 729 million registered users and 329 million monthly users as of September 2026, and 44.93% of all UPI transactions in November. Sending money on UPI is free for the payer, and most merchant payments carry no fee (a zero merchant discount rate, or MDR). So the payment itself earns almost nothing; PhonePe makes its money around it: fees on recharges, bill payments and card payments, rent on the Smart Speakers that read out payments at shop counters, commissions from banks and NBFCs for loans it arranges, insurance and mutual fund commissions, and ads.",
+       "Revenue was ₹7,920 crore in FY26, up only 11.5%, with a net loss of ₹2,792 crore. Then the turn: in April–September 2026 revenue rose 25% to ₹4,889 crore and PhonePe made a net profit of ₹201 crore, its first profitable half-year. The figures come from an addendum to its IPO papers filed with SEBI on 8 December."
+      ]
+     },
+     {
+      "h": "Where it came from",
+      "body": [
+       "Sameer Nigam, Rahul Chari and Burzin Engineer, who had worked together at Flipkart, set up PhonePe in December 2015 after watching payments fail during a big Flipkart sale. Flipkart bought it in 2016, reportedly for under $20 million, and in August 2016 it went live as the first app built on UPI, with Yes Bank as its partner. By January 2017 it was, on its own account, the first UPI app past 1 crore downloads.",
+       "The bet that worked, in our reading, was going all in on UPI while rivals defended wallets: UPI made every bank account usable from one app, and PhonePe was first to make that pleasant. Walmart got PhonePe when it bought Flipkart in 2018. The two companies separated fully in December 2022, and moving PhonePe’s base from Singapore to India cost Walmart and other shareholders about ₹7,800 crore in capital gains tax."
+      ]
+     },
+     {
+      "h": "How the money moves",
+      "body": [
+       "PhonePe reports two splits. By customer, consumer revenue was ₹2,727.6 crore in H1 FY27, up about 13%, and merchant revenue ₹2,161.1 crore, up about 45%. By business, payments brought in ₹1,977.3 crore (40.4%, up only about 6%), lending ₹901.9 crore (18.4%, up from 9.5% a year earlier) and distribution and business solutions ₹2,009.4 crore (our sum: these three add to ₹4,888.6 crore, matching the total). Three years ago it was almost a one-line business: consumer payments were 82.91% of revenue in FY23 and 63.34% in FY25.",
+       "The thinness of payments is the core fact. Customers moved ₹86.96 lakh crore through PhonePe in the half-year, so total revenue was about 5.6 paise per ₹100 moved and payments revenue about 2.3 paise (our sums). FY26 showed how fragile even that is: stopping credit-card rent payments was expected to cost ₹550–600 crore of revenue in the second half of FY26, and the ban on real-money gaming about ₹150 crore a year. Smart Speakers are steadier: India Dispatch estimated device revenue at about $34 million in April–September 2025, against about $83 million of net payment processing revenue, from a gadget it reckons costs $7–12 to make and earns $7–10 a year in rent.",
+       "On costs, people are the biggest line: staff pay was ₹1,962 crore in H1 FY27, down 29%, as share-based pay fell to ₹645 crore from ₹1,773 crore. Advertising fell 25% to ₹323 crore. Total operating costs fell about 20% to ₹3,827 crore; YourStory credits part of that to PhonePe running its own data centres rather than renting all its cloud capacity."
+      ]
+     },
+     {
+      "h": "One transaction",
+      "body": [
+       "PhonePe processed 65.42 billion customer transactions in H1 FY27, at an average of about ₹1,329 each (our sum: ₹86.96 lakh crore ÷ 6,542 crore transactions). Per transaction it earned about 75 paise of revenue, of which about 30 paise came from payments; it made about 17 paise of adjusted EBITDA (a profit measure before share-based pay, interest, tax and depreciation, ₹1,120 crore in all) and about 3 paise of net profit (our sums).",
+       "Those 75 paise are mostly not paid by the person tapping “Pay”. They come from a small share of users who take a loan, buy insurance or pay a bill with a fee, and from merchants renting a speaker. That is why lending matters so much: ₹902 crore of lending revenue in six months is close to half of what the whole payments business earned (our reading of ₹902 crore against ₹1,977 crore), from a business that was a rounding error in FY23."
+      ]
+     },
+     {
+      "h": "The flywheel",
+      "body": [
+       "What compounds is the data and the reach that 11 billion transactions a month give, not the payment fee. A shopkeeper whose daily takings flow through a PhonePe QR code and speaker has a visible cash flow, which is what lenders need to underwrite a small loan without paperwork; PhonePe arranges the loan and the partner lender takes it on its books. It says it has helped arrange over 20 lakh loans to micro-enterprises since 2023. The same app then sells insurance (₹191 crore of revenue in FY26) and mutual funds and stocks, including through Share.Market (wealth broking revenue more than doubled to ₹108 crore in FY26).",
+       "The next step makes the model heavier. On 3 December PhonePe agreed to buy Flipkart Finance, a non-deposit-taking NBFC, for ₹56.7 crore, subject to RBI approval, which would let it lend from its own balance sheet rather than only distribute. The moat, in our reading, is habit at the counter: PhonePe’s QR codes and speakers sit in millions of shops, so switching a merchant means replacing hardware and retraining staff, which a new UPI app cannot do with cashback alone."
+      ]
+     },
+     {
+      "h": "What could break it",
+      "body": [
+       "Regulation, from two directions. NPCI’s rule capping any third-party UPI app at 30% of volume has a 31 December 2026 deadline; PhonePe is near 45%, would need to shed about 15 points, and reports say NPCI is likely to extend the deadline again, though for less than the earlier two-year deferrals. The fee that could pay for the payments business is stuck too: the government told the Rajya Sabha on 22 December that a 0.4% MDR on merchant payments above ₹2,000, capped at ₹300 and covering about 4% of merchant transactions, has been deferred with no new date.",
+       "The second risk is that the growth engine carries credit risk. Losses on financial guarantees PhonePe gives its lending partners rose to ₹98.6 crore in H1 FY27 from ₹38.5 crore, faster than lending revenue grew. Owning an NBFC would add more. And the active merchant base is shrinking: 10.9 million monthly active merchants in September 2026, against 11.11 million a year earlier and 11.27 million two years earlier, while newer apps take UPI share; PhonePe’s volume share was 47.81% in November 2025. Adjusted figures also flatter: FY26’s loss included ₹2,390 crore of ESOP cost, about 30% of revenue (our sum), a real cost to shareholders even if not to cash."
+      ]
+     }
+    ],
+    "verdict": "PhonePe has won payments and found that winning pays about 2 paise per ₹100, so the IPO is really a bet on a lender and distributor that happens to own India’s busiest checkout. We think the turn is real: the H1 FY27 profit was reported without exceptional items or one-time gains, costs fell 20% while revenue grew 25%, and lending is growing fast off a base of shopkeepers whose cash flows PhonePe can see. But the profit is thin, about 4% of income, and the businesses driving it, credit and insurance, carry exactly the regulatory and default risk that payments did not. At a reported $12–15 billion the price assumes MDR arrives and the 30% cap never bites; neither is in PhonePe’s hands.",
+    "watch": [
+     "The final prospectus: the price band, Walmart’s sale (reported at up to 4.59 crore shares, about 9%) and whether the target valuation holds at $12–15 billion",
+     "NPCI’s decision on the 30% UPI cap before 31 December, and how long any extension runs",
+     "Guarantee losses against lending revenue (₹98.6 crore against ₹902 crore in H1 FY27), and RBI approval of the Flipkart Finance deal",
+     "Payments revenue growth, about 6% in H1 FY27, and whether the deferred UPI MDR gets a date"
+    ],
+    "sources": [
+     {
+      "t": "Business Standard (H1 FY27 profit, revenue, IPO valuation, Flipkart NBFC licence)",
+      "u": "https://www.business-standard.com/companies/news/phonepe-profit-h1-fy27-ipo-valuation-nbfc-licence-flipkart-126120900143_1.html"
+     },
+     {
+      "t": "Entrackr (H1 FY27 profit, revenue, adjusted EBITDA, employee and ad costs, guarantee losses)",
+      "u": "https://entrackr.com/fintrackr/phonepe-posts-rs-201-cr-net-profit-in-h1-fy27-revenue-grows-25-12879242"
+     },
+     {
+      "t": "Medianama (H1 FY27 addendum filed 8 December, lending share, other income, merchant counts)",
+      "u": "https://www.medianama.com/2026/12/223-phonepe-profitable-winding-down-pincode/"
+     },
+     {
+      "t": "Inc42 (H1 FY27 payments revenue growth)",
+      "u": "https://inc42.com/buzz/phonepe-turns-profitable-posts-profit-of-₹201-cr-in-h1-fy27/"
+     },
+     {
+      "t": "Inc42 (lending growth and Flipkart Finance)",
+      "u": "https://inc42.com/features/phonepes-new-tune-how-lending-stole-the-spotlight-from-upi/"
+     },
+     {
+      "t": "Univest (consumer, merchant, payments and distribution revenue split, H1 FY27)",
+      "u": "https://univest.in/blogs/phonepe-ipo-h1-fy27-profit-rs-201-crore-revenue-lending-growth-24-december-2026"
+     },
+     {
+      "t": "CNBC-TV18 via TradingView (65.42 billion transactions, ₹86.96 lakh crore TPV)",
+      "u": "https://www.tradingview.com/news/cnbctv:89b53254b094b:0/"
+     },
+     {
+      "t": "VARindia (729 million registered users, 329 million monthly users)",
+      "u": "https://www.varindia.com/news/PhonePe-posts-first-consolidated-net-profit-of-₹201.2-crore-ahead-of-IPO"
+     },
+     {
+      "t": "CXO Voice (share-based pay ₹645 crore against ₹1,773 crore)",
+      "u": "https://cxovoice.com/phonepe-swings-to-%E2%82%B9201-crore-profit-as-lending-revenue-surges-and-operating-costs-fall/"
+     },
+     {
+      "t": "YourStory (operating costs down 20%, own data centres)",
+      "u": "https://yourstory.com/2026/12/phonepe-operating-leverage-ai-automation-house-servers"
+     },
+     {
+      "t": "Kotak Neo (Flipkart Finance purchase for ₹56.7 crore)",
+      "u": "https://www.kotakneo.com/news/ipos/phonepe-posts-first-ever-consolidated-profit-of-201-crore-in-h1-fy27-files-fresh-addendum-to-ipo-papers/"
+     },
+     {
+      "t": "Zee Business (H1 FY27 profit reported without adjustments or one-time gains)",
+      "u": "https://www.zeebiz.com/companies/news-phonepe-files-update-drhp-swings-to-rs-201-crore-h1-profit-ahead-of-ipo-406709"
+     },
+     {
+      "t": "Inc42 (FY26 revenue, loss, ESOP cost, Indus Appstore impairment, Pincode loss)",
+      "u": "https://inc42.com/buzz/ipo-bound-phonepe-posts-%E2%82%B92792-cr-loss-in-fy26-revenue-up-11-5-yoy/"
+     },
+     {
+      "t": "Outlook Business (FY26 insurance and broking revenue)",
+      "u": "https://www.outlookbusiness.com/corporate/phonepe-fy26-losses-rs-2792-cr-revenue-rises-11-pc-lending-wealth-insurance-grow-ipo-plans"
+     },
+     {
+      "t": "Entrackr (FY25 revenue, ESOP cost, adjusted profit)",
+      "u": "https://entrackr.com/fintrackr/phonepe-posts-rs-7115-cr-revenue-and-rs-630-cr-adjusted-pat-in-fy25-10487742"
+     },
+     {
+      "t": "Finshots (DRHP revenue mix, consumer payments share FY23–FY25)",
+      "u": "https://finshots.in/archive/breaking-down-the-phonepe-drhp/"
+     },
+     {
+      "t": "Entrackr (credit-card rent and real-money gaming revenue hit)",
+      "u": "https://entrackr.com/news/phonepe-pre-ipo-reset-rs-3937-cr-founders-secondary-rs-1500-cr-hit-from-credit-card-rent-rmg-exits-11021013"
+     },
+     {
+      "t": "India Dispatch, via Slashdot (Smart Speaker revenue and cost estimates)",
+      "u": "https://slashdot.org/story/26/02/19/1012235/a-10-plastic-speaker-is-the-most-durable-revenue-line-in-indian-digital-payments"
+     },
+     {
+      "t": "Siliconindia (November 2026 UPI share, 11.1 billion transactions)",
+      "u": "https://www.siliconindia.com/news/startups/phonepe-leads-indias-upi-market-with-111-billion-transactions-in-november-nid-243518-cid-19.html"
+     },
+     {
+      "t": "Business Standard (UPI share a year earlier, top two above the 30% cap)",
+      "u": "https://www.business-standard.com/finance/news/upi-s-top-two-lose-8-5-percentage-points-in-two-years-stay-above-30-cap-126122201081_1.html"
+     },
+     {
+      "t": "Gizbot (points PhonePe would need to shed under the cap)",
+      "u": "https://www.gizbot.com/news/upi-30-percent-market-share-cap-deadline-phonepe-google-pay-npci-130293.html"
+     },
+     {
+      "t": "Medianama (NPCI may extend the 30% cap deadline)",
+      "u": "https://www.medianama.com/2026/12/223-npci-may-extend-upi-market-share-cap-deadline/"
+     },
+     {
+      "t": "Business Today (UPI MDR framework deferred, Rajya Sabha reply 22 December)",
+      "u": "https://www.businesstoday.in/latest/economy/story/upi-charges-in-2027-govt-says-mdr-framework-decided-implementation-deferred-575399-2026-12-23"
+     },
+     {
+      "t": "Inc42 (MDR deferral details)",
+      "u": "https://inc42.com/buzz/govt-defers-upi-mdr-rollout-no-clarity-on-fresh-timeline"
+     },
+     {
+      "t": "NewsX (monthly active merchants, H1 FY25 and H1 FY26)",
+      "u": "https://www.newsx.com/business/phonepe-loses-merchant-market-share-as-active-merchant-base-continues-to-decline-178092/"
+     },
+     {
+      "t": "Elets BFSI (20 lakh merchant loans arranged)",
+      "u": "https://bfsi.eletsonline.com/phonepe-lending-20-lakh-loans/"
+     },
+     {
+      "t": "Wikipedia (founding, first UPI app, Yes Bank)",
+      "u": "https://en.wikipedia.org/wiki/PhonePe"
+     },
+     {
+      "t": "Contrary Research (Flipkart acquisition price)",
+      "u": "https://research.contrary.com/company/phonepe"
+     },
+     {
+      "t": "PhonePe blog (1 crore downloads by January 2017)",
+      "u": "https://www.phonepe.com/blog/milestones/10-years-of-phonepe-powering-progress-opportunity-access-for-every-indian/"
+     },
+     {
+      "t": "TechCrunch (separation from Flipkart)",
+      "u": "https://techcrunch.com/2022/12/22/flipkart-and-phonepe-complete-separation/"
+     },
+     {
+      "t": "Bloomberg (₹7,800 crore tax on domicile shift)",
+      "u": "https://www.bloomberg.com/news/articles/2023-01-04/walmart-gets-1-billion-tax-bill-for-phonepe-shift-to-india"
+     },
+     {
+      "t": "TechCrunch (Walmart to sell up to 4.59 crore shares; Microsoft and Tiger Global to exit)",
+      "u": "https://techcrunch.com/2026/01/22/tiger-global-microsoft-to-fully-exit-walmart-backed-phonepe-via-its-ipo"
+     },
+     {
+      "t": "The Paypers, citing Reuters (IPO restart, Q1 2027 listing, $12–15 billion valuation, offer for sale only)",
+      "u": "https://thepaypers.com/payments/news/phonepe-restarts-ipo-plans-targets-up-to-usd-15-billion-valuation"
+     },
+     {
+      "t": "Bloomberg (plan to update IPO filing in December, February launch target)",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-08/walmart-s-phonepe-said-to-plan-update-to-ipo-filing-this-month"
+     },
+     {
+      "t": "Our sums: revenue and payments revenue per ₹100 moved, per-transaction figures, average ticket, segment total, ESOP share of revenue and every ₹100 row"
+     }
+    ]
+   }
+  },
+  {
+   "key": "hidden-giant",
+   "name": "Hidden giant",
+   "blurb": "A company you’ve probably never heard of that makes serious money.",
+   "items": [
+    {
+     "id": "galaxy-surfactants",
+     "title": "A Mumbai company that helps make Dove body wash earned ₹196 crore of EBITDA in one quarter, about ₹27 on every kilo it sold",
+     "dek": "Galaxy Surfactants sold ₹5,270 crore of soap and shampoo chemicals in FY26 to more than 1,400 customers. In July–September 2026 its operating profit per tonne jumped 56% to ₹26,920.",
+     "stat": {
+      "v": "₹26,920",
+      "l": "Galaxy’s EBITDA per tonne in Q2 FY27 (July–September 2026), up 56% on a year earlier"
+     },
+     "cos": [
+      {
+       "n": "Galaxy Surfactants",
+       "u": "https://www.screener.in/company/GALAXYSURF/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "Surfactants are the molecules that make shampoo lather and detergent lift grease. Galaxy Surfactants makes them in bulk (its “performance surfactants” arm) and also sells higher-priced “specialty care” ingredients such as mild cleansers, UV filters and preservatives. Its customers include Unilever, Procter & Gamble, Colgate-Palmolive, Henkel and L’Oréal, and it counts more than 1,400 buyers in all. Multinationals made up about 52% of revenue in FY24, by one broker’s count; we couldn’t find a disclosed figure for any single customer.",
+      "FY26 was a year of more sales and thinner margins. Revenue rose to about ₹5,270 crore from ₹4,249 crore, but EBITDA (operating profit before depreciation, interest and tax) slipped to ₹497 crore from ₹510 crore and profit after tax fell to ₹267 crore from ₹305 crore. That is an EBITDA margin of about 9.4% (our sum). Specialty care brought in ₹1,930 crore, about 37% of the total (our sum). Management put full-year EBITDA at around ₹19,000 a tonne, which implies roughly 2.6 lakh tonnes sold (our arithmetic, from two rounded figures).",
+      "Then the September quarter turned. Revenue rose 36.5% to ₹1,810 crore, EBITDA rose 68% to ₹196 crore and profit rose 80% to ₹120 crore. Volumes in India grew about 16% and in AMET (Africa, Middle East and Turkey, served from its plant in Egypt) about 15%, the latter helped by supply problems at local rivals. Rest-of-world volumes fell about 9% as freight on some lanes ran three to four times pre-West Asia-crisis levels. Revenue grew far faster than volume, which we read as costlier inputs being passed on to customers. Management raised its FY27 guidance to ₹26,000–27,000 of EBITDA a tonne.",
+      "Why it’s hard to copy. Galaxy does not sell off a price list so much as work inside its customers’ labs: Unilever credits Galaxy’s chemistry with improving Dove body wash, and its powder surfactants helped make powder-to-liquid handwash possible. In August 2026 the two signed a “Partnership Growth Charter” on top of a 45-year relationship, covering new chemistries, supply resilience and, for the first time, shared capacity in North America. Our reading: once an ingredient is written into a brand’s formula, replacing it means retesting the product, so a supplier is rarely dropped on price alone.",
+      "Its plants are placed where those customers are: five in India, including Taloja, Tarapur and Jhagadia, one in Suez, Egypt, and one in New Hampshire in the US, run by its specialty subsidiary Tri-K. Its main raw material is lauryl alcohol, made from palm kernel and coconut oil, which made up 50–55% of raw-material cost as of FY22; Galaxy buys these oleochemicals rather than the oils themselves. The risk is the other side of the moat: a handful of global FMCG buyers have real bargaining power, and FY26 showed margins can shrink even when sales grow. In December the board approved its first share split, five ₹2 shares for every ₹10 share, which still needs shareholder approval."
+     ],
+     "sources": [
+      {
+       "t": "Indian Chemical News (FY26 revenue, EBITDA, PAT, segment revenue)",
+       "u": "https://www.indianchemicalnews.com/chemical/galaxy-surfactants-posts-resilient-fy26-despite-global-disruptions-with-ebitda-at-rs-497-cr-30430"
+      },
+      {
+       "t": "Construction World (FY26 results, specialty growth)",
+       "u": "https://www.constructionworld.in/policy-updates-and-economic-news/galaxy-surfactants-posts-fy26-results-with-specialty-growth/91788"
+      },
+      {
+       "t": "Q4 FY26 earnings call transcript (around ₹19,000 EBITDA a tonne for FY26)",
+       "u": "https://stockanalysis.com/quote/nse/GALAXYSURF/transcripts/747039-q4-25-26/"
+      },
+      {
+       "t": "Galaxy Surfactants Q2 FY27 press release to NSE",
+       "u": "https://nsearchives.nseindia.com/corporate/GALAXYSURF_04112026231604_pressreleaseq227ds.pdf"
+      },
+      {
+       "t": "Free Press Journal (Q2 FY27 revenue, EBITDA, profit)",
+       "u": "https://www.freepressjournal.in/business/galaxy-surfactants-q2-fy27-results-hit-a-new-high-with-net-profit-jumping-80-and-revenue-surging-364-strong-india-and-amet-demand-powers-ebitda-growth-of-684-to-1959-crore"
+      },
+      {
+       "t": "Galaxy Q2 FY27 earnings call transcript (regional volumes, Egypt, freight)",
+       "u": "https://galaxysurfactants.com/pdf/presentations/Financial-Year-2026-27/Q2-July-Sep/earnings-call-transcript-q2-fy-27.pdf"
+      },
+      {
+       "t": "GuruFocus (Q2 FY27 call: EBITDA a tonne, guidance)",
+       "u": "https://www.gurufocus.com/news/9176293/galaxy-surfactants-ltd-nsegalaxysurf-q2-2027-earnings-call-highlights-ebitda-surges-68-as-specialty-mix-lifts-margins"
+      },
+      {
+       "t": "Kotak Neo (FY27 guidance ₹26,000–27,000 a tonne)",
+       "u": "https://www.kotakneo.com/news/stocks/galaxy-surfactants-targets-upper-end-of-fy27-ebitda-guidance-of-rs-26000-rs-27000-per-tonne-despite-rising-costs/"
+      },
+      {
+       "t": "Galaxy press release (Unilever Partnership Growth Charter, Dove, North America capacity)",
+       "u": "https://galaxysurfactants.com/pdf/gal-press-release.pdf"
+      },
+      {
+       "t": "Personal Care Magazine (Unilever charter)",
+       "u": "https://www.personalcaremagazine.com/story/52342/unilever-galaxy-surfactants-sign-charter-to-accelerate-rd"
+      },
+      {
+       "t": "Wikipedia (named customers)",
+       "u": "https://en.wikipedia.org/wiki/Galaxy_Surfactants"
+      },
+      {
+       "t": "Galaxy sustainability report 2024–25 (1,400+ customers, plant locations)",
+       "u": "https://www.galaxysurfactants.com/interactive-report/2025/pdf/ABOUT-GALAXY-SURFACTANTS-Galaxy-Surfactants-Ltd-SR-24-25.pdf"
+      },
+      {
+       "t": "Initiating coverage, December 2024 (MNCs 52% of FY24 revenue)",
+       "u": "https://investmentguruindia.com/editorial/uploads/news-pdf/62910bd5_Galaxy-Surfactants_IC_Dec-24.pdf"
+      },
+      {
+       "t": "Galaxy Q2 FY22 earnings call (lauryl alcohol 50–55% of raw material)",
+       "u": "https://www.galaxysurfactants.com/pdf/presentations/2021-22/Q2/Earnings-Call-Transript-Q2-FY-22.pdf"
+      },
+      {
+       "t": "Galaxy RSPO submission (buys oleochemicals, not palm oil)",
+       "u": "https://rspo.org/file/acop2014/submissions/galaxy-surfactants-ltd-ACOP2014.pdf"
+      },
+      {
+       "t": "Sharekhan (1:5 share split approved)",
+       "u": "https://www.sharekhan.com/news/stock/details/galaxy-surfactants-board-approves-stock-split/SK"
+      },
+      {
+       "t": "Univest (split needs shareholder approval, first split)",
+       "u": "https://univest.in/blogs/galaxy-surfactants-stock-split-1-5-first-ever-record-date-face-value-rs-2"
+      },
+      {
+       "t": "YourStory (Mumbai-based)",
+       "u": "https://yourstory.com/smbstory/galaxy-surfactants-large-enterprises-mumbai-u-shekhar"
+      },
+      {
+       "t": "Per-kilo figure, EBITDA margin, specialty share and implied FY26 volume are our sums; the pass-through and moat points are our reading"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vc-desk",
+   "name": "VC desk",
+   "blurb": "What investors are saying and doing, summed up, with links to the original.",
+   "items": [
+    {
+     "id": "triton-fund-two-close",
+     "title": "Triton took 22 months and four closings to raise ₹275 crore, and its planned cheque size nearly doubled along the way",
+     "dek": "The Mumbai B2B investor beat its ₹240 crore target, with SIDBI as its first institutional backer. Its first fund, in 2015, was ₹43.8 crore.",
+     "stat": {
+      "v": "₹15–25 cr",
+      "l": "Triton Fund II’s planned cheque per company at final close, up from ₹8–16 crore at first close in February 2025"
+     },
+     "body": [
+      "On 22 December Triton Investment Advisors announced the final close of Triton Fund II at ₹275 crore, above its ₹240 crore target. The fund backs post-revenue B2B technology companies (enterprise software, tools for small businesses, AI agents, deeptech and tech-enabled services) at pre-Series A and Series A. It reached the total over four closings, starting with ₹120 crore in February 2025, about 22 months earlier (our arithmetic). SIDBI, the state-owned small-industries bank, is its first institutional limited partner (LP, the investors in a fund); we couldn’t find a breakdown of the other LPs.",
+      "The number to notice is the cheque. At the first close Triton said it would invest ₹8–16 crore per startup; at the final close it says ₹15–25 crore, across 10–15 companies. Twelve or thirteen companies at ₹20 crore each is about ₹250 crore, nearly the whole fund (our arithmetic), so either the upper range includes follow-on money for winners or the portfolio will sit at the smaller end (our reading).",
+      "Triton’s history explains the step up. Its first fund, launched in 2015 with ₹43.8 crore, backed six companies including Recykal, Bizom and ZingHR. Fund II is about 6.3 times that size (our arithmetic) and has so far backed PagarBook, a workforce-management app, and SCIKIQ, an enterprise data platform, in which it led a $1.5 million round in May. Managing partner Pradyumna Dalmia said the broader LP base gives the firm confidence to raise a significantly larger Fund III, without giving a size.",
+      "Our reading: small Indian funds are raising bigger second funds by writing fewer, larger cheques into companies that already have revenue, which is closer to what SIDBI-style institutional money prefers than spray-and-pray seed investing. The trade-off is concentration: with 10–15 bets, one or two failures matter far more."
+     ],
+     "sources": [
+      {
+       "t": "Business Standard (final close at ₹275 crore, 22 December)",
+       "u": "https://www.business-standard.com/companies/news/triton-investment-advisors-fund-ii-final-close-rs-275-crore-b2b-technology-startups-126122200728_1.html"
+      },
+      {
+       "t": "Analytics India Magazine (four closings, SIDBI, Dalmia on Fund III, PagarBook, SCIKIQ round)",
+       "u": "https://analyticsindiamag.com/ai-news/triton-investment-advisors-closes-second-vc-fund-at-275-crore-exceeds-target-1"
+      },
+      {
+       "t": "YourStory (₹15–25 crore cheques, 10–15 companies)",
+       "u": "https://yourstory.com/2026/12/triton-investment-advisors-closes-fund-ii-at-rs-275-crore"
+      },
+      {
+       "t": "Inc42 (first fund ₹43.8 crore in 2015; sectors)",
+       "u": "https://inc42.com/buzz/triton-investment-advisors-closes-second-fund-at-₹275-cr/"
+      },
+      {
+       "t": "Indian Startup News (first close at ₹120 crore, ₹8–16 crore cheques, February 2025)",
+       "u": "https://indianstartupnews.com/news/early-stage-b2b-tech-fund-triton-announces-first-close-of-fund-ii-at-rs-120-crore-8707321"
+      },
+      {
+       "t": "Entrepreneur India (Fund I portfolio; tritonfund.vc as the firm’s website)",
+       "u": "https://www.entrepreneur.com/en-in/news-and-trends/triton-vc-announces-first-close-of-inr-240-cr-fund-ii/486833"
+      },
+      {
+       "t": "Months between closes, the size multiple and the cheque arithmetic are our arithmetic; the trend is our reading"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "not-in-india-yet",
+   "name": "Not in India yet",
+   "blurb": "A business that is big abroad but doesn’t exist in India yet.",
+   "items": [
+    {
+     "id": "toast",
+     "title": "Toast earns about $13,000 a year from each American restaurant it serves; India’s largest restaurant software firm takes in about ₹10,000 an outlet",
+     "dek": "Toast ran about 1,89,000 restaurant locations in September 2026 and earned $342 million in 2025. Its profit engine is a cut of every card payment, which India’s zero-fee UPI does not offer.",
+     "stat": {
+      "v": "$2.5 bn",
+      "l": "Toast’s annualised recurring revenue in September 2026, up 24%"
+     },
+     "cos": [
+      {
+       "n": "Toast",
+       "u": "https://pos.toasttab.com/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Toast sells restaurants the till, the handheld ordering device, the kitchen screen and the software behind them, and then processes the card payments that run through it. In 2025 revenue was $6,153 million, up from $4,960 million, and net income was $342 million, up from $19 million. It ended the year with about 1,64,000 locations, having added a record 30,000, and processed $195.1 billion of payments.",
+      "By September 2026 it had about 1,89,000 locations and $2.5 billion of annualised recurring revenue, which works out to roughly $13,200 a location a year (our sum). Quarterly net income was $169 million. A typical location ran about $1.2 million of card payments through Toast in 2025 (our sum, using the year-end count), and Toast kept about 48–49 basis points of that as net payments revenue, or close to $5,800 a location (our arithmetic). Software is cheap by comparison: plans start at $0 or $69 a month, with card processing from 2.49% plus 15 cents.",
+      "Why it isn’t here, part one: the payments cut doesn’t exist. Indian merchants pay no merchant discount rate (the fee a shop pays on each digital payment) on UPI. A plan for a 0.4% charge on merchant UPI payments above ₹2,000 was due on 15 October 2026, was deferred until after Diwali, and on 22 December the government told the Rajya Sabha it still had no new date. Our reading: a restaurant software company in India has to live on subscription fees, which removes most of what makes Toast profitable.",
+      "Part two: the local subscription price is a rounding error by US standards. Petpooja, the largest Indian player, says it serves more than one lakh outlets across India, the UAE and South Africa, and is listed at about ₹10,000 per outlet for the first year and ₹7,500 after that. Its FY25 revenue was about ₹101–102 crore with a loss of ₹21.4 crore, roughly ₹10,100 of revenue per outlet (our sum). At any exchange rate below ₹100 to the dollar, Toast’s recurring revenue per location is well over 100 times that (our arithmetic). Restroworks, formerly Posist, which serves larger chains, says it has 25,000 restaurants worldwide; Tracxn puts its FY25 revenue at ₹10–50 crore.",
+      "Toast is in India only as an employer. Its Bengaluru office, announced in 2026, does engineering and customer support for a product sold in the US, Canada, the UK, Ireland and Australia; it launched its Toast Go 3 handheld in those four overseas markets in April 2026. Our reading: if Toast ever came for Indian customers, the opening is lending, not payments. Toast Capital, which advances cash to restaurants against future card sales, made $51 million of gross profit in the fourth quarter of 2025, and Indian restaurant owners are badly served by banks."
+     ],
+     "sources": [
+      {
+       "t": "Toast Q4 and full-year 2025 results, SEC exhibit (revenue, net income, locations, GPV)",
+       "u": "https://www.sec.gov/Archives/edgar/data/1650164/000165016426000050/tost-20251231xexhibit991.htm"
+      },
+      {
+       "t": "Business Wire (Toast full-year 2025 results)",
+       "u": "https://www.businesswire.com/news/home/20260212058106/en/Toast-Announces-Fourth-Quarter-and-Full-Year-2025-Financial-Results"
+      },
+      {
+       "t": "Toast Q3 2026 results, SEC exhibit (ARR, locations, net income)",
+       "u": "https://www.sec.gov/Archives/edgar/data/1650164/000165016426000214/tost-20260930xexhibit991.htm"
+      },
+      {
+       "t": "Nasdaq (Toast Q3 2026 press release)",
+       "u": "https://www.nasdaq.com/press-release/toast-announces-third-quarter-2026-financial-results-2026-11-03"
+      },
+      {
+       "t": "Toast Q4 2025 prepared remarks (payments take rate 48 bps, Toast Capital $51 million)",
+       "u": "https://s28.q4cdn.com/141746709/files/doc_financials/2025/q4/Q4-25-Prepared-Remarks.pdf"
+      },
+      {
+       "t": "Toast Q2 2025 prepared remarks (payments take rate 49 bps)",
+       "u": "https://s28.q4cdn.com/141746709/files/doc_financials/2025/q2/Q2-25-Consolidated-Prepared-Remarks.pdf"
+      },
+      {
+       "t": "Toast pricing blog ($0 and $69 plans)",
+       "u": "https://pos.toasttab.com/blog/on-the-line/toast-pricing"
+      },
+      {
+       "t": "NerdWallet (2.49% plus 15 cents processing)",
+       "u": "https://www.nerdwallet.com/business/software/reviews/toast-pos"
+      },
+      {
+       "t": "Deccan Herald (no MDR on UPI, finance ministry)",
+       "u": "https://www.deccanherald.com/business/no-mdr-will-be-charged-on-upi-transactions-finmin-3582565"
+      },
+      {
+       "t": "Outlook Money (UPI MDR rollout on hold, Rajya Sabha reply 22 December)",
+       "u": "https://www.outlookmoney.com/banking/upi-mdr-rollout-put-on-hold-no-fresh-date-for-merchant-charges-on-transactions-above-rs-2000"
+      },
+      {
+       "t": "Angel One (UPI MDR deferred, 0.4% above ₹2,000)",
+       "u": "https://www.angelone.in/news/economy/upi-mdr-charges-npci-s-proposed-merchant-fee-rollout-put-on-hold-no-new-date-announced"
+      },
+      {
+       "t": "Inc42 (Petpooja FY25 revenue and loss)",
+       "u": "https://inc42.com/company/petpooja/financials/"
+      },
+      {
+       "t": "Inc42 (Petpooja client base, India, UAE, South Africa)",
+       "u": "https://inc42.com/features/petpooja-restaurants-the-missing-sales-trail-under-taxmens-lens/"
+      },
+      {
+       "t": "SaaSworthy (Petpooja ₹10,000 first year, ₹7,500 after)",
+       "u": "https://www.saasworthy.com/product/petpooja/pricing"
+      },
+      {
+       "t": "Tracxn (Restroworks FY25 revenue band)",
+       "u": "https://tracxn.com/d/companies/restroworks/__fFk_6AgKb9JXZkNNTHHTXBhT3gfd4rnmcgHAwg0w0TY"
+      },
+      {
+       "t": "Bitscale directory (Restroworks, formerly Posist, 25,000 restaurants)",
+       "u": "https://bitscale.ai/directory/restroworks"
+      },
+      {
+       "t": "Built In Bengaluru (Toast Bengaluru office)",
+       "u": "https://builtinbengaluru.in/articles/toast-bengaluru-office-opening-20260416"
+      },
+      {
+       "t": "Toast careers (Bengaluru customer care role)",
+       "u": "https://careers.toasttab.com/jobs/manager-customer-care-bengaluru-karnataka-india-b6946c2a-fa16-4bfa-b3f1-0a10e8537b55?gh_jid=8288350"
+      },
+      {
+       "t": "Toast (Toast Go 3 launch in UK, Ireland, Canada, Australia; pos.toasttab.com domain)",
+       "u": "https://pos.toasttab.com/news/toast-go-3-handheld-pos-global-launch"
+      },
+      {
+       "t": "ARR and payments per location, Petpooja revenue per outlet and the ratio are our sums; why Toast isn’t here and the lending opening are our reading"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "opportunities",
+   "name": "Opportunities",
+   "blurb": "Business ideas hiding in this week’s news.",
+   "items": [
+    {
+     "id": "dark-pattern-testing-d2c",
+     "title": "86% of Indian D2C sites show a slashed price that must be provable from 1 January: a dark-pattern testing service for mid-size brands",
+     "dek": "Amended e-commerce rules require a yearly dark-pattern self-audit and a true 30-day prior price from 1 January 2027. This week the government said 32 platforms self-certified; a LocalCircles audit found 18 of them still used at least one dark pattern.",
+     "stat": {
+      "v": "18 of 32",
+      "l": "self-declared “dark pattern-free” platforms that still used at least one, per a LocalCircles audit"
+     },
+     "body": [
+      "We tested three ideas from this week’s news. A compliance tool for AI agents that make payments, after MeitY’s 24 December consultation paper, failed the why-now test: it is a discussion paper with comments due 31 January 2027, and no rule exists to build to. A pay-redesign service for NBFCs, after the RBI’s 22 December directions barring banks and NBFCs from tying risk, compliance and audit staff pay to profits, failed test 2: pay structure is core HR work, the rules apply from 1 April 2027, and large pay consultancies already sell it. The third passes, with an objection we think is serious.",
+      "1. Pain and payer. From 1 January 2027 the amended Consumer Protection (E-Commerce) Rules require every e-commerce entity to run a yearly dark-pattern self-audit and show a certificate, and to display the lowest price of the previous 30 days next to any advertised discount. The payer we mean is not Flipkart but the founder or growth head of a mid-size D2C brand running its own website or app. Redseer counted about 9,000 D2C brands in June 2023, the latest count we found. The Policy Edge looked at 81 D2C storefronts and found struck-through “compare at” prices on 70 of them (86%), and no self-audit certificate on any. Each of those slashed prices now needs a price record behind it.",
+      "2. Why brands won’t do it all themselves. The duty stays with the brand, and we wouldn’t pitch taking it over; that is the mistake we made once with lender complaints. What a vendor can sell is the testing and the evidence. That is already how the biggest platforms do it: Medianama reports that Flipkart, Myntra and Walmart India said in their published audits that Deloitte found possible dark patterns, which their teams then fixed. A 40-person D2C brand cannot hire Deloitte, and its developers built the checkout being audited.",
+      "3. Why current fixes fail. Self-certification has a poor record: on 22 December the government told the Rajya Sabha that 32 platforms had submitted self-declarations, and a LocalCircles audit found 18 of those 32 still used at least one dark pattern. Law-firm checklists are static, while one guide notes that eight of the 13 listed patterns, such as drip pricing and basket sneaking, can only be caught by testing across several steps or sessions. Shopify apps built for the EU’s similar 30-day lowest-price rule cost $4.95–16.99 a month and solve the price record, but not the other 12 patterns or an Indian certificate.",
+      "4. Why now. The rules take effect on 1 January 2027, a week away. The same Rajya Sabha reply listed ₹41 lakh of penalties on nine companies, including ₹10 lakh each for Ola and Rapido and ₹7 lakh for Zepto, according to Business Today; Ola’s order is reported to be stayed. And The Policy Edge notes the rules set no audit method, evidence standard or certificate format, which leaves room for someone to define the default.",
+      "5. Rough economics. A subscription of ₹15,000 a month for scripted checkout tests every quarter, a 30-day price log and a year-end evidence pack is ₹1.8 lakh a year (our sum), less than one ₹10 lakh penalty plus being named in Parliament. If 1,000 of the roughly 9,000 brands paid, that is ₹18 crore a year (our sum). Costs are mostly browser automation plus a reviewer for each store’s yearly report. The reach is through the software brands already use: Unicommerce alone says it serves more than 6,000 D2C brands (our reading of a likely partner channel, untested).",
+      "6. The strongest objection. Enforcement is thin and the rule is vague: penalties so far total ₹41 lakh across nine firms, and with no prescribed format most brands will write their own one-page certificate for free, while agencies bundle a checklist into their retainers. We think this caps the market but doesn’t kill it. The idea works as cheap software sold first to brands that have already had a consumer complaint or a CCPA notice, not as a consultancy. If the authority never tests a certificate in 2027, demand will stay small, and we would not raise much money on it."
+     ],
+     "sources": [
+      {
+       "t": "Legal500 (rules notified September 2026, effective 1 January 2027)",
+       "u": "https://www.legal500.com/intelligence/india/consumer-protection/consumer-protection-e-commerce-amendment-rules-2026-what-online-platforms-and-sellers-must-change-by-1-january-2027"
+      },
+      {
+       "t": "Civique (prior price as lowest of preceding 30 days, yearly self-audit)",
+       "u": "https://www.civique.io/blog/ecommerce-amendment-rules-2026-dark-patterns-prior-price-upsc"
+      },
+      {
+       "t": "The Policy Edge (81 D2C storefronts, 86% compare-at prices, no certificates, no prescribed method)",
+       "u": "https://www.policyedge.in/p/field-notes-what-81-d2c-storefronts-reveal-before-indias-dark-pattern-self-audit-begins"
+      },
+      {
+       "t": "Business Today (Rajya Sabha reply 22 December, ₹41 lakh on nine companies)",
+       "u": "https://www.businesstoday.in/latest/corporate/story/ccpa-names-nine-companies-penalised-for-dark-patterns-ola-rapido-top-the-list-575018-2026-12-22"
+      },
+      {
+       "t": "BW Businessworld (LocalCircles: 18 of 32 self-declared platforms failed)",
+       "u": "https://www.businessworld.in/article/more-than-half-of-self-declared-dark-pattern-free-platforms-fail-audit-survey-639874"
+      },
+      {
+       "t": "Medianama (CCPA publishes 18 self-audits; Deloitte at Flipkart, Myntra, Walmart India)",
+       "u": "https://www.medianama.com/2026/12/223-ccpa-dark-pattern-self-audit-declarations-18-e-commerce-quick-commerce-platforms/"
+      },
+      {
+       "t": "Storyboard18 (self-certification, no independent audit data)",
+       "u": "https://www.storyboard18.com/brand-marketing/platforms-certify-own-dark-pattern-compliance-audit-data-withheld-ws-l-117338.htm"
+      },
+      {
+       "t": "Lexcomply (patterns that need multi-step testing)",
+       "u": "https://lexcomply.com/blog/dark-patterns-ecommerce-amendment-rules-2026-compliance-guide-6ac68b344325c"
+      },
+      {
+       "t": "Shopify App Store (EU Omnibus price apps and pricing)",
+       "u": "https://apps.shopify.com/omnibus-price"
+      },
+      {
+       "t": "ClickPost (Redseer: about 9,000 D2C brands, June 2023)",
+       "u": "https://www.clickpost.ai/blog/india-d2c-statistics"
+      },
+      {
+       "t": "Unicommerce India D2C Report 2026 (6,000+ D2C brands on its software)",
+       "u": "https://unicommerce.com/india-d2c-report-2026-april/"
+      },
+      {
+       "t": "Inc42 (MeitY AI-agent consultation, rejected idea)",
+       "u": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
+      },
+      {
+       "t": "Elets BFSI (RBI control-function directions, rejected idea)",
+       "u": "https://bfsi.eletsonline.com/rbi-control-function-norms-banks/"
+      },
+      {
+       "t": "₹15,000 a month, ₹1.8 lakh a year and ₹18 crore are our arithmetic and assumptions, not market data"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "shut-down",
+   "name": "Shut down",
+   "blurb": "Startups that closed, and why.",
+   "items": [
+    {
+     "id": "doodhwala-archive",
+     "title": "₹6–7 crore owed to about 35 vendors: how Doodhwala’s milk subscriptions ended in police complaints in 2019",
+     "dek": "From the archive: we found no new Indian startup shutdown in the last 30 days that we hadn’t already covered. With BigBasket shrinking bbDaily this month, here is the milk-subscription startup that ran out of money first.",
+     "stat": {
+      "v": "₹6–7 crore",
+      "l": "owed to 30–35 vendors when Doodhwala stopped, one vendor told Inc42"
+     },
+     "body": [
+      "Why an archive piece today: our searches of the last 30 days turned up Rocket and Shoffr, which we have already covered, plus closures outside India or outside the window. So we went back to a cautionary tale that fits this month’s news. Doodhwala was a Bengaluru app that delivered milk and groceries to subscribers before 7 am. It ran in Bengaluru, Hyderabad and Pune, and stopped delivering in October 2019, after failing to raise new money. Its customers were moved to FreshToHome.",
+      "How it ended matters more than the fact that it ended. Inc42 reported that vendors filed a police complaint at Bengaluru’s Ulsoor station against co-founders Aakash Agarwal and Ebrahim Akbari; one vendor said the company owed ₹6–7 crore to 30–35 suppliers, and another said cheques for ₹9.6 lakh had bounced twice. About 20 employees filed a separate complaint on 22 October over unpaid salaries, which they put at up to ₹20 lakh. Akbari told The News Minute the company had not shut down and was working on a resolution. Customers later said their wallet balances had not moved to FreshToHome, which FreshToHome denied was its responsibility.",
+      "Why it failed. Reports gave no single cause, and we couldn’t confirm how much Doodhwala raised: figures range from about $2.2 million (CB Insights) to around ₹100 crore (OfficeChai), which is too wide to use. Entrackr’s verdict at the time was simply that making money from selling milk is hard. Our reading: a litre of milk carries a margin of a few rupees, so a daily-delivery model only works if each morning route carries many other items too. Doodhwala collected customers’ money in advance in wallets and owed its suppliers on credit, so when funding stopped, both sides were exposed at once.",
+      "The link to today: this month BigBasket closed its bbDaily subscription service in 18 cities and Instamart left 10 smaller cities (covered in our 20 and 22 December editions). Both have a big parent to absorb the losses. Doodhwala didn’t, and the bill landed on its dairy suppliers."
+     ],
+     "sources": [
+      {
+       "t": "Inc42 (shutdown, FreshToHome takeover)",
+       "u": "https://inc42.com/buzz/doodhwala-shuts-down-freshtohome-supports-its-delivery-services"
+      },
+      {
+       "t": "Entrackr (shutdown, “making money through selling milk is tough”)",
+       "u": "https://entrackr.com/2019/10/doodhwala-shuts-down-operations-freshtohome-takes-over-consumer-base/"
+      },
+      {
+       "t": "Inc42 (vendor FIR, ₹6–7 crore dues, bounced cheques)",
+       "u": "https://inc42.com/buzz/exclusive-doodhwala-vendors-file-fir-against-absconding-founders-for-unpaid-dues"
+      },
+      {
+       "t": "Inc42 (employee FIR, unpaid salaries)",
+       "u": "https://inc42.com/buzz/exclusive-doodhwala-employees-also-file-fir-against-founders-over-unpaid-salaries"
+      },
+      {
+       "t": "The News Minute (co-founder’s response)",
+       "u": "https://www.thenewsminute.com/atom/accused-absconding-pending-dues-doodhwala-co-founder-says-working-resolution-112705"
+      },
+      {
+       "t": "Inc42 (customer wallet balances, FreshToHome denial)",
+       "u": "https://inc42.com/?p=180553"
+      },
+      {
+       "t": "StartupTalky (cities of operation)",
+       "u": "https://startuptalky.com/doodhwala-milk-delivery-app/"
+      },
+      {
+       "t": "OfficeChai (about ₹100 crore funding figure)",
+       "u": "https://officechai.com/startups/milk-delivery-startup-doodhwala-stops-operations-redirects-customers-fresh-home-app/"
+      },
+      {
+       "t": "CB Insights (about $2.2 million funding figure)",
+       "u": "https://www.cbinsights.com/company/doodhwala"
+      },
+      {
+       "t": "The Compounder, 20 and 22 December 2026 (Instamart exits, bbDaily)"
+      },
+      {
+       "t": "Margin and wallet-risk explanation is our reading"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "just-launched",
+   "name": "Just launched",
+   "blurb": "New products and apps that just came out.",
+   "items": [
+    {
+     "id": "noma-intelliflow",
+     "title": "₹13,999: Noise, the smartwatch brand, now sells air purifiers under a new home brand, NOMA",
+     "dek": "The IntelliFlow 700 went on pre-sale on 18 December and goes on sale across India on 26 December, the first product of Noise’s home-tech label.",
+     "stat": {
+      "v": "₹13,999",
+      "l": "introductory price of the NOMA IntelliFlow 700"
+     },
+     "cos": [
+      {
+       "n": "Noise",
+       "u": "https://www.gonoise.com/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "What it is: on 15 December in New Delhi, Noise announced NOMA (short for “Noise for Modern Abodes”), a separate brand for home technology, starting with the IntelliFlow range of air purifiers. The IntelliFlow 700 has a clean-air delivery rate of 320 cubic metres an hour and is pitched at larger bedrooms; Noise says sensors switch it to sleep mode when the air is clean and to auto mode when pollution rises.",
+      "Price and availability: ₹13,999 introductory price, pre-sale on gonoise.com from 18 December, on sale nationally from 26 December. The smaller IntelliFlow 500 and larger 1000 have no price or date yet, and reviewers note the replacement filter price hasn’t been published.",
+      "Our reading: Noise is using its online audience to enter a winter, pollution-driven category. Geekman points out a Xiaomi purifier that costs less and is rated for a higher delivery rate, so the brand, not the spec sheet, will have to do the selling."
+     ],
+     "sources": [
+      {
+       "t": "FoneArena (launch, price, dates)",
+       "u": "https://www.fonearena.com/blog/498791/noise-noma-intelliflow-air-purifier-price-features.html"
+      },
+      {
+       "t": "Digit (15 December launch, 26 December national sale)",
+       "u": "https://www.digit.in/news/home-appliances/noise-enters-home-tech-market-in-india-launches-noma-intelliflow-air-purifier-range-check-price-and-features.html"
+      },
+      {
+       "t": "Gadget Bridge (range, sensors)",
+       "u": "https://www.gadgetbridge.com/noise-enters-home-tech-market-with-noma-brand-debuts-intelliflow-smart-air-purifiers/"
+      },
+      {
+       "t": "Geekman (filter price, Xiaomi comparison)",
+       "u": "https://www.geekman.in/noise-noma-intelliflow-air-purifier-price-india/"
+      },
+      {
+       "t": "Noise official site (gonoise.com)",
+       "u": "https://www.gonoise.com/collections/smart-watches"
+      }
+     ]
+    },
+    {
+     "id": "gabit-band",
+     "title": "₹13,500 and no subscription: Gabit’s first screenless fitness band takes on Whoop’s paid model",
+     "dek": "The Indian smart-ring maker opened pre-orders at ₹10,000 on its own website; shipping starts in February 2027.",
+     "stat": {
+      "v": "18 days",
+      "l": "battery life Gabit claims for the band on one charge"
+     },
+     "cos": [
+      {
+       "n": "Gabit",
+       "u": "https://www.gabit.com/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "What it is: Gabit, best known for its smart ring, launched the Gabit Band on 23–24 December, a wristband with no screen that tracks heart rate, heart-rate variability, blood oxygen, skin temperature, VO2 max, sleep, stress and recovery. Its AI health assistant, PEP, is included, and Gabit claims more than 18 days of battery life.",
+      "Price and availability: list price ₹13,500. Pre-orders are open only on Gabit’s website, where YourStory reports early buyers get a ₹3,500 discount plus ₹2,000 in Gabit Coins, which makes the pre-order price ₹10,000 (our sum). Shipping is expected from February 2027, in India only.",
+      "Our reading: the pitch is the absence of a monthly fee. Gabit contrasts itself with Whoop and Fitbit, which charge subscriptions, so the band has to earn its money once, at the till."
+     ],
+     "sources": [
+      {
+       "t": "YourStory (launch, pre-order benefits)",
+       "u": "https://yourstory.com/2026/12/gabit-launches-new-health-and-fitness-wearable-gabit-band"
+      },
+      {
+       "t": "Indian Retailer (no subscription, sensors, February 2027 shipping)",
+       "u": "https://www.indianretailer.com/news/gabit-expands-wearables-portfolio-fy26-revenue-nearly-doubles"
+      },
+      {
+       "t": "Inc42 (band follows the ring, subscription-free)",
+       "u": "https://inc42.com/buzz/gabit-enters-fitness-band-segment-with-subscription-free-tracker/"
+      },
+      {
+       "t": "Gabit official site (gabit.com)",
+       "u": "https://www.gabit.com/ring"
+      },
+      {
+       "t": "₹10,000 pre-order price is our arithmetic"
+      }
+     ]
+    },
+    {
+     "id": "trainradar",
+     "title": "12,411 trains on one map: TrainRadar, a free Flightradar24 for Indian Railways, drew 8.5 lakh visits in four days",
+     "dek": "Built in a day by a Y Combinator-backed founder with AI writing nearly all the code, it estimates where every train is from timetables and track maps.",
+     "stat": {
+      "v": "8.5 lakh",
+      "l": "visits between launch on 17 December and 21 December"
+     },
+     "cos": [
+      {
+       "n": "TrainRadar",
+       "u": "https://trainradar.co.in/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "What it does: TrainRadar is a website that shows Indian trains moving on a map, including Mumbai locals and Chennai’s MRTS. Tap a train to see its route and stats, or open a station board. It does not use live GPS; it estimates each train’s position from timetables, historical running times and mapped railway tracks. Its creator reports a median error of 3.44 km across more than 1.2 lakh station arrivals.",
+      "Price and availability: free, on the web at trainradar.co.in, and creator Sarthak Aggarwal, co-founder and CTO of Decawork, says he has no plans to make money from it. It covered 12,411 services and 8,414 stations at launch on 17 December. The site itself tells passengers to check plans on the railways’ official NTES service.",
+      "Our reading: the traffic shows how much demand there is for railway data presented well. Apps like Where Is My Train already serve passengers; TrainRadar’s pull is curiosity, and Smartprix calls it a way to identify a train you just saw pass, not a replacement for those apps."
+     ],
+     "sources": [
+      {
+       "t": "YourStory (launch, 8.5 lakh visits, accuracy, no monetisation)",
+       "u": "https://yourstory.com/2026/12/yc-backed-founder-built-flightradar24-trains"
+      },
+      {
+       "t": "Smartprix (features, comparison with Where Is My Train)",
+       "u": "https://www.smartprix.com/bytes/want-to-see-your-upcoming-train-in-3d-this-new-website-lets-you-do-it/"
+      },
+      {
+       "t": "GitHub (creator’s repository, independent project)",
+       "u": "https://github.com/CodeSarthak/trainradar"
+      },
+      {
+       "t": "TrainRadar official site",
+       "u": "https://trainradar.co.in/photos/credits"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fun-corner",
+   "name": "Fun corner",
+   "blurb": "Two games. Guess the company from five clues, then see how much of today’s paper stuck.",
+   "guess": {
+    "answer": "Bata",
+    "aliases": [
+     "bata",
+     "bata india",
+     "bata india ltd",
+     "bata india limited",
+     "bata shoe organization",
+     "bata shoes"
+    ],
+    "clues": [
+     "Its first Indian factory, in the early 1930s, was a rented building in Konnagar, near Kolkata, staffed by about 75 experts from Czechoslovakia.",
+     "In 1934 the founder’s brother laid the foundation of a company town south-west of Kolkata, which still carries the brand’s name.",
+     "The founder died in a plane crash in 1932, and his brother Jan Antonín took over the business.",
+     "The brand was launched on 24 August 1894 in Zlín, now in the Czech Republic.",
+     "Its Indian arm calls itself India’s largest footwear retailer and trades on the NSE under a symbol that ends in INDIA."
+    ],
+    "reveal": "Bata. The Czech shoemaker arrived in India in 1931–32 and built Batanagar near Kolkata in 1934, which is why many Indians still assume it is an Indian brand. Bata India is listed separately and is part of the Bata Shoe Organization."
+   },
+   "quiz": [
+    {
+     "q": "According to today’s case study, how much higher was Jet Airways’ cost per seat-km, excluding fuel, than IndiGo’s?",
+     "o": [
+      "About 15%",
+      "About 30%",
+      "About 53%",
+      "About 90%"
+     ],
+     "a": 2,
+     "why": "Jet’s non-fuel cost per seat-km was ₹3.1, 53% above IndiGo’s, a gap it covered by selling planes, slots and loyalty miles.",
+     "ref": "jet-airways"
+    },
+    {
+     "q": "Roughly how much payments revenue did PhonePe earn on every ₹100 its users moved in April–September 2026?",
+     "o": [
+      "About 2.3 paise",
+      "About 23 paise",
+      "About ₹1.10",
+      "About ₹2.30"
+     ],
+     "a": 0,
+     "why": "₹1,977 crore of payments revenue on ₹86.96 lakh crore of payments works out to about 2.3 paise per ₹100 (our sum). The first profit came from lending.",
+     "ref": "phonepe"
+    },
+    {
+     "q": "What pushed the Nifty IT index down 2.38% on 24 December?",
+     "o": [
+      "A rupee crash past 95 to the dollar",
+      "A US inflation print that raised the odds of a January Fed rate hike",
+      "An Indian tax on software exports",
+      "A big TCS profit warning"
+     ],
+     "a": 1,
+     "why": "US core PCE inflation hit 3.4% in November, pushing the odds of a January Fed rate hike to about 85%. That threatens US clients’ discretionary tech budgets.",
+     "ref": "mkt-pce-it"
+    },
+    {
+     "q": "Who is Atomberg Innovation’s partner in a 50:50 joint venture to make AC compressors in Chennai?",
+     "o": [
+      "Blue Star",
+      "Daikin",
+      "Havells",
+      "Voltas"
+     ],
+     "a": 3,
+     "why": "Atomberg Innovation and Voltas each committed up to ₹100 crore to Atomberg Airtech, which plans an initial 2.8 million compressors a year.",
+     "ref": "atomberg-innovation"
+    },
+    {
+     "q": "Crystal Crop paid about $244 million for FMC’s India business. How does that compare with what FMC said the unit was worth in 2025?",
+     "o": [
+      "About half",
+      "About the same",
+      "About double",
+      "About a tenth"
+     ],
+     "a": 0,
+     "why": "FMC had put the India business’s fair value at $450 million in 2025, so Crystal paid roughly half.",
+     "ref": "crystal-crop-fmc-india-half-price"
+    }
+   ]
+  }
+ ]
+}
