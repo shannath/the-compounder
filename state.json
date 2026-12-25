@@ -1,7 +1,7 @@
 {
  "lastEdition": {
-  "no": 10,
-  "date": "2026-12-25"
+  "no": 11,
+  "date": "2026-12-26"
  },
  "lastMarketSession": "2026-12-24",
  "teardownDone": [
@@ -44,10 +44,13 @@
   {
    "company": "PhonePe",
    "date": "2026-12-25"
+  },
+  {
+   "company": "Lenskart",
+   "date": "2026-12-26"
   }
  ],
  "teardownQueue": [
-  "Lenskart",
   "IndiGo (InterGlobe Aviation)",
   "Trent (Westside and Zudio)",
   "Paytm (One97 Communications)",
@@ -119,6 +122,10 @@
   {
    "answer": "Bata",
    "date": "2026-12-25"
+  },
+  {
+   "answer": "Marico",
+   "date": "2026-12-26"
   }
  ],
  "recent": [
@@ -525,10 +532,52 @@
     "Gabit screenless band",
     "TrainRadar live train map"
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "ids": [
+    "sarvam-rdi-250-crore",
+    "lohum-magnets-rdi",
+    "exotel-rdi-voice-ai",
+    "puchkaman-seed",
+    "mkt-fii-christmas-week",
+    "mkt-sagar-defence-final",
+    "shell-sprng-exit",
+    "chalet-six-senses-vana",
+    "tata-nano",
+    "lenskart",
+    "ratnamani-metals",
+    "tracxn-2026-fewer-cheques",
+    "chime",
+    "opp-magnet-scrap-grading",
+    "stayzilla-archive",
+    "airtel-virtual-iptv",
+    "jahn-purplle",
+    "lava-bold-n4-5g"
+   ],
+   "topics": [
+    "Axonwise (Sarvam) ₹250 cr RDI Fund on ₹3,150 cr project, second RDI cohort ₹1,214 cr for 23 projects 24 Dec",
+    "Lohum Magnets ₹250 cr RDI, Meerut 1,600 t NdFeB plant, ₹566 cr, 30% scrap",
+    "Exotel ₹10 cr RDI Indian-language voice AI",
+    "Puchkaman ₹1.85 cr seed BeyondSeed, HPCL fuel-station outlets",
+    "Week in review to 24 Dec: Nifty −1.74%, FII −₹13,805 cr, DII +₹13,358 cr, 97% absorbed, GQG block two-thirds",
+    "Sagar Defence IPO closes 1.74x, GMP ₹1, listing 30 Dec",
+    "Shell sells Sprng Energy to Aditya Birla Renewables ₹17,200 cr, bought for $1.55bn in 2022",
+    "Chalet Hotels buys Six Senses Vana ₹478.5 cr, ₹5.56 cr per key",
+    "Case study: Tata Nano",
+    "Lenskart teardown",
+    "Hidden giant: Ratnamani Metals & Tubes",
+    "Tracxn 2026 annual: $11.9bn, rounds −38%, average cheque +62%",
+    "Not in India yet: Chime (Durbin interchange vs zero MDR)",
+    "Opportunity: rare-earth magnet scrap collection and grading for magnet plants",
+    "From the archive: Stayzilla shutdown 2017 and founder arrest",
+    "Airtel virtual IPTV without set-top box, Chandigarh 22 Dec",
+    "Jahn. by Janhvi Kapoor and Purplle, ₹499–1,299",
+    "Lava Bold N4 5G ₹13,999"
+   ]
   }
  ],
  "caseStudyQueue": [
-  "Tata Nano: the ₹1 lakh car",
   "Dunzo's fall",
   "Paytm Payments Bank and the RBI",
   "Hero and Honda's split",
@@ -543,7 +592,6 @@
   "Paper Boat and the packaged-drinks shelf"
  ],
  "hiddenGiantQueue": [
-  "Ratnamani Metals & Tubes",
   "Fine Organic Industries",
   "Carborundum Universal",
   "Alkyl Amines Chemicals",
@@ -559,7 +607,6 @@
  ],
  "notInIndiaQueue": [
   "Rollins (Orkin pest control)",
-  "Chime (US neobank)",
   "Lemonade (app-based insurance)",
   "Carvana (used cars online)",
   "Trader Joe's (private-label grocer)",
