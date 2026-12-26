@@ -1,0 +1,1141 @@
+{
+ "no": 12,
+ "date": "2026-12-27",
+ "dateLabel": "Sunday 27 December 2026",
+ "lead": "bank-cyber-incidents",
+ "alsoIn": [
+  "indigo",
+  "mkt-ipo-week",
+  "flipkart-minutes-1300",
+  "vc-ipo-paydays-2026",
+  "chick-fil-a",
+  "dunzo"
+ ],
+ "sections": [
+  {
+   "key": "who-raised",
+   "name": "Who raised",
+   "blurb": "Startups that just raised money, and what they actually do.",
+   "items": [
+    {
+     "id": "zouk-135-crore",
+     "amount": "₹135 crore",
+     "title": "Zouk’s Series C is ₹135 crore, not ₹75 crore, and the extra ₹60 crore came from investors already on its cap table",
+     "dek": "The vegan-bag brand says Tata Capital’s ₹75 crore was only the lead cheque. The full round pays for going from 30 of its own stores to 100 in 18 months, after its loss rose more than fivefold in FY25.",
+     "stat": {
+      "v": "30 → 100",
+      "l": "Zouk’s own stores now and the target in 18 months"
+     },
+     "cos": [
+      {
+       "n": "Zouk",
+       "u": "https://www.zouk.co.in/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Zouk, a Mumbai brand that sells bags, wallets and luggage made from plant-based and synthetic “vegan leather”, said on 26 December that its Series C came to ₹135 crore. On 25 December we reported Entrackr’s scoop of the first ₹75 crore from Tata Capital Growth Fund III at a valuation Entrackr estimated at about ₹805 crore. What’s new: the other ₹60 crore came from existing investors and the co-founders of OZiva, the nutrition brand, and the company named its plan.",
+      "That plan is shops. Zouk wants to go from 30 exclusive brand outlets to 100 within 18 months, expand abroad, add categories and build or buy other brands. A brand that grew up selling online is putting most of a large round into rented floor space, which turns a marketing cost into a fixed one (our reading).",
+      "The numbers it carries into that bet: revenue of about ₹127 crore in FY25, up 62%, and a net loss of ₹19.6 crore, against ₹3.6 crore the year before, according to its filings with the Registrar of Companies. Expenses of ₹146.4 crore ran ahead of revenue. The test of the stores is whether each one pays back before the next 70 open (our reading)."
+     ],
+     "extra": {
+      "title": "Who puts in what",
+      "items": [
+       "Tata Capital Growth Fund III: about ₹75 crore, for a 9.32% stake (Entrackr)",
+       "Existing investors and OZiva’s co-founders: the remaining ₹60 crore (our sum)"
+      ],
+      "note": "Entrackr earlier reported Stellaris Venture Partners and Aavishkaar Capital as Zouk’s largest outside shareholders before this round."
+     },
+     "sources": [
+      {
+       "t": "Inc42 (₹135 crore round, offline plans)",
+       "u": "https://inc42.com/buzz/zouk-raises-%E2%82%B9135-cr-to-expand-offline-presence/"
+      },
+      {
+       "t": "Indian Startup News (round composition)",
+       "u": "https://indianstartupnews.com/funding/vegan-bags-maker-zouk-raises-rs-135-crore-in-funding-from-tata-capital-other-investors-12950290"
+      },
+      {
+       "t": "Entrackr (first reported Tata Capital’s ₹75 crore, valuation and stake)",
+       "u": "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353"
+      },
+      {
+       "t": "Startuppedia (FY25 revenue and loss from RoC filings)",
+       "u": "https://startuppedia.in/trending/startup-news/founded-by-iim-ahmedabad-alumni-couple-d2c-accessories-brand-zouk-climbs-62-to-rs-127-crore-revenue-in-fy25-loss-widens-to-rs-196-crore-11157599"
+      },
+      {
+       "t": "“₹60 crore from existing investors” is our sum"
+      }
+     ]
+    },
+    {
+     "id": "bergner-cap-table",
+     "amount": "₹250 crore",
+     "title": "A91 paid ₹250 crore for a quarter of Bergner, and a Hong Kong company still owns more of the cookware brand than its founder",
+     "dek": "Company filings put the post-deal valuation at about ₹1,013 crore, roughly four times FY25 sales. BSD HK holds 36.59%, the founder’s family 26.36%.",
+     "stat": {
+      "v": "₹1,013 crore",
+      "l": "Bergner’s valuation after A91’s round, about 4 times FY25 revenue (our sum)"
+     },
+     "cos": [
+      {
+       "n": "Bergner India",
+       "u": "https://www.bergner.in/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Bergner India sells tri-ply steel and non-stick cookware in India under the Bergner name. We covered A91 Partners’ ₹250 crore deal on 24 December. What’s new: on 25 December Entrackr published the shareholding from the company’s filings. The deal values Bergner at about ₹1,013 crore, and A91 now owns 24.68%.",
+      "The cap table is unusual for an Indian consumer brand. The largest holder is BSD HK Limited, with 36.59%, followed by A91 and Bergner Group, the European owner of the brand name, with 10.62%. Founder Umesh Gupta and family hold 26.36%, and staff options 1.76%. Bergner’s revenue rose 27% to ₹255 crore in FY25, so A91 paid about four times sales (our sum). Reports also disagree on whether this was Series A or B; either way it is the company’s first institutional money."
+     ],
+     "extra": {
+      "title": "Who owns what after the round",
+      "items": [
+       "BSD HK Limited: 36.59%",
+       "Umesh Gupta and family: 26.36%",
+       "A91 Partners: 24.68%",
+       "Bergner Group: 10.62%",
+       "Employee stock options: 1.76%"
+      ],
+      "note": "From documents reviewed by Entrackr. Bergner has not yet filed its FY26 accounts."
+     },
+     "sources": [
+      {
+       "t": "Entrackr (shareholding and valuation from filings)",
+       "u": "https://entrackr.com/decoding/decoding-bergner-india-founder-and-family-retain-2636-stake-after-27-mn-maiden-round-12946848"
+      },
+      {
+       "t": "Entrackr (the ₹250 crore round)",
+       "u": "https://entrackr.com/news/a91-partners-invests-rs-250-cr-in-bergner-india-12936167"
+      },
+      {
+       "t": "Lapaas Voice (FY25 revenue ₹255 crore)",
+       "u": "https://lapaasvoice.com/a91-partners-invests-%E2%82%B9250-crore-in-bergner-india/"
+      },
+      {
+       "t": "“About four times sales” is our sum: ₹1,013 crore ÷ ₹255 crore"
+      }
+     ]
+    },
+    {
+     "id": "mainrose-seed",
+     "amount": "₹15 crore",
+     "title": "Unilever’s venture arm put ₹15 crore into Mainrōse, a body-care brand built around stronger scent",
+     "dek": "Mainrōse’s first institutional round. Unilever has bought a brand its venture-backed peers built before: HUL paid a ₹2,955 crore valuation for Minimalist in 2025.",
+     "stat": {
+      "v": "9%",
+      "l": "fragrance concentration Mainrōse says it uses in its body products"
+     },
+     "cos": [
+      {
+       "n": "Mainrōse",
+       "u": "https://mainrose.in/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Mainrōse makes body mists and bath-and-body products where the scent is the product, priced between mass personal care and luxury perfume. It sells online through its own site. Founders Gia Bansal and Samraj Bhatia announced a ₹15 crore seed round led by Unilever Ventures, their first institutional money, for new products, hiring and new sales channels. We mentioned the round on 23 December without an entry because we couldn’t confirm its website then; we can now, and Entrackr dates its report to 24 December.",
+      "Why a corporate venture arm: Unilever Ventures’ Indian portfolio includes Plum, WishCare and Secret Alchemist, and Hindustan Unilever bought 90.5% of Minimalist at a ₹2,955 crore valuation in 2025. A small stake in a brand that might later be worth buying is cheap research for a large company (our reading)."
+     ],
+     "sources": [
+      {
+       "t": "Entrackr (round, 24 December)",
+       "u": "https://entrackr.com/snippets/unilever-ventures-leads-rs-15-cr-seed-round-in-mainr%C5%8Dse-12943774"
+      },
+      {
+       "t": "Entrepreneur India (founders, use of funds, Unilever portfolio)",
+       "u": "https://india.entrepreneur.com/business-news/mainrose-raises-inr-15-crore-unilever-ventures-seed-funding"
+      },
+      {
+       "t": "Local Samosa (fragrance-first positioning, website)",
+       "u": "https://www.localsamosa.com/news/mainrose-12939437"
+      },
+      {
+       "t": "Entrackr (HUL buys 90.5% of Minimalist)",
+       "u": "https://entrackr.com/news/hul-acquires-905-stake-in-minimalist-at-rs-2955-cr-valuation-8644087"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "markets",
+   "name": "Markets desk",
+   "blurb": "The week ahead on Dalal Street: what is coming, and why it matters.",
+   "session": "The week ahead",
+   "headline": "Three IPOs worth ₹1,015 crore open on Monday, and about 58% of the money goes to selling shareholders, not the companies",
+   "dek": "Transline Technologies, Oswal Cables and Shriram Food Industry take bids from 28 to 30 December. Monthly derivatives expire on Tuesday 29 December, and Sagar Defence lists on Wednesday. Figures below are last week’s, to Thursday 24 December.",
+   "strip": [
+    {
+     "n": "Nifty 50 (week to 24 Dec)",
+     "v": "25,280.40",
+     "c": -1.74
+    },
+    {
+     "n": "Sensex (week to 24 Dec)",
+     "v": "82,179.20",
+     "c": -1.76
+    },
+    {
+     "n": "Nifty Midcap 100 (week)",
+     "v": "",
+     "c": -2.2
+    },
+    {
+     "n": "Nifty Smallcap 100 (week)",
+     "v": "",
+     "c": -1.3
+    },
+    {
+     "n": "Foreign investors (cash, week)",
+     "v": "−₹13,805 cr",
+     "flow": -1
+    },
+    {
+     "n": "Indian institutions (cash, week)",
+     "v": "+₹13,358 cr",
+     "flow": 1
+    },
+    {
+     "n": "Bank Nifty (week)",
+     "v": "62,977.10",
+     "c": -1.46
+    },
+    {
+     "n": "USD/INR (24 Dec close)",
+     "v": "93.01"
+    }
+   ],
+   "sectors": [
+    {
+     "n": "Pharma",
+     "c": 0.8
+    },
+    {
+     "n": "Healthcare",
+     "c": 0.3
+    },
+    {
+     "n": "Bank",
+     "c": -1.46
+    },
+    {
+     "n": "IT",
+     "c": -3.4
+    }
+   ],
+   "sectorNote": "There is no new session until Monday 28 December, so the strip and sectors repeat last week’s figures, as reported in Saturday’s week in review. Pharma and Healthcare are from Upstox’s weekly wrap (sign uncertain, see Saturday’s note); IT and Bank are our arithmetic from daily closes. Flows are sums of NSE provisional data. The rupee close is PTI’s.",
+   "stories": [
+    {
+     "id": "mkt-ipo-week",
+     "title": "Three IPOs worth ₹1,015 crore open on Monday, and ₹594 crore of it goes to selling shareholders",
+     "dek": "Transline Technologies is entirely a sale by its promoters. Oswal Cables and Shriram Food raise new money, but the week’s biggest issue gives its company nothing.",
+     "stat": {
+      "v": "58%",
+      "l": "share of next week’s ₹1,015 crore of IPOs that goes to sellers, not the companies (our sum)"
+     },
+     "cos": [],
+     "body": [
+      "Three main-board IPOs take bids from Monday 28 to Wednesday 30 December, with allotment on 31 December and listing on Monday 4 January. Zee Business puts the three together at ₹1,015 crore. Adding up each one’s offer for sale, the part where existing shareholders sell their own shares, gives about ₹594 crore, or 58% of the total (our sum). The companies themselves get about ₹421 crore.",
+      "Transline Technologies, ₹429 crore at ₹252–265 a share, is all sale. It sells video surveillance, biometric systems, IT infrastructure and related services. Revenue rose about 32% to ₹488 crore in FY26 and profit 45% to ₹70 crore, but operating cash flow was negative for the year, and in April–June 2026 it lost ₹2.27 crore on ₹46.9 crore of revenue. Promoters hold 67.41% before the issue. Twelve anchor investors, including Samsung entities, took ₹128.72 crore of shares on 25 December.",
+      "Oswal Cables, ₹435 crore at ₹100–106, is mostly new money: ₹300 crore fresh, of which ₹178.74 crore goes to a second plant in Jaipur, and ₹135 crore of sale. Shriram Food Industry, about ₹150 crore at ₹52–57, raises about ₹121 crore fresh, mainly to repay bank loans, while two promoter entities sell about ₹30 crore.",
+      "Why it matters: an offer for sale gives a company no cash, so the questions to ask are why the owners are selling now and at what multiple. In Transline’s case, promoters are selling after a profitable year but a loss-making first quarter (our reading). Oswal’s numbers get their own story below."
+     ],
+     "sources": [
+      {
+       "t": "Zee Business (three issues worth ₹1,015 crore)",
+       "u": "https://www.zeebiz.com/markets/ipo/news-upcoming-ipos-next-week-dec-28-3-mainboard-issues-worth-rs-1015-crore-to-open-check-price-band-lot-size-407695"
+      },
+      {
+       "t": "Univest (Transline ₹429 crore offer for sale, dates, listing 4 January)",
+       "u": "https://univest.in/blogs/transline-technologies-ipo-price-band-rs-252-265-rs-429-crore-offer-for-sale-lot-size-and-dates"
+      },
+      {
+       "t": "India TV (Transline business mix and FY26 results)",
+       "u": "https://www.indiatvnews.com/business/markets/technologies-ipo-shifts-focus-on-security-and-surveillance-check-price-band-and-other-details-2026-12-23-1062647"
+      },
+      {
+       "t": "Goodreturns (Transline cash flow and June quarter)",
+       "u": "https://www.goodreturns.in/news/transline-technologies-ipo-opens-december-28-profit-up-cash-flow-turns-positive-should-you-subscribe-1556419.html"
+      },
+      {
+       "t": "Kotak Neo (Transline anchor book)",
+       "u": "https://www.kotakneo.com/news/ipos/transline-technologies-ipo-sees-samsung-entities-among-12-anchor-investors-as-company-raises-128-72-crore/"
+      },
+      {
+       "t": "Multibagg (Oswal Cables fresh issue and use of proceeds)",
+       "u": "https://www.multibagg.ai/market-pulse/articles/ipo/oswal-cables-ipo-300-crore-fresh-issue"
+      },
+      {
+       "t": "The Tribune (Shriram Food Industry issue)",
+       "u": "https://www.tribuneindia.com/news/business/shriram-food-industry-limited-ipo-opens-on-monday-december-28-2026"
+      },
+      {
+       "t": "“₹594 crore”, “58%” and “₹421 crore” are our sums from each issue’s fresh and sale components"
+      }
+     ]
+    },
+    {
+     "id": "mkt-oswal-half-year",
+     "title": "Oswal Cables sold more cable in six months than in the whole of FY26, and its borrowings almost tripled in 18 months",
+     "dek": "April–September 2026 revenue was ₹646.84 crore, against about ₹615–626 crore for all of FY26. Profit for the half was ₹44.23 crore, against ₹28.93 crore for the full year.",
+     "stat": {
+      "v": "₹646.84 crore",
+      "l": "Oswal Cables’ revenue in April–September 2026, more than its full-year FY26"
+     },
+     "cos": [],
+     "body": [
+      "Oswal Cables, a Jaipur cable maker, comes to market with a sharp break in its numbers. Its FY25 revenue was ₹630.42 crore and FY26 about the same, ₹614.77 crore or ₹626.47 crore depending on which prospectus summary you read; both put FY26 profit at ₹28.93 crore. Then, in the six months to September 2026, revenue was ₹646.84 crore and profit ₹44.23 crore.",
+      "The balance sheet moved with it. Borrowings rose from ₹118.43 crore to ₹233.32 crore during FY26 and to ₹314.13 crore by September 2026. Part of the ₹300 crore fresh issue repays debt, and ₹178.74 crore builds a second Jaipur plant.",
+      "Why it matters: an IPO priced on the latest half-year looks cheap, and one priced on FY26 looks expensive, so the ₹100–106 price band rests on the strong half being repeatable. The summaries we read don’t explain the jump; the prospectus’s discussion of results is the place to check whether it came from volumes, copper prices passed through to customers, or one-off orders (our reading). The grey market, an unofficial indicator, quoted a premium of about ₹5.5 on 26 December."
+     ],
+     "sources": [
+      {
+       "t": "Multibagg (Oswal Cables RHP analysis: revenue, profit, borrowings)",
+       "u": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-oswal-cables-ipo-rhp"
+      },
+      {
+       "t": "Paytm Money (Oswal Cables financials and key details)",
+       "u": "https://www.paytmmoney.com/blog/oswal-cables-ipo/"
+      },
+      {
+       "t": "Univest (price band, grey-market premium)",
+       "u": "https://univest.in/blogs/oswal-cables-initial-public-offering-price-band-rs-100-106-dates-lot-size-valuation-pre-listing-deals-risks-december-24-2026"
+      },
+      {
+       "t": "“Almost tripled” is our arithmetic: ₹314.13 crore against ₹118.43 crore"
+      }
+     ]
+    }
+   ],
+   "tidbits": [
+    {
+     "t": "Nifty and Bank Nifty monthly December contracts expire on Tuesday 29 December; the Sensex weekly contract expires on Thursday 31 December.",
+     "s": {
+      "t": "Myalgomate (F&O expiry calendar)",
+      "u": "https://myalgomate.com/tools/fno-expiry-calendar"
+     }
+    },
+    {
+     "t": "MoSPI’s release calendar lists the index of industrial production for Monday 28 December and the index of services production for 29 December.",
+     "s": {
+      "t": "MoSPI advance release calendar 2026–27",
+      "u": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf"
+     }
+    },
+    {
+     "t": "The rupee closed at 93.01 to the dollar on Thursday 24 December, down 22 paise, its longest losing run since May, according to traders quoted by PTI.",
+     "s": {
+      "t": "The Week (PTI)",
+      "u": "https://www.theweek.in/wire-updates/business/2026/12/24/rupee-falls-22-paise-to-close-at-93-01-against-us-dollar.html"
+     }
+    },
+    {
+     "t": "The RBI has published its December Financial Stability Report between 28 and 31 December in each of the last three years; no date for this year’s has been announced.",
+     "s": {
+      "t": "RBI (Financial Stability Reports)",
+      "u": "https://www.rbi.org.in/Scripts/FsReports.aspx"
+     }
+    },
+    {
+     "t": "Coming up: Sagar Defence lists on Wednesday 30 December, after its IPO closed 1.74 times subscribed; Transline, Oswal Cables and Shriram Food list on Monday 4 January.",
+     "s": {
+      "t": "Dhan (expiry and listing calendar)",
+      "u": "https://dhan.co/blog/news/upcoming-f-and-o-expiry-dec-26/"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "t": "BTIN (24 December closes)",
+     "u": "https://www.btin.co.in/sensex-nifty-market-close-december-24-2026-christmas-125003"
+    },
+    {
+     "t": "Upstox (weekly wrap)",
+     "u": "https://upstox.com/news/market-news/stocks/weekly-wrap-sensex-and-nifty-50-fell-1-7-pharma-and-healthcare-stocks-buck-the-larger-trend/article-205624/"
+    },
+    {
+     "t": "NationPress (weekly FII and DII flows)",
+     "u": "https://www.nationpress.com/business/fiis-pull-indian-rupee13800-crore-diis-absorb-97percent"
+    }
+   ]
+  },
+  {
+   "key": "explained",
+   "name": "Explained",
+   "blurb": "The week’s business news, and the hidden reason behind it.",
+   "items": [
+    {
+     "id": "bank-cyber-incidents",
+     "title": "Six Indian banks disclosed cyber incidents in five weeks, and the only rupee figure, ₹92.5 crore, came from the police, not a bank",
+     "dek": "From City Union Bank on 18 November to CSB Bank on 24 December, the filings we could find said the incidents were not material. Bank of Maharashtra’s loss surfaced through a police case.",
+     "stat": {
+      "v": "₹92.54 crore",
+      "l": "allegedly taken from three Bank of Maharashtra corporate accounts on 14–17 December, the only loss figure made public"
+     },
+     "cos": [
+      {
+       "n": "CSB Bank",
+       "u": "https://www.screener.in/company/CSBBANK/",
+       "k": "screener"
+      },
+      {
+       "n": "Bank of Maharashtra",
+       "u": "https://www.screener.in/company/MAHABANK/",
+       "k": "screener"
+      },
+      {
+       "n": "Bank of India",
+       "u": "https://www.screener.in/company/BANKINDIA/",
+       "k": "screener"
+      },
+      {
+       "n": "Kotak Mahindra Bank",
+       "u": "https://www.screener.in/company/KOTAKBANK/",
+       "k": "screener"
+      },
+      {
+       "n": "Punjab & Sind Bank",
+       "u": "https://www.screener.in/company/PSB/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "The run so far: City Union Bank filed on 18 November after an unauthorised NEFT transfer and shut its NEFT and RTGS gateways. Kotak Mahindra Bank pulled net banking and UPI on 13 December over suspicious activity in its cloud systems. Bank of Maharashtra filed on 19 December. Punjab & Sind Bank reported an attempted intrusion on 22 December with no loss found. Bank of India paused fund transfers and new payees on its app and net banking from 24 December, its third report in six days. CSB Bank told the exchanges on 24 December that it had found unauthorised transactions in some customer accounts.",
+      "What’s missing is money. Every filing we could find said the incident was unlikely to have a material effect. The one number in public, ₹92.54 crore siphoned from three corporate accounts at Bank of Maharashtra between 14 and 17 December, came from a police investigation in Pune reported by Hindustan Times, not from the bank. CSB has not said how many customers were hit or how much they lost.",
+      "The hidden reason is how disclosure works. Listed companies report material events under Regulation 30 of SEBI’s listing rules, and the company decides what is material. Separately, since 2023 they have had to list cyber incidents in a quarterly governance report under Regulation 27. So a bank must say an incident happened, but not what it cost, and a loss is judged against the size of the whole bank (our reading). ₹92.5 crore is large for the customers involved but small next to a public-sector bank’s balance sheet.",
+      "No investigator has said the six are connected. For depositors the practical change is smaller: several banks briefly switched off transfers and new payees, which is the step that stops money leaving once a login is stolen (our reading)."
+     ],
+     "sources": [
+      {
+       "t": "Cybersecurity News (CSB Bank filing, 24 December)",
+       "u": "https://cybersecuritynews.com/csb-bank-cyber-incident/"
+      },
+      {
+       "t": "The Terminal (City Union, Kotak, Bank of Maharashtra, CSB filing dates)",
+       "u": "https://theterminal.space/security/india-banks-cyber-incidents-kotak-city-union-maharashtra-csb"
+      },
+      {
+       "t": "Kotak Neo (Punjab & Sind Bank, fourth case this month)",
+       "u": "https://www.kotakneo.com/news/sectors/banking-stocks-on-december-23-punjab-sind-bank-reports-attempted-cybersecurity-incident-fourth-such-case-among-indian-banks-this-month/"
+      },
+      {
+       "t": "The Tech Bag (Bank of India pause, third report in six days)",
+       "u": "https://www.thetechbag.com/blog/bank-of-india-online-transfers-stopped-cyber-attempt"
+      },
+      {
+       "t": "Sunday Guardian (₹92.54 crore at Bank of Maharashtra, police case)",
+       "u": "https://sundayguardianlive.com/india/bank-cyberattack-alert-bank-of-india-suspends-digital-services-csb-bank-reports-unauthorised-transactions-9254-crore-fraud-and-suspicious-logins-what-is-happening-inside-indias-banking-system-340722/"
+      },
+      {
+       "t": "NSE circular, 29 September 2023 (cyber incidents in the governance report)",
+       "u": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/NSE_Circular_29092023_0.pdf"
+      },
+      {
+       "t": "Sansa Legal (materiality test for cyber incidents under Regulation 30)",
+       "u": "https://www.sansalegal.com/post/how-to-decide-whether-a-cyber-incident-must-be-disclosed-under-regulation-30-of-the-lodr"
+      }
+     ]
+    },
+    {
+     "id": "flipkart-minutes-1300",
+     "title": "Flipkart Minutes now has about 1,300 dark stores, more than Instamart or Zepto last reported, and it never has to publish what they lose",
+     "dek": "Flipkart’s interim CEO told staff that Minutes passed 1,300 micro-warehouses in more than 150 cities, with orders up four times in a year. Instamart reported 1,240 stores in September; Zepto’s last official count was 1,139 in March.",
+     "stat": {
+      "v": "1,300+",
+      "l": "Flipkart Minutes dark stores, against Instamart’s 1,240 (September) and Blinkit’s 2,751 (September)"
+     },
+     "cos": [
+      {
+       "n": "Flipkart",
+       "u": "https://www.flipkart.com/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "In a year-end email around 25 December, Flipkart’s interim chief executive Balaji Thiagarajan told employees that Flipkart Minutes, its quick-commerce service, had more than 1,300 micro-fulfilment centres, or dark stores, across 150-plus cities, and that orders had grown fourfold year on year. Walmart, which owns Flipkart, has named Rohit Bhagat chief executive from late February 2027.",
+      "For scale: Swiggy’s Instamart had 1,240 stores in 133 cities on 30 September, according to its shareholder letter. Zepto’s last official count was 1,139 at the end of March, in the draft prospectus for an IPO it has since paused. Blinkit had 2,751 in September. On these counts Minutes has gone from a late entrant to the second-largest network (our reading, since Zepto has not published a newer figure).",
+      "The hidden reason it could move this fast is ownership. Instamart’s losses are published every quarter and move Swiggy’s share price; Blinkit’s sit inside Eternal’s results. Flipkart is private, so Minutes reports no store-level losses and answers only to Walmart (our reading). One detail links it to today’s case study: Dunzo founder Kabeer Biswas left Dunzo to join Flipkart’s Minutes business shortly before Dunzo’s app went dark in January 2025.",
+      "What to watch: in the same week, Instamart raised its handling fee 25% to ₹13.68 and Zepto kept its ₹13 charge, according to the Economic Times. Rivals raising fees while Minutes adds stores is the pattern to watch in 2027 (our reading)."
+     ],
+     "sources": [
+      {
+       "t": "Business Standard (Thiagarajan’s note: 1,300 centres, 150 cities, orders up four times)",
+       "u": "https://www.business-standard.com/companies/news/flipkart-minutes-quick-commerce-growth-1300-fulfilment-centres-ai-strategy-2027-126122500319_1.html"
+      },
+      {
+       "t": "Daijiworld (same figures)",
+       "u": "https://daijiworld.com/news/newsDisplay?newsID=1339932"
+      },
+      {
+       "t": "Lemondots (Instamart 1,240 from Swiggy’s Q2 FY27 letter; Zepto 1,139 from its draft prospectus)",
+       "u": "https://www.lemondots.ai/blog/dark-store-network-india"
+      },
+      {
+       "t": "Dark Store Index (Blinkit 2,751 at 30 September)",
+       "u": "https://darkstoreindex.com/blinkit-dark-stores-explained"
+      },
+      {
+       "t": "iTechGuides (Biswas joined Flipkart Minutes before Dunzo went offline)",
+       "u": "https://www.itechguides.com/dunzo-shuts-down-what-happened-to-the-google-and-reliance-backed-startup/"
+      },
+      {
+       "t": "Wellstrack, citing ET (Instamart and Zepto handling fees)",
+       "u": "https://wellstrack.com/news/article/186721/flipkart-minutes-orders-surge-4x-crosses-1-300-dark-stores-interim-ceo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "case-study",
+   "name": "Business case study",
+   "blurb": "One company each issue: how it won, or where it went wrong.",
+   "items": [
+    {
+     "id": "dunzo",
+     "title": "Reliance paid $200 million for a quarter of Dunzo in 2022 and wrote all of it off three years later",
+     "dek": "Google’s first direct startup bet in India built 19-minute grocery delivery, lost ₹1,801 crore in FY23 on ₹227 crore of revenue, and ended in insolvency after a vendor and a phone company it owed money to took it to court.",
+     "stat": {
+      "v": "₹1,645 crore",
+      "l": "what Reliance Retail wrote off on its Dunzo stake in its FY25 annual report"
+     },
+     "cos": [],
+     "body": [
+      "Dunzo began in Bengaluru as a WhatsApp group run by Kabeer Biswas that would fetch anything for a fee: keys left at home, medicines, a charger. That “anything” service won it Google as an investor, Google’s first direct startup investment in India, and a habit among city users years before anyone said “quick commerce”.",
+      "The bet that changed it came in August 2021. Dunzo Daily promised groceries in 19 minutes from its own dark stores, and the company planned about 130 of them. In January 2022 Reliance Retail led a $240 million round, putting in $200 million for a 25.8% stake at a valuation reported at about $775 million. In April 2022 Biswas called quick commerce in India “a game of optimisation”.",
+      "The arithmetic went the other way. In FY23 Dunzo had ₹226.6 crore of operating revenue and a net loss of ₹1,801 crore, and its auditor Deloitte flagged doubts about whether it could continue. Delivery costs had grown from ₹29.4 crore in FY21 to ₹134 crore in FY22 and ₹367 crore in FY23. One analysis puts its average order near ₹400, half the ₹800 it estimates a dark store needed to break even. Blinkit had Zomato’s balance sheet, Instamart had Swiggy’s, and Zepto raised round after round; Dunzo had one strategic investor that had no reason to fund losses in a business it could build itself (our reading).",
+      "The decline was slow, then complete. Dunzo laid off more than 200 people in January 2023, shrank to Bengaluru and Pune by late 2023, delayed salaries and fell behind on vendor dues. It never filed audited FY24 accounts. Its app and website went offline in January 2025, around the time Biswas left to join Flipkart’s Minutes business.",
+      "Then came the courts. Creditors including Velvin Packaging and Exotel, the business-phone company that appeared in Saturday’s Who raised, petitioned the National Company Law Tribunal, and the Bengaluru bench admitted Dunzo into insolvency on 6 August 2025. The same month Reliance’s annual report showed the stake written off: about ₹1,645 crore, the whole investment.",
+      "We think Dunzo’s mistake was not being early or being in Bengaluru. It switched from a service people paid a premium for to a price war that needed the deepest pockets, and it took its biggest cheque from a company that was also its most capable future rival. A strategic investor’s money comes with the investor’s priorities, and when the bleeding started Reliance’s priority was its own grocery business, not Dunzo’s."
+     ],
+     "sources": [
+      {
+       "t": "Outlook Business (Reliance’s $200 million for 25.8%, write-off)",
+       "u": "https://www.outlookbusiness.com/corporate/dunzos-downfall-explained-what-led-reliance-to-write-off-entire-200-million-stake-in-start-up"
+      },
+      {
+       "t": "Inc42 (How Dunzo lost its edge: FY23 figures, no audited FY24 accounts)",
+       "u": "https://inc42.com/features/dunzo-kabeer-biswas-downfall-reliance/"
+      },
+      {
+       "t": "Inc42 (The Dunzo Breakdown: Dunzo Daily, Biswas quote)",
+       "u": "https://inc42.com/features/the-dunzo-breakdown/"
+      },
+      {
+       "t": "Inc42 (first reported admission into insolvency)",
+       "u": "https://inc42.com/buzz/exclusive-reliance-backed-dunzo-admitted-into-insolvency/"
+      },
+      {
+       "t": "CEOVine (delivery costs FY21–FY23, layoffs, shrinking to two cities)",
+       "u": "https://www.ceovine.com/why-dunzo-failed"
+      },
+      {
+       "t": "The Runway (average order versus break-even analysis)",
+       "u": "https://www.therunway.ventures/p/dunzo"
+      },
+      {
+       "t": "Wikipedia (Google’s first direct India investment, timeline)",
+       "u": "https://en.wikipedia.org/wiki/Dunzo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "teardown",
+   "name": "Business model teardown",
+   "blurb": "One company a day, taken apart: who pays whom, what one unit earns, and what could break it.",
+   "item": {
+    "id": "indigo",
+    "company": "IndiGo (InterGlobe Aviation)",
+    "ticker": "NSE: INDIGO",
+    "cos": [
+     {
+      "n": "InterGlobe Aviation (IndiGo)",
+      "u": "https://www.screener.in/company/INDIGO/",
+      "k": "screener"
+     }
+    ],
+    "title": "IndiGo carries two of every three Indian flyers and raised fares 34% last quarter, and still lost 46 paise on every seat it flew a kilometre",
+    "dek": "India’s near-monopoly airline earns in rupees and pays in dollars. With the rupee at 93 and fuel up, it lost ₹2,394 crore in FY26 and ₹1,879 crore more in July–September.",
+    "stat": {
+     "v": "₹0.46",
+     "l": "lost per seat flown one kilometre in July–September 2026: cost ₹6.22, revenue ₹5.76 (our sum)"
+    },
+    "facts": [
+     {
+      "l": "Revenue",
+      "v": "₹84,962 cr",
+      "n": "FY26, up 5%"
+     },
+     {
+      "l": "Net result",
+      "v": "−₹2,394 cr",
+      "n": "FY26, against a ₹7,258 crore profit in FY25"
+     },
+     {
+      "l": "Domestic market share",
+      "v": "66.2%",
+      "n": "October 2026 (DGCA); 63% for FY26"
+     },
+     {
+      "l": "Fleet",
+      "v": "442",
+      "n": "aircraft at 30 September 2026, with about 901 on order"
+     },
+     {
+      "l": "Yield",
+      "v": "₹6.30 /km",
+      "n": "per passenger-km, July–September, up 34.3%"
+     },
+     {
+      "l": "Cost vs revenue per seat-km",
+      "v": "₹6.22 vs ₹5.76",
+      "n": "CASK and RASK, July–September"
+     }
+    ],
+    "money": {
+     "title": "Follow ₹100 IndiGo spent to fly one seat one kilometre (July–September 2026)",
+     "rows": [
+      {
+       "l": "Fuel and currency losses",
+       "v": 44.53
+      },
+      {
+       "l": "Everything else: leases, staff, maintenance, airport charges, depreciation, interest",
+       "v": 55.47
+      },
+      {
+       "l": "What tickets and other income brought back",
+       "v": 92.6
+      }
+     ],
+     "note": "Our sums from IndiGo’s July–September figures: cost per available seat-kilometre (CASK) of ₹6.22, of which ₹3.45 excluding fuel and foreign exchange, and revenue per seat-kilometre (RASK) of ₹5.76. Fuel and currency = (6.22 − 3.45) ÷ 6.22; revenue = 5.76 ÷ 6.22. The gap, about ₹7.40 of every ₹100, is the quarter’s loss before tax."
+    },
+    "parts": [
+     {
+      "h": "The short version",
+      "body": [
+       "IndiGo sells seats on Airbus A320-family jets, mostly on domestic routes, and makes money when the fare per seat-kilometre beats the cost of flying it. Passengers pay IndiGo directly or through travel apps; IndiGo pays oil companies for fuel, lessors for aircraft, airports for landing and parking, and its own crew and engineers.",
+       "It is now the default Indian airline: 63% of domestic passengers in FY26 and 66.2% in October 2026, against Air India group’s 24.5%. Its market value is about ₹2.05 lakh crore."
+      ]
+     },
+     {
+      "h": "Where it came from",
+      "body": [
+       "Rahul Bhatia and Rakesh Gangwal founded IndiGo in 2006 with one bet: a single aircraft type, flown hard and on time, at the lowest cost in the market. One type means one set of pilots, spares and training. The second part of the bet was financial: buy jets in huge orders at a discount, sell them to leasing companies at a profit, and lease them back. That sale-and-leaseback kept the balance sheet light and turned each new delivery into cash."
+      ]
+     },
+     {
+      "h": "How the money moves",
+      "body": [
+       "In July–September 2026, total income was ₹24,312 crore, up 24%. Average fares, measured as yield per passenger-kilometre, rose 34.3% to ₹6.30 because capacity fell about 1% and passengers 4.7% to 2.75 crore while demand for the remaining seats held up.",
+       "Costs rose faster. Fuel cost per seat-kilometre rose about 69%. And because aircraft leases, maintenance and much of its fuel are priced in dollars while nearly all revenue is in rupees, every fall in the rupee raises costs and revalues lease liabilities. Lease liabilities were about ₹55,159 crore at 30 September 2026. The rupee’s roughly 10% fall drove most of FY26’s swing from profit to loss; excluding currency effects, July–September was a ₹724 crore loss rather than ₹1,879 crore."
+      ]
+     },
+     {
+      "h": "One seat, one kilometre",
+      "body": [
+       "The airline unit is the available seat-kilometre: one seat flown one kilometre, filled or not. In July–September each one earned ₹5.76 and cost ₹6.22, a loss of ₹0.46 (our sum). Strip out fuel and currency and the cost was ₹3.45, up 14.6%, which is the part management controls.",
+       "Before fuel and currency, the business is still healthy: one analysis of FY26 put the operating margin near 16% once forex, one-off items and finance costs are removed. The problem is that fuel and the rupee are about 45% of the cost of every seat-kilometre (our sum), and neither is in IndiGo’s hands."
+      ]
+     },
+     {
+      "h": "The flywheel",
+      "body": [
+       "Scale buys cheaper aircraft, cheaper aircraft allow lower fares, lower fares fill planes, and full planes justify the next big order. IndiGo has about 901 aircraft on order. Its share of airport slots at congested airports such as Delhi and Mumbai is what a new rival cannot buy quickly, and its on-time record is what corporate travel desks book on (our reading).",
+       "It is now trying to remove the weak link in the old model. The chief financial officer said in August 2025 that IndiGo wants 30–40% of its fleet on finance leases, closer to ownership, by 2030, from about 17%. Mint reported in June 2026 that more than a fifth of the fleet is now owned or finance-leased. Owning more jets means less dollar rent to revalue each quarter."
+      ]
+     },
+     {
+      "h": "What could break it",
+      "body": [
+       "The rupee and oil, first. IndiGo has guided passenger revenue per seat-kilometre up more than 25% for the year, so it is passing costs to flyers, but fares that high invite regulatory and political scrutiny, especially for an airline with two-thirds of the market (our reading).",
+       "Operations, second. In December 2025 it cancelled 4,290 flights in nine days after new pilot rest rules (flight duty time limits) left it short of crew, and FY26 carried ₹1,796 crore of exceptional costs, about two-thirds for new labour codes and a third for that disruption. It has also ended its damp-leased widebody flights, citing fuel and the rupee, which hands long-haul back to Air India. Concentration cuts both ways: when IndiGo stumbles, the whole country’s air travel stumbles."
+      ]
+     }
+    ],
+    "verdict": "IndiGo is a far better airline than its last five quarters suggest: it has won the domestic market, it can raise fares, and its costs excluding fuel and the rupee are under control. But its model was built for a stable rupee, and a decade of sale-and-leaseback left it with dollar rent on most of its fleet. We think the next two years are about the balance sheet, not the network: owning more aircraft so a weak rupee stops turning into a quarterly loss. Until then, the stock is a bet on the currency as much as on the airline.",
+    "watch": [
+     "Cost per seat-km excluding fuel and forex (₹3.45 in July–September): does it stay below fare growth?",
+     "Whether the promised 25%-plus rise in passenger revenue per seat-km shows up in October–December",
+     "The share of the fleet owned or on finance leases, against the 30–40% target for 2030",
+     "The rupee against 93 to the dollar, and jet fuel prices"
+    ],
+    "sources": [
+     {
+      "t": "Screener (FY26 revenue, net result, borrowings, market value)",
+      "u": "https://www.screener.in/company/INDIGO/consolidated/"
+     },
+     {
+      "t": "Upstox (July–September results, guidance)",
+      "u": "https://upstox.com/news/market-news/stocks/indi-go-shares-surge-4-as-q2-loss-narrows-prask-expected-to-grow-over-25-in-fy-27-what-analysts-said/article-202698/"
+     },
+     {
+      "t": "Investing.com (RASK, yield, CASK, fuel CASK, ex-forex loss)",
+      "u": "https://za.investing.com/news/stock-market-news/indigo-q2-fy27-slides-yield-surge-offsets-fuel-cost-pressure-93CH-4535653"
+     },
+     {
+      "t": "Aviation Jeta (₹1,879 crore loss, passengers)",
+      "u": "https://aviationjeta.com/indigo-q2-fy27-results-loss-fuel-costs/"
+     },
+     {
+      "t": "Business Standard (Q4 FY26 loss on forex and fuel)",
+      "u": "https://www.business-standard.com/amp/industry/aviation/indigo-swings-to-2-536-9-crore-loss-due-to-forex-loss-high-atf-prices-126052901502_1.html"
+     },
+     {
+      "t": "Engine Cowl (FY26: 10% rupee fall, exceptional items, underlying margin)",
+      "u": "https://www.enginecowl.com/indigo-fy26/"
+     },
+     {
+      "t": "Zerodha Daily Brief (December 2025 cancellations)",
+      "u": "https://thedailybrief.zerodha.com/p/it-results-ai-impact-indigo-loss-fuel-costs-weak-rupee"
+     },
+     {
+      "t": "Trade Brains (lease liabilities at 30 September 2026)",
+      "u": "https://tradebrains.in/indian-markets/indigos-4820-crore-forex-loss-why-is-the-airline-rethinking-its-aircraft-leasing-strategy-12918802"
+     },
+     {
+      "t": "Business Standard (finance-lease target of 30–40% by 2030)",
+      "u": "https://www.business-standard.com/industry/aviation/indigo-targets-40-pc-fleet-on-finance-lease-by-2030-125082001489_1.html"
+     },
+     {
+      "t": "Mint via PressReader (more than a fifth owned or finance-leased)",
+      "u": "https://www.pressreader.com/india/mint-ahmedabad/20260603/281835765373367"
+     },
+     {
+      "t": "Business Today (end of widebody operations)",
+      "u": "https://www.businesstoday.in/latest/corporate/story/bt-explainer-air-india-back-with-its-long-haul-monopoly-as-indigo-ends-widebody-operations-546662-2026-08-01"
+     },
+     {
+      "t": "CNBC-TV18 (October 2026 market share, DGCA)",
+      "u": "https://x.com/CNBCTV18Live/status/2127392638924099777"
+     },
+     {
+      "t": "Indian Aviation News (FY26 market share, DGCA)",
+      "u": "https://www.indianaviationnews.net/home/2026/11/indigo-leads-indian-domestic-and-international-markets-air-india-remains-second.html"
+     },
+     {
+      "t": "FlyingFuel (fleet of 442, order book)",
+      "u": "https://flyingfuel.com/indigo-fleet/"
+     },
+     {
+      "t": "Wikipedia (founding, single-type strategy)",
+      "u": "https://en.wikipedia.org/wiki/IndiGo"
+     },
+     {
+      "t": "“₹0.46 per seat-km”, “about 45% of cost” and the ₹100 split are our sums from CASK and RASK"
+     }
+    ]
+   }
+  },
+  {
+   "key": "hidden-giant",
+   "name": "Hidden giant",
+   "blurb": "A company you’ve probably never heard of that makes serious money.",
+   "items": [
+    {
+     "id": "fine-organic",
+     "title": "Fine Organic makes the additive that stops plastic film sticking to itself, earned ₹417 crore last year, and paid ₹4 crore in interest",
+     "dek": "A 1970 Mumbai partnership that began by replacing imported emulsifiers for ice-cream makers is now described as the world’s largest maker of slip additives, with about 58% of sales abroad.",
+     "stat": {
+      "v": "₹417 crore",
+      "l": "net profit in FY26 on ₹2,366 crore of revenue, with ₹4 crore of interest"
+     },
+     "cos": [
+      {
+       "n": "Fine Organic Industries",
+       "u": "https://www.screener.in/company/FINEORG/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "Every chip packet, milk pouch and shopping bag starts as plastic film that wants to cling to itself and to the machine. A pinch of “slip additive”, a waxy chemical made from vegetable oils, lets it run through packing lines at speed. Fine Organic Industries makes these oleochemical additives for plastics, plus emulsifiers and shelf-life agents for bread, biscuits and ice cream, and it is described as the world’s largest slip-additive maker.",
+      "It started small. Ramesh Shah, a Mumbai chemical trader, and Prakash Kamat, a chemist from the Institute of Chemical Technology, founded it as a partnership in 1970 to replace imported emulsifiers for the city’s ice-cream makers and bakeries. It now sells in about 80 countries to roughly 890 direct customers.",
+      "The money: FY26 revenue was ₹2,366 crore and net profit ₹417 crore, with an operating margin of 20% and interest of just ₹4 crore, according to Screener. Revenue for the last twelve months is ₹2,604 crore and profit ₹482 crore. It is not a straight line: revenue jumped to ₹3,023 crore in FY23 and fell 30% the next year, because it passes vegetable-oil prices through to customers (our reading). Exports were about 58% of revenue in April–September 2026. The market values it at about ₹22,300 crore, 46 times earnings.",
+      "Why it is hard to copy: an additive is a tiny share of the cost of a film or a biscuit, but a bad batch can ruin a whole production run, so customers qualify a supplier slowly and rarely switch to save a few rupees (our reading). Food-grade approvals in each export market add to that. Fine has used its cash to build abroad: a US plant, a Dubai subsidiary, a Thai joint venture and an 80% stake in Malaysia’s Oleofine Organics. The risk is the flip side of the moat: growth depends on a few large packaging and food customers, and the FY24 fall shows how quickly prices can come off."
+     ],
+     "sources": [
+      {
+       "t": "Screener (FY15–FY26 revenue, profit, margins, interest, market value)",
+       "u": "https://www.screener.in/company/FINEORG/consolidated/"
+      },
+      {
+       "t": "Whalesbook (FY26 revenue ₹2,365.8 crore, profit ₹417.1 crore, Malaysia deal)",
+       "u": "https://www.whalesbook.com/corporate-news/English/chemicals/Fine-Organic-FY26-Revenue-Climbs-43percent-to-indian-rupee23658-Cr-Amid-Global-Expansion/6a0dcb6781d22035d81dd5ee"
+      },
+      {
+       "t": "Marcellus Little Champs (founders, 1970 start replacing imported emulsifiers)",
+       "u": "https://marcellus-us.com/newsletter/little-champs/little-champs-spotlighting-fine-organic-industries-limited/"
+      },
+      {
+       "t": "Univest (world’s largest slip-additive maker, export share, customers)",
+       "u": "https://univest.in/blogs/fine-organics-rises-16-in-3-weeks-is-this-oleochemical-additives-specialist-indias-best-hidden-global-champion"
+      },
+      {
+       "t": "Multibagg (H1 FY27 results)",
+       "u": "https://www.multibagg.ai/market-pulse/articles/fine-organic-h1-fy27-ebitda-ppt-cmw2hczo100bj2mtkddq1qsq6"
+      },
+      {
+       "t": "Fine Organics (company profile)",
+       "u": "https://www.fineorganics.com/about-us/about-us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vc-desk",
+   "name": "VC desk",
+   "blurb": "What investors are saying and doing, summed up, with links to the original.",
+   "items": [
+    {
+     "id": "vc-ipo-paydays-2026",
+     "title": "KKR took home the most from 2026’s startup IPOs, ₹2,520 crore, but sold its InCred shares for less than it paid",
+     "dek": "Inc42’s tally of investor exits through this year’s IPOs: KKR first, Accel the busiest seller with ₹860.6 crore from five companies, A91 third with ₹767 crore and a 14-times return on Atomberg.",
+     "stat": {
+      "v": "0.81x",
+      "l": "KKR’s return on the InCred shares it sold in the IPO, at ₹130 against an average cost of ₹159.98"
+     },
+     "cos": [
+      {
+       "n": "KKR",
+       "u": "https://www.kkr.com/",
+       "k": "site"
+      },
+      {
+       "n": "Accel",
+       "u": "https://www.accel.com/",
+       "k": "site"
+      },
+      {
+       "n": "A91 Partners",
+       "u": "https://www.a91partners.com/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Inc42 published its count of the biggest investor paydays from Indian startup IPOs in 2026 on 22 December. These are gross proceeds from shares sold in the offers for sale, not whole positions. KKR leads with about ₹2,520 crore from the LEAP India and InCred IPOs. Accel was the most frequent seller, taking ₹860.6 crore from Amagi, RentoMojo, Travelstack, Zetwerk and Moneyview, with 19.5 times its money on Zetwerk and 8.63 times on RentoMojo. A91 Partners took ₹767 crore from Atomberg and SEDEMAC. TPG made about ₹705 crore across Fibe, Fractal and Shadowfax.",
+      "The biggest payday was not the best return. KKR sold about 4 crore InCred shares at ₹130 against an average cost of ₹159.98, about 0.81 times its money, so roughly ₹520 crore of its total came from a sale below cost and about ₹2,000 crore from LEAP India (our arithmetic). A91’s Atomberg sale was the opposite: about ₹442 crore at ₹127 a share against a ₹9.07 average cost, 14 times its money, and it still holds about 7.4 crore shares worth ₹935 crore at the IPO price.",
+      "Why it matters: private-equity firms like KKR buy later and bigger, so they can top a cash table while earning modest multiples; early venture funds like Accel and A91 sell smaller amounts at far higher multiples (our reading). And the money goes back to work. In the same week A91 paid ₹250 crore for a quarter of Bergner, the cookware brand in today’s Who raised."
+     ],
+     "sources": [
+      {
+       "t": "Inc42 (KKR, Accel, A91: the biggest startup IPO paydays of 2026)",
+       "u": "https://inc42.com/features/kkr-accel-a91-inside-the-biggest-startup-ipo-paydays-of-2026/"
+      },
+      {
+       "t": "Chip Dispatch (KKR ₹2,520 crore, Accel and A91 details)",
+       "u": "https://chipdispatch.com/articles/kkr-leads-indian-startup-ipo-cash-outs-with-2-520-cr"
+      },
+      {
+       "t": "The Terminal (KKR sells InCred shares at 0.81 times cost)",
+       "u": "https://theterminal.space/startups/incred-ipo-kkr-0-81x-offer-for-sale-rs-130"
+      },
+      {
+       "t": "Lapaas Voice (KKR’s InCred sale about ₹520 crore)",
+       "u": "https://lapaasvoice.com/incred-ipo-kkrs-%E2%82%B9520-crore-share-sale-may-result-in-loss-early-investors-eye-4-72x"
+      },
+      {
+       "t": "Inc42 (A91’s ₹442 crore and 14 times on Atomberg)",
+       "u": "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%E2%82%B9442-cr/"
+      },
+      {
+       "t": "“About ₹2,000 crore from LEAP India” is our arithmetic: ₹2,520 crore minus about ₹520 crore"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "not-in-india-yet",
+   "name": "Not in India yet",
+   "blurb": "A business that is big abroad but doesn’t exist in India yet.",
+   "items": [
+    {
+     "id": "chick-fil-a",
+     "title": "A single Chick-fil-A restaurant in America sells about 27 times as much as a KFC in India, and it stays shut on Sundays",
+     "dek": "The US chicken-sandwich chain did $23.9 billion of sales in 2025 and is only now opening in its first Asian market, Singapore. Its model needs volumes no Indian fast-food outlet comes close to.",
+     "stat": {
+      "v": "$9.2 million",
+      "l": "average annual sales of a stand-alone US Chick-fil-A, about ₹86 crore at ₹93 to the dollar (our sum)"
+     },
+     "cos": [
+      {
+       "n": "Chick-fil-A",
+       "u": "https://www.chick-fil-a.com/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Chick-fil-A sold $23.9 billion across its US restaurants in 2025, up 5.2%, according to Technomic data reported by Restaurant Business. It sells a narrow menu built around a fried chicken sandwich, nuggets and waffle fries. It has been family-owned since S. Truett Cathy opened his first diner in Georgia in 1946, and it closes every restaurant on Sundays.",
+      "The economics are unlike any Indian fast-food chain. Its franchise disclosure document puts the average stand-alone restaurant at about $9.2 million of sales a year, roughly ₹86 crore at the rupee’s 24 December close of 93 (our sum). Devyani International’s KFC stores in India averaged ₹88,000 a day in July–September 2026, about ₹3.2 crore a year (our sum), so one American Chick-fil-A sells about 27 KFC India stores’ worth (our sum).",
+      "The ownership model is unusual too. An operator pays a franchise fee reported at $10,000, while the company pays for building the restaurant, which can run from about $585,500 to more than $3.3 million, and keeps the property. Chick-fil-A then takes a large share of sales; one analysis of its disclosure document says the company keeps about 43% of system economics. That only works where each restaurant does huge volumes (our reading).",
+      "Why it isn’t here: abroad, Chick-fil-A moves slowly and picks rich, English-speaking markets. In 2023 it said it would spend $1 billion to be in five international markets by 2030; it entered Britain and committed $75 million over ten years to Asia starting with Singapore, which opened in December 2025. Earlier exits from South Africa in the 1990s and a London site closed after protests in 2019 made it cautious. In India the chicken price point is set by KFC’s ₹99 meals and McDonald’s, and a company that funds every store itself would be paying Indian rents for Indian ticket sizes (our reading).",
+      "Would it work here? The real lesson for Indian chains is the drive-through and the narrow menu, which let Chick-fil-A serve more cars an hour than rivals with bigger menus (our reading). The risk for any copier is that the brand rests on service culture and US volumes, neither of which travels in a franchise manual."
+     ],
+     "sources": [
+      {
+       "t": "Under30CEO (history: 1946 diner, family ownership, Sunday closing)",
+       "u": "https://www.under30ceo.com/the-history-of-chick-fil-a/"
+      },
+      {
+       "t": "Restaurant Business (2025 US sales, average unit volumes from the disclosure document)",
+       "u": "https://www.restaurantbusinessonline.com/financing/chick-fil-unit-volumes-hit-ceiling"
+      },
+      {
+       "t": "Business Model Analyst (operator fee, build-out costs, company’s share of system)",
+       "u": "https://businessmodelanalyst.com/chick-fil-as-business-model-2/"
+      },
+      {
+       "t": "Fortune (2023: $1 billion, five international markets by 2030)",
+       "u": "https://fortune.com/2023/03/13/chick-fil-a-expansion-asia-europe/"
+      },
+      {
+       "t": "Nation’s Restaurant News (Asia from Singapore)",
+       "u": "https://nrn.com/top-500-restaurants/chick-fil-a-will-plant-its-flag-in-asia-next-year"
+      },
+      {
+       "t": "Deseret News (South Africa and London history)",
+       "u": "https://www.deseret.com/2023/3/13/23637414/where-to-find-chick-fil-a-abroad"
+      },
+      {
+       "t": "GuruFocus (Devyani KFC India daily sales, Q2 FY27)",
+       "u": "https://www.gurufocus.com/news/9162918/devyani-international-ltd-bom543330-q2-2027-earnings-call-highlights-revenue-climbs-104-as-kfc-shines-and-pizza-hut-struggles"
+      },
+      {
+       "t": "Multibagg (KFC’s ₹99 meals)",
+       "u": "https://www.multibagg.ai/market-pulse/articles/devyani-international-limited-kfc-value-concall-cmw3kn0gy009wjk2rcqrsotou"
+      },
+      {
+       "t": "The Week, PTI (rupee at 93.01)",
+       "u": "https://www.theweek.in/wire-updates/business/2026/12/24/rupee-falls-22-paise-to-close-at-93-01-against-us-dollar.html"
+      },
+      {
+       "t": "“₹86 crore”, “₹3.2 crore” and “27 times” are our sums"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "opportunities",
+   "name": "Opportunities",
+   "blurb": "Business ideas hiding in this week’s news.",
+   "items": [
+    {
+     "id": "opp-rcm-self-invoice",
+     "title": "From 1 January, lakhs of companies must register every foreign software bill with the GST system, and the bills arrive on a card statement, not in the accounts",
+     "dek": "Self-invoices for imported services now need an e-invoice number. A tool that pulls Google, Meta and AWS bills from the inbox and card feed and files them is a feature for a spend-management company, and maybe a business.",
+     "stat": {
+      "v": "1 January 2027",
+      "l": "e-invoicing becomes mandatory for reverse-charge self-invoices, including imported services"
+     },
+     "cos": [],
+     "body": [
+      "The trigger. CBIC Notification 04/2026, dated 26 October, extends GST e-invoicing to self-invoices that buyers raise under reverse charge, the rule that makes the Indian buyer pay the tax when the seller is abroad or unregistered. From 1 January 2027, a company covered by e-invoicing must get an invoice reference number (IRN) from the government’s portal for each of these. GSTN opened the facility for voluntary use from 15 December, so companies are testing it this week. Without an IRN, the self-invoice isn’t valid and the related input tax credit is at risk.",
+      "The pain and the payer. Every company with turnover above ₹5 crore in any year since 2017-18 is in scope; one estimate puts that at more than 4 lakh businesses. Almost all of them pay foreign suppliers for services: Google and Meta ads, AWS, Zoom, Slack, design tools. Those bills arrive by email in dollars and are paid on a corporate card, often by marketing or engineering, not finance. The payer is the finance controller or the outside chartered accountant firm who has to turn each one into a self-invoice with an IRN within the deadline.",
+      "Why they won’t simply do it themselves, and why existing tools fall short. Accounting software and GST tools such as Tally and ClearTax can generate the e-invoice, but someone first has to find each foreign bill, convert it at the right exchange rate and key it in. The gap is collection, not filing (our reading). A product would connect to the company’s inbox and card feeds, spot foreign service bills, build the self-invoice, fetch the IRN and post the entry.",
+      "Rough economics. If a mid-size company has 30–50 foreign service bills a month and a junior accountant spends 10 minutes on each, that is 5–8 hours a month (our arithmetic). Priced at ₹2,000–5,000 a month per company, 2,000 customers would bring in ₹5–12 crore a year (our sum). The cheapest way to reach them is through chartered accountant firms, which each handle dozens of such clients.",
+      "The strongest objection: this is a feature, not a company. Spend-management and corporate-card firms already see every card transaction and can add it in a quarter, and the big GST tools will add inbox import. We think that objection mostly holds; the idea works best as a product for a card or spend-management company, or as a fast wedge for a CA-focused automation startup that can sign firms before the incumbents ship."
+     ],
+     "sources": [
+      {
+       "t": "TaxGuru (e-invoicing for reverse-charge self-invoices and imported services from 1 January 2027)",
+       "u": "https://taxguru.in/goods-and-service-tax/invoice-reverse-charge-invoices-import-services-1-january-2027.html"
+      },
+      {
+       "t": "ITRnGST (Notification 04/2026, 26 October 2026)",
+       "u": "https://itrngst.com/guides/gst/rcm-e-invoicing-notification-04-2026-january-2027-guide/"
+      },
+      {
+       "t": "Taxscan (GSTN advisory: RCMDOM and RCMIMP codes, voluntary window from 15 December)",
+       "u": "https://www.taxscan.in/gst/gstn-issues-new-advisory-on-implementation-of-e-invoicing-for-rcmdom-and-rcmimp"
+      },
+      {
+       "t": "ProGST (invalid self-invoice and credit risk without an IRN)",
+       "u": "https://progst.in/blog/e-invoice-rcm-import-of-services-jan-2027"
+      },
+      {
+       "t": "Clearly Comply (estimate of 4 lakh-plus businesses at the ₹5 crore threshold)",
+       "u": "https://clearlycomply.org/blog/gst-e-invoicing-india-guide/index.html"
+      },
+      {
+       "t": "Tally Solutions (e-invoicing for reverse-charge purchases)",
+       "u": "https://tallysolutions.com/gst/e-invoicing-to-cover-reverse-charge-purchases-from-unregistered-suppliers/"
+      },
+      {
+       "t": "Hours, prices and revenue are our arithmetic and assumptions, not reported figures"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "shut-down",
+   "name": "Shut down",
+   "blurb": "Startups that closed, and why.",
+   "items": [
+    {
+     "id": "shoffr-founder-account",
+     "title": "Shoffr’s founder says a failed Hyderabad launch cost it the deposit on a whole batch of cars, months before lenders came",
+     "dek": "Co-founder Vikas Bardia confirmed on 24 December that the electric cab service closed Delhi on 1 December and Bengaluru on 6 December. 115 of its own riders had invested in it in 2024.",
+     "stat": {
+      "v": "115",
+      "l": "Shoffr customers who invested in its $1.1 million round in March 2024"
+     },
+     "cos": [],
+     "body": [
+      "What’s new since our 24 December story, written before the company had spoken: co-founder and chief executive Vikas Bardia confirmed on X that Shoffr, which ran premium electric cabs for airport transfers, shut Delhi on 1 December and Bengaluru on 6 December. He blamed a long working-capital shortfall and the failure to raise fresh equity, and said the shutdown was not about unit economics or the business model.",
+      "His account starts in June 2026, when Shoffr launched Hyderabad as its third city. Demand was thin despite deep discounts from June to September, and Shoffr returned the entire batch of cars it had brought in for the city and forfeited the security deposit. It began looking for new equity in July and was willing to accept less than the roughly ₹100 crore valuation of March 2024, when 115 of its customers put in $1.1 million. In August co-founder Pranath Sisodiya took the company to the National Company Law Tribunal, and a September order froze the shareholding, which Bardia says stalled fundraising.",
+      "Our reading: the third city is where asset-heavy cab companies break. Every car in a new city is a lease payment from day one, so a slow launch burns the cushion that the two working cities needed. Bardia and co-founder Kislay Verma say they are looking for money or a buyer to revive the business; the customer-investors who backed it in 2024 now hold shares in a company with no cars on the road."
+     ],
+     "sources": [
+      {
+       "t": "Business Today (Bardia’s post, closure dates, causes)",
+       "u": "https://www.businesstoday.in/latest/corporate/story/ev-cab-startup-shoffr-shuts-down-operations-in-delhi-bengaluru-amid-cash-crunch-funding-woes-575559-2026-12-24"
+      },
+      {
+       "t": "WION Drive (Hyderabad expansion, forfeited deposit, NCLT timeline)",
+       "u": "https://www.wiondrive.com/news/shoffr-shutdown-funding-crisis-nclt-dispute-37573/"
+      },
+      {
+       "t": "People Matters (fundraising from July, valuation, revival plans)",
+       "u": "https://www.peoplematters.in/news/business/shoffr-shuts-cab-operations-in-delhi-bengaluru-founder-cites-cash-crunch-shareholder-dispute-54150"
+      },
+      {
+       "t": "Cartoq (co-founder confirms shutdown)",
+       "u": "https://www.cartoq.com/car-news/shoffr-electric-taxi-service-shuts-down/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "just-launched",
+   "name": "Just launched",
+   "blurb": "New products and apps that just came out.",
+   "items": [
+    {
+     "id": "vivo-v80-fe",
+     "title": "Vivo’s V80 FE puts a 7,000mAh battery in a compact phone at ₹52,999, on sale since 23 December",
+     "dek": "The “FE” in the name usually signals a cheaper version. At ₹52,999–59,999 it sits well above where Vivo’s V-series used to start.",
+     "stat": {
+      "v": "₹52,999",
+      "l": "starting price for 8GB RAM and 128GB storage"
+     },
+     "cos": [
+      {
+       "n": "Vivo India",
+       "u": "https://www.vivo.com/in/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "What it is: an Android phone with a 6.59-inch 120Hz OLED screen, a MediaTek Dimensity 7400 Turbo chip, ZEISS-branded 50-megapixel cameras and a 7,000mAh battery with 90W charging. Vivo launched it on 17 December and opened sales on 23 December.",
+      "Price and availability: ₹52,999 for 8GB/128GB and ₹59,999 for 8GB/256GB, through Vivo’s website, Flipkart, Amazon and retail stores. The interesting part is the price point: a “fan edition” phone at more than ₹50,000 shows how far up the mid-range has moved, while Lava sells a 5G phone for ₹13,999, as we reported on Saturday (our reading)."
+     ],
+     "sources": [
+      {
+       "t": "Vivo India newsroom (launch, availability from 23 December)",
+       "u": "https://vivonewsroom.in/press-release/vivo-launches-v80-fe-bringing-zeiss-cinematic-portraits2-wider-perspectives-and-powerful-performance-to-a-premium-compact-smartphone/"
+      },
+      {
+       "t": "Beebom (specifications, price, sale date)",
+       "u": "https://gadgets.beebom.com/news/vivo-v80-fe-launched-in-india-key-specs-price-sale-date"
+      },
+      {
+       "t": "91mobiles (chip, battery, display)",
+       "u": "https://www.91mobiles.com/hub/vivo-v80-fe-launched-india-price-specifications/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fun-corner",
+   "name": "Fun corner",
+   "blurb": "Two games. Guess the company from five clues, then see how much of today’s paper stuck.",
+   "guess": {
+    "answer": "Infosys",
+    "aliases": [
+     "infosys",
+     "infosys ltd",
+     "infosys limited",
+     "infosys technologies"
+    ],
+    "clues": [
+     "It was started in 1981 with ₹10,000 that one founder borrowed from his wife.",
+     "In March 1999 it became the first Indian-registered company to list on Nasdaq.",
+     "Its Mysuru campus runs one of the largest corporate training centres in the world.",
+     "It is headquartered in Electronics City, Bengaluru.",
+     "Its founders include N. R. Narayana Murthy and Nandan Nilekani."
+    ],
+    "reveal": "Infosys, founded by seven engineers in Pune in 1981 and later moved to Bengaluru. Sudha Murty’s ₹10,000 loan is part of company lore, and its 1999 Nasdaq listing made it the poster child of Indian IT."
+   },
+   "quiz": [
+    {
+     "q": "Which of the six banks that disclosed cyber incidents put a rupee figure in the public domain through a police case?",
+     "o": [
+      "CSB Bank",
+      "Kotak Mahindra Bank",
+      "Bank of Maharashtra",
+      "Punjab & Sind Bank"
+     ],
+     "a": 2,
+     "why": "₹92.54 crore allegedly taken from three Bank of Maharashtra corporate accounts surfaced through a Pune police investigation, not a filing.",
+     "ref": "bank-cyber-incidents"
+    },
+    {
+     "q": "In July–September 2026, what did IndiGo earn and spend per seat flown one kilometre?",
+     "o": [
+      "Earned ₹5.76, spent ₹6.22",
+      "Earned ₹6.30, spent ₹5.76",
+      "Earned ₹6.22, spent ₹3.45",
+      "Earned ₹3.45, spent ₹5.76"
+     ],
+     "a": 0,
+     "why": "RASK was ₹5.76 and CASK ₹6.22, a loss of about 46 paise per seat-kilometre.",
+     "ref": "indigo"
+    },
+    {
+     "q": "What return did KKR make on the InCred shares it sold in the IPO?",
+     "o": [
+      "14 times",
+      "4.7 times",
+      "1.5 times",
+      "0.81 times"
+     ],
+     "a": 3,
+     "why": "It sold at ₹130 against an average cost of ₹159.98, below what it paid, even as it topped the year’s payday table.",
+     "ref": "vc-ipo-paydays-2026"
+    },
+    {
+     "q": "Which of next week’s three IPOs is entirely an offer for sale, so the company gets none of the money?",
+     "o": [
+      "Oswal Cables",
+      "Transline Technologies",
+      "Shriram Food Industry",
+      "Sagar Defence"
+     ],
+     "a": 1,
+     "why": "Transline’s ₹429 crore issue is all sale by promoters and an existing shareholder.",
+     "ref": "mkt-ipo-week"
+    },
+    {
+     "q": "Which company, one of Dunzo’s creditors, helped push it into insolvency?",
+     "o": [
+      "Exotel",
+      "Zepto",
+      "Reliance Retail",
+      "Google"
+     ],
+     "a": 0,
+     "why": "Velvin Packaging and Exotel petitioned the NCLT, which admitted Dunzo into insolvency on 6 August 2025.",
+     "ref": "dunzo"
+    }
+   ]
+  }
+ ]
+}

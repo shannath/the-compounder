@@ -1,7 +1,7 @@
 {
  "lastEdition": {
-  "no": 11,
-  "date": "2026-12-26"
+  "no": 12,
+  "date": "2026-12-27"
  },
  "lastMarketSession": "2026-12-24",
  "teardownDone": [
@@ -48,10 +48,13 @@
   {
    "company": "Lenskart",
    "date": "2026-12-26"
+  },
+  {
+   "company": "IndiGo (InterGlobe Aviation)",
+   "date": "2026-12-27"
   }
  ],
  "teardownQueue": [
-  "IndiGo (InterGlobe Aviation)",
   "Trent (Westside and Zudio)",
   "Paytm (One97 Communications)",
   "Groww",
@@ -126,6 +129,10 @@
   {
    "answer": "Marico",
    "date": "2026-12-26"
+  },
+  {
+   "answer": "Infosys",
+   "date": "2026-12-27"
   }
  ],
  "recent": [
@@ -575,10 +582,46 @@
     "Jahn. by Janhvi Kapoor and Purplle, ₹499–1,299",
     "Lava Bold N4 5G ₹13,999"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "ids": [
+    "zouk-135-crore",
+    "bergner-cap-table",
+    "mainrose-seed",
+    "mkt-ipo-week",
+    "mkt-oswal-half-year",
+    "bank-cyber-incidents",
+    "flipkart-minutes-1300",
+    "dunzo",
+    "indigo",
+    "fine-organic",
+    "vc-ipo-paydays-2026",
+    "chick-fil-a",
+    "opp-rcm-self-invoice",
+    "shoffr-founder-account",
+    "vivo-v80-fe"
+   ],
+   "topics": [
+    "Zouk ₹135 cr Series C full round, ₹60 cr from existing investors, 30 to 100 stores",
+    "Bergner cap table from filings: ₹1,013 cr valuation, A91 24.68%, BSD HK 36.59%",
+    "Mainrōse ₹15 cr seed Unilever Ventures (entry now with website)",
+    "Week ahead 28 Dec: Transline, Oswal Cables, Shriram Food IPOs ₹1,015 cr, 58% offer for sale",
+    "Oswal Cables H1 FY27 revenue above full FY26, borrowings ₹314 cr",
+    "Six banks cyber incidents 18 Nov–24 Dec, Bank of Maharashtra ₹92.54 cr police figure",
+    "Flipkart Minutes 1,300 dark stores, orders 4x",
+    "Case study: Dunzo's fall",
+    "IndiGo teardown",
+    "Hidden giant: Fine Organic Industries",
+    "Inc42 2026 IPO paydays: KKR ₹2,520 cr (InCred 0.81x), Accel ₹860.6 cr, A91 ₹767 cr",
+    "Not in India yet: Chick-fil-A (skipped Rollins: Orkin India franchise; Lemonade: loss-making; Carvana: Cars24/Spinny model exists; Trader Joe's: no reliable figures; Hims & Hers: model exists via Traya/Man Matters)",
+    "Opportunity: RCM self-invoice IRN capture for foreign SaaS bills (1 Jan 2027 e-invoicing)",
+    "Shoffr founder account: Hyderabad launch, forfeited deposit, 115 customer-investors",
+    "Vivo V80 FE ₹52,999"
+   ]
   }
  ],
  "caseStudyQueue": [
-  "Dunzo's fall",
   "Paytm Payments Bank and the RBI",
   "Hero and Honda's split",
   "Bisleri's near-sale to Tata",
@@ -592,7 +635,6 @@
   "Paper Boat and the packaged-drinks shelf"
  ],
  "hiddenGiantQueue": [
-  "Fine Organic Industries",
   "Carborundum Universal",
   "Alkyl Amines Chemicals",
   "Suprajit Engineering (control cables)",
@@ -611,7 +653,6 @@
   "Carvana (used cars online)",
   "Trader Joe's (private-label grocer)",
   "Hims & Hers (telehealth brands)",
-  "Chick-fil-A (chicken chain)",
   "Aldi (hard-discount grocer)",
   "Opendoor (instant home buying)",
   "Rocket Mortgage",
