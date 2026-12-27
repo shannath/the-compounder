@@ -1,0 +1,1166 @@
+{
+ "no": 13,
+ "date": "2026-12-28",
+ "dateLabel": "Monday 28 December 2026",
+ "lead": "cred-newtap",
+ "alsoIn": [
+  "trent",
+  "mkt-iip-base",
+  "olectra-bmtc",
+  "paytm-payments-bank",
+  "aldi",
+  "hdfc-amc-private-credit"
+ ],
+ "sections": [
+  {
+   "key": "who-raised",
+   "name": "Who raised",
+   "blurb": "Startups that just raised money, and what they actually do.",
+   "items": [
+    {
+     "id": "tradomate",
+     "amount": "$2.5 million",
+     "title": "Tradomate got a stockbroking licence on 30 November and $2.5 million four weeks later: an analytics app with 35,000 monthly users now wants to place their trades",
+     "dek": "The Bengaluru trading-tools startup raised a seed round led by Roots Ventures to build broking, after its subsidiary won SEBI registration. Total funding is now just over $3 million.",
+     "stat": {
+      "v": "80,000",
+      "l": "registered users of Tradomate’s analytics platform, 35,000 of them active monthly (company figures)"
+     },
+     "cos": [
+      {
+       "n": "Tradomate",
+       "u": "https://tradomate.one/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Tradomate sells tools that let traders screen stocks, backtest strategies (test a trading rule against past prices) and review their own trades, including strategies written in Python. On 26 December it said it had raised $2.5 million, about ₹23.9 crore, in a seed round led by Roots Ventures, with existing backer Antler and angels including WhiteOak Capital’s Aashish Sommaiyaa. Entrackr first reported the round.",
+      "The real news is the licence. Its subsidiary, Tradomate Broking, received SEBI stockbroker registration effective 30 November 2026, so the company can now execute trades instead of only analysing them. The money goes into broking infrastructure and engineering, and it plans to launch an AI trading terminal called Lojic, for cash and futures-and-options trading, in April–June 2027.",
+      "Why it matters: analytics apps earn subscriptions, brokers earn on every order. Tradomate says it has 80,000 registered users and 35,000 monthly active users. If even a slice of them move their trading account, revenue per user changes category (our reading). The catch is that India’s large brokers already bundle charts, screeners and strategy tools for free, so Tradomate has to win accounts from them, not just add features (our reading)."
+     ],
+     "extra": {
+      "title": "Who puts in what",
+      "items": [
+       "Roots Ventures: lead investor (amount not disclosed)",
+       "Antler: existing investor, also in",
+       "Angels: Aashish Sommaiyaa (WhiteOak Capital), Akshaye Widhani (Yash Raj Films), Susmit Patodia, Nikhil Shettar, Jasmine Sarupria"
+      ],
+      "note": "Founded in 2023 by Ritvik Dashora, Satyam Upadhyay and Yashu Gupta."
+     },
+     "sources": [
+      {
+       "t": "Entrackr via Dailyhunt (first reported the round)",
+       "u": "https://m.dailyhunt.in/news/india/english/entrackr+english-epaper-entrackr/roots+ventures+leads+25+mn+seed+round+in+fintech+startup+tradomate-newsid-n737817543"
+      },
+      {
+       "t": "Indian Startup News (broker licence, round)",
+       "u": "https://indianstartupnews.com/funding/bengalurus-fintech-startup-tradomate-raises-25-million-after-winning-sebi-broker-licence-12950953"
+      },
+      {
+       "t": "Bharat Digital (licence date, users, Lojic plan, angels)",
+       "u": "https://bharat.digital/originals/tradomate-2-5-million-seed-roots-ventures-sebi-stockbroker-licence-bengaluru-dec-2026/"
+      },
+      {
+       "t": "Tradomate (what the product does)",
+       "u": "https://tradomate.one/features"
+      }
+     ]
+    },
+    {
+     "id": "meine-electric",
+     "amount": "₹25 crore",
+     "title": "Meine Electric reported ₹15.5 lakh of revenue in FY25 and has now won ₹25 crore of government research money for batteries that run on rusting iron",
+     "dek": "The Chennai startup is one of 23 projects in the second cohort of the ₹1 lakh crore RDI scheme. The award is about 160 times its last reported annual revenue (our sum).",
+     "stat": {
+      "v": "₹25 cr",
+      "l": "RDI scheme award, against FY25 revenue of ₹15.5 lakh (Inc42 data)"
+     },
+     "cos": [
+      {
+       "n": "Meine Electric",
+       "u": "https://meineelectric.com/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Meine Electric builds iron-air batteries: cells that store energy by letting iron rust and then reversing the reaction. They are slow and heavy, which makes them useless in a car and potentially cheap for storing solar power overnight. The company says its version charges in about six hours and discharges over 18, and it is a technology partner in a pilot at NTPC’s Simhadri plant. Coverage dated 25 December says it secured ₹25 crore under the government’s Research, Development and Innovation (RDI) scheme.",
+      "The Technology Development Board committed ₹1,214.33 crore to the 23 projects in this cohort, against a combined project cost of ₹5,699.68 crore. So the scheme pays roughly a fifth of what these projects cost, and the companies must find the other four-fifths (our sum). Reports describe the money as “support” and do not say whether Meine’s share is a loan, a grant or equity.",
+      "What’s new against Saturday’s coverage of the same cohort: this is the smallest company we have seen in it. Inc42’s data show Meine had FY25 revenue of ₹15.5 lakh and a net loss of ₹52.7 lakh, and earlier money of about $750,000 from Antler, Rebalance and others. A ₹25 crore cheque is a bet on a lab result, not on sales (our reading)."
+     ],
+     "sources": [
+      {
+       "t": "eMobility+ (₹25 crore award, 25 December)",
+       "u": "https://emobilityplus.com/2026/12/25/meine-electric-secures-inr-25-crore-under-government-rdi-scheme-to-advance-indigenous-iron-air-battery-technology/"
+      },
+      {
+       "t": "CIOL (cohort size and project cost)",
+       "u": "https://www.ciol.com/startups/meine-electric-bags-25-crore-under-rdi-scheme-for-iron-air-batteries-12948754"
+      },
+      {
+       "t": "Inc42 company data (FY25 revenue and loss)",
+       "u": "https://inc42.com/company/meine-electric/financials/"
+      },
+      {
+       "t": "pv magazine India (NTPC Simhadri pilot)",
+       "u": "https://pv-magazine-india.com/2026/08/17/meine-electrics-iron-air-battery-enters-utility-scale-pilot-at-ntpc-simhadri"
+      },
+      {
+       "t": "Preqin (company website)",
+       "u": "https://www.preqin.com/data/profile/asset/meine-electric-automotives-pvt--ltd/786654"
+      },
+      {
+       "t": "“About 160 times” and “a fifth” are our sums"
+      }
+     ]
+    },
+    {
+     "id": "yu-foods",
+     "amount": "$7 million",
+     "title": "Yu Foods raised ₹65 crore after revenue more than doubled to ₹35.1 crore, and now says it will reach ₹180 crore in FY27",
+     "dek": "Catch-up: Inc42 reported the round on 21 December. The Asian Paints promoter group and Ashish Kacholia put in more, alongside lead investor Capitar Ventures.",
+     "stat": {
+      "v": "5×",
+      "l": "the FY27 revenue target compared with FY25 revenue (our sum)"
+     },
+     "cos": [
+      {
+       "n": "Yu Foods (Yu Foodlabs)",
+       "u": "https://www.yufoodlabs.com/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Yu Foods, a Gurugram maker of shelf-stable instant meals (noodles, pasta, halwa and dessert bowls with no preservatives, it says), raised about $7 million, roughly ₹65 crore, according to Inc42, which cited people aware of the deal. Existing backer Capitar Ventures led; the Asian Paints promoter group and investor Ashish Kacholia added more. The company declined to comment. It falls outside our usual three-day window, so we label it a catch-up.",
+      "The numbers behind it: operating revenue rose to ₹35.1 crore in FY25 from ₹15.7 crore. The target reported after the raise is ₹180 crore in FY27, about five times FY25 (our sum). The new money is nearly twice its FY25 revenue (our sum), so this is a round priced on the plan, not the past (our reading)."
+     ],
+     "extra": {
+      "title": "Who puts in what",
+      "items": [
+       "Capitar Ventures: lead (existing investor)",
+       "Asian Paints promoter group: follow-on",
+       "Ashish Kacholia: follow-on"
+      ],
+      "note": "Amounts per investor were not disclosed."
+     },
+     "sources": [
+      {
+       "t": "Inc42 (first reported the round, 21 December)",
+       "u": "https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/"
+      },
+      {
+       "t": "Inc42 (FY25 revenue)",
+       "u": "https://inc42.com/?p=541827"
+      },
+      {
+       "t": "Lapaas Voice (₹180 crore FY27 target)",
+       "u": "https://lapaasvoice.com/yu-foods-targets-%E2%82%B9180-crore-revenue-after-raising-7-million/"
+      },
+      {
+       "t": "Village.ai company profile (website yufoodlabs.com, products)",
+       "u": "https://village.ai/company/yufoodlabs"
+      },
+      {
+       "t": "“5×” and “nearly twice” are our sums"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "markets",
+   "name": "Markets desk",
+   "blurb": "The week ahead on Dalal Street: what is coming, and why it matters.",
+   "session": "The week ahead",
+   "headline": "October’s 13.2% jump in factory output came off a month that had shrunk; today’s November figure is measured against a month that grew 6.7%",
+   "dek": "Industrial production for November is due on Monday 28 December, monthly derivatives expire on Tuesday, and the US Fed’s minutes land just after midnight on Thursday, India time. Figures below are last week’s, to Thursday 24 December.",
+   "strip": [
+    {
+     "n": "Nifty 50 (week to 24 Dec)",
+     "v": "25,280.40",
+     "c": -1.74
+    },
+    {
+     "n": "Sensex (week to 24 Dec)",
+     "v": "82,179.20",
+     "c": -1.76
+    },
+    {
+     "n": "Nifty Midcap 100 (week)",
+     "v": "",
+     "c": -2.2
+    },
+    {
+     "n": "Nifty Smallcap 100 (week)",
+     "v": "",
+     "c": -1.3
+    },
+    {
+     "n": "Foreign investors (cash, week)",
+     "v": "−₹13,805 cr",
+     "flow": -1
+    },
+    {
+     "n": "Indian institutions (cash, week)",
+     "v": "+₹13,358 cr",
+     "flow": 1
+    },
+    {
+     "n": "Bank Nifty (week)",
+     "v": "62,977.10",
+     "c": -1.46
+    },
+    {
+     "n": "USD/INR (24 Dec close)",
+     "v": "93.01"
+    }
+   ],
+   "sectors": [
+    {
+     "n": "Pharma",
+     "c": 0.8
+    },
+    {
+     "n": "Healthcare",
+     "c": 0.3
+    },
+    {
+     "n": "Bank",
+     "c": -1.46
+    },
+    {
+     "n": "IT",
+     "c": -3.4
+    }
+   ],
+   "sectorNote": "There has been no session since Thursday 24 December (Friday was the Christmas holiday), so the strip and sectors repeat last week’s figures from Saturday’s week in review. Pharma and Healthcare are from Upstox’s weekly wrap; IT and Bank are our arithmetic from daily closes. Flows are sums of NSE provisional data. The rupee close is PTI’s.",
+   "stories": [
+    {
+     "id": "mkt-iip-base",
+     "title": "October’s 13.2% factory growth came off a month that shrank 0.9%; November’s figure, due today, faces a month that grew 6.7%",
+     "dek": "Economists already warned that October’s jump was partly “optical”. The base flips this month, so a slower number on Monday would not by itself mean factories slowed.",
+     "stat": {
+      "v": "−0.9% → +6.7%",
+      "l": "growth in the base month: October 2025, then November 2025"
+     },
+     "cos": [],
+     "body": [
+      "The index of industrial production (IIP) measures how much India’s factories, mines and power plants produced compared with the same month a year earlier. October 2026’s quick estimate showed growth of 13.2%, with manufacturing up 14.3% and electricity up 21%, and all 23 manufacturing groups growing. MoSPI’s calendar lists November’s figure for Monday 28 December.",
+      "The catch is the comparison month. Under the new 2022-23 base series, October 2025 had contracted 0.9%, because Diwali fell in October that year and factories ran fewer days. A small base makes any growth look big. November 2025 was the opposite: output grew 6.7%, a 25-month high at the time, as factories restocked after the festival. One economist quoted by Forbes India suggested averaging October and November for a clearer read.",
+      "Why an investor should care: capital goods output rose 22.5% in October, the kind of number that gets quoted in brokerage notes on engineering and defence stocks. If November comes in at, say, low single digits, the headline will read as a slowdown even if the two-month average is healthy (our reading). April–October growth was 7.6%, which is the steadier number to anchor on."
+     ],
+     "sources": [
+      {
+       "t": "PIB (October 2026 IIP quick estimates)",
+       "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343772&reg=48&lang=2"
+      },
+      {
+       "t": "The Policy Edge (October 2025 contraction of 0.9%, base effect)",
+       "u": "https://www.policyedge.in/p/indias-industrial-output-grows-132-in-october-2026-as-all-manufacturing-groups-expand"
+      },
+      {
+       "t": "Business Standard (November 2025 IIP growth of 6.7%)",
+       "u": "https://www.business-standard.com/economy/news/industrial-production-grows-6-7-in-november-highest-in-two-years-125122900610_1.html"
+      },
+      {
+       "t": "Business Today (October 2026 figures)",
+       "u": "https://www.businesstoday.in/india/story/indias-factory-output-grows-13-2-in-october-2026-as-manufacturing-rises-14-3-yoy-570344-2026-11-30"
+      },
+      {
+       "t": "Upstox (November IIP due 28 December)",
+       "u": "https://upstox.com/news/market-news/trading/week-ahead-nifty-50-monthly-expiry-auto-sales-us-fed-minutes-and-fi-is-activity-among-key-market-triggers-to-watch/article-205643/"
+      }
+     ]
+    },
+    {
+     "id": "mkt-fed-minutes",
+     "title": "The Fed raised rates 12–0 this month and its members now see rates at 4.6% by end-2027; Wednesday’s minutes show how many wanted more",
+     "dek": "The minutes of the 8–9 December meeting come out at 2 pm in Washington on 30 December, which is 12.30 am on Thursday 31 December in India. Foreign investors have already sold ₹4,664 crore of Indian shares this month.",
+     "stat": {
+      "v": "4.6%",
+      "l": "Fed officials’ median forecast for US rates at end-2027, up from 4.1% in September"
+     },
+     "cos": [],
+     "body": [
+      "On 9 December the US Federal Reserve raised its policy rate by a quarter point to 4.00–4.25%, with all 12 voters in favour. In October two members had dissented in favour of a hike while the rest held. Officials’ median projection for the end of 2027 rose to 4.6% from 4.1%, which coverage read as two more increases next year.",
+      "Minutes are the Fed’s detailed record of the debate, released three weeks after each meeting. They matter because a unanimous vote can hide a split over what comes next: if several members argued for a faster path, markets will price a January move sooner (our reading). Higher US rates make dollar assets pay more, which pulls money out of markets like India’s and weighs on the rupee, already at 93.01 to the dollar.",
+      "The flows are already leaning that way. Upstox counts foreign investors as net sellers of ₹4,664 crore in the December cash market so far, and they sold ₹13,805 crore in the week to 24 December alone, according to NSE’s provisional data. Indian IT companies, which earn in dollars but are valued on US demand, were last week’s worst sector, down about 3.4% (our arithmetic)."
+     ],
+     "sources": [
+      {
+       "t": "Federal Reserve (December 2026 calendar: minutes on 30 December)",
+       "u": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      },
+      {
+       "t": "Business Upturn (9 December decision, 12–0 vote)",
+       "u": "https://businessupturn.com/finance/economy/fed-raises-rates-by-25-basis-points-to-4-00-to-4-25-in-unanimous-12-0-vote-saying-inflation-remains-elevated/"
+      },
+      {
+       "t": "Kalkine (October dissents)",
+       "u": "https://kalkine.com/news/general-news/fed-votes-12-0-for-a-rate-hike-why-the-unanimous-decision-matters-after-october-dissents"
+      },
+      {
+       "t": "Complete Trader’s Edge (median projection, two more hikes)",
+       "u": "https://completetradersedge.com/fed-9-december-2026-rate-hike-what-to-watch/"
+      },
+      {
+       "t": "Upstox (December FII selling of ₹4,664 crore)",
+       "u": "https://upstox.com/news/market-news/trading/week-ahead-nifty-50-monthly-expiry-auto-sales-us-fed-minutes-and-fi-is-activity-among-key-market-triggers-to-watch/article-205643/"
+      },
+      {
+       "t": "Marketcalls (weekly FII outflow)",
+       "u": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-26-december-2026.html"
+      },
+      {
+       "t": "IST time conversion is our arithmetic"
+      }
+     ]
+    }
+   ],
+   "tidbits": [
+    {
+     "t": "Nifty and Bank Nifty December contracts expire on Tuesday 29 December. Upstox’s read of open interest showed the biggest call wall at 26,000 and the largest put position at 25,500.",
+     "s": {
+      "t": "Upstox (trade setup, 24 December)",
+      "u": "https://upstox.com/news/market-news/trading/trade-setup-for-dec-24-can-nifty-50-defend-25-500-on-thursday-gift-nifty-indicates-muted-start/article-205571/"
+     }
+    },
+    {
+     "t": "The Nifty ended last week at 25,280, below the 25,457 support of its recent range and its 20-day average; Upstox’s analysts flag 25,250, then 25,030, as the next levels if it slips.",
+     "s": {
+      "t": "Upstox (week ahead)",
+      "u": "https://upstox.com/news/market-news/trading/week-ahead-nifty-50-monthly-expiry-auto-sales-us-fed-minutes-and-fi-is-activity-among-key-market-triggers-to-watch/article-205643/"
+     }
+    },
+    {
+     "t": "Sagar Defence lists on Wednesday 30 December after its ₹3,409 crore IPO closed 1.74 times subscribed, with allotment due today.",
+     "s": {
+      "t": "Zerodha (Sagar Defence IPO dates and subscription)",
+      "u": "https://zerodha.com/ipo/465712/sagar-defence-engineering/"
+     }
+    },
+    {
+     "t": "Several rules change on 1 January: messaging apps must bind accounts to the SIM in the phone, bank SMS alerts become mandatory only above ₹500, and the new e-commerce pricing rules take effect.",
+     "s": {
+      "t": "ETV Bharat (rule changes from 1 January)",
+      "u": "https://www.etvbharat.com/en/business/banking-sim-binding-aadhaar-to-vehicle-transfer-key-rule-changes-effective-january-1-2027-enn26122304648"
+     }
+    },
+    {
+     "t": "Coming up: December auto sales from manufacturers on Thursday 1 January, the other big data point Upstox flags for the week.",
+     "s": {
+      "t": "Upstox (week ahead)",
+      "u": "https://upstox.com/news/market-news/trading/week-ahead-nifty-50-monthly-expiry-auto-sales-us-fed-minutes-and-fi-is-activity-among-key-market-triggers-to-watch/article-205643/"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "t": "Upstox (week ahead)",
+     "u": "https://upstox.com/news/market-news/trading/week-ahead-nifty-50-monthly-expiry-auto-sales-us-fed-minutes-and-fi-is-activity-among-key-market-triggers-to-watch/article-205643/"
+    },
+    {
+     "t": "NSE (provisional FII/DII data)",
+     "u": "https://www.nseindia.com/reports/fii-dii"
+    }
+   ]
+  },
+  {
+   "key": "explained",
+   "name": "Explained",
+   "blurb": "The week’s business news, and the hidden reason behind it.",
+   "items": [
+    {
+     "id": "cred-newtap",
+     "title": "CRED will own all of the lender behind its loans, three years after the RBI refused to let it raise its stake, and 81% of that lender’s loans sit on other people’s books",
+     "dek": "The RBI has approved CRED’s purchase of the remaining 74.78% of Newtap Finance. Newtap managed ₹4,582 crore of loans in FY26 and made ₹2.4 crore of profit.",
+     "stat": {
+      "v": "81%",
+      "l": "share of Newtap Finance’s ₹4,582 crore of loans held off its own balance sheet in FY26"
+     },
+     "cos": [
+      {
+       "n": "CRED",
+       "u": "https://cred.club/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "CRED, the app that rewards people for paying credit-card bills, has received RBI approval to buy the 74.78% of Newtap Finance it does not already own, taking it to 100%. Newtap is the non-bank lender (NBFC) that makes CRED’s personal loans and loans against mutual funds. A joint public notice from Newtap and Dreamplug Technologies, CRED’s parent, says the shares will come partly from existing shareholders and partly through new shares. Entrackr first reported the approval; reports differ on whether the letter is dated 22 or 26 December.",
+      "What’s new is the reversal. In August 2023 the RBI returned CRED’s application to raise its stake from 23.6%; Mint reported then that founder Kunal Shah held the other 76% personally, and that people familiar with the matter cited governance concerns, which another person denied. The RBI never gave a reason. Today’s notice does not name the sellers.",
+      "The hidden reason is in Newtap’s numbers. Its assets under management reached ₹4,582 crore in FY26, but 81% of that was off-book: loans sourced by Newtap and held by partner banks, which pay Newtap a fee or share of interest. Only about ₹870 crore sits on its own books (our sum). Total income, net of interest costs, more than doubled to ₹259 crore, yet profit was ₹2.4 crore, under 1% of income (our sum), according to CRISIL data reported by Inc42.",
+      "Meanwhile CRED’s own business has stalled: consolidated operating revenue grew 4% to ₹2,846 crore in FY26, with an operating loss of ₹159 crore. Owning the lender outright lets CRED raise equity into it and keep more loans on its own book, earning the full interest margin instead of a sourcing fee (our reading). That is also where the credit losses land; Newtap’s gross stage-3 loans, those 90 days or more overdue, rose to 0.94% from 0.77%."
+     ],
+     "sources": [
+      {
+       "t": "Entrackr (first reported the RBI approval)",
+       "u": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083"
+      },
+      {
+       "t": "Inc42 (approval, public notice, deal structure)",
+       "u": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/"
+      },
+      {
+       "t": "Inc42 (Newtap FY26 income, profit, AUM, off-book share, CRED FY26 revenue)",
+       "u": "https://inc42.com/buzz/cred-backed-newtap-finances-fy26-profit-more-than-doubles-to-%E2%82%B92-4-cr/"
+      },
+      {
+       "t": "YourStory, citing Mint (2023 rejection, shareholding)",
+       "u": "https://yourstory.com/2023/08/rbi-rejects-creds-application-to-increase-stake-in-newtap-finance"
+      },
+      {
+       "t": "Entrepreneur India, citing Mint (reasons reported and denied)",
+       "u": "https://india.entrepreneur.com/news-and-trends/rbi-rejects-creds-bid-to-raise-stake-in-nbfc-newtap-report/457687"
+      },
+      {
+       "t": "“About ₹870 crore” and “under 1%” are our sums"
+      }
+     ]
+    },
+    {
+     "id": "olectra-bmtc",
+     "title": "Olectra’s 700-bus Bengaluru order adds less than four months of work to a backlog that would already take more than three years to deliver",
+     "dek": "The ₹800 crore order goes through Evey Trans, which will run the buses for BMTC for 12 years. Olectra delivered 759 vehicles in April–September and its order book is above 8,000.",
+     "stat": {
+      "v": "3.2 years",
+      "l": "to deliver an 8,000-vehicle order book at Olectra’s FY27 target of 2,500 a year (our sum)"
+     },
+     "cos": [
+      {
+       "n": "Olectra Greentech",
+       "u": "https://www.screener.in/company/OLECTRA/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "Olectra Greentech told the exchanges on 26 December that it will supply 700 electric buses to Evey Trans, which has a letter of award from Bengaluru Metropolitan Transport Corporation (BMTC) to supply, run and maintain them for 12 years. The supply is worth about ₹800 crore to Olectra, roughly ₹1.14 crore a bus (our sum), delivered over 20 months, and Olectra will maintain the buses through the contract.",
+      "This is the gross cost contract (GCC) model: the city does not buy the buses, it pays the operator a fixed rate for every kilometre run. For an earlier batch of 1,779 e-buses BMTC agreed ₹41.01 per km including electricity; the rate for this order has not been published. So the ₹800 crore is a one-time sale for Olectra, while the 12 years of per-kilometre income sit with the operating company (our reading).",
+      "The hidden constraint is the factory, not the orders. Olectra’s order book is above 8,000 vehicles, it delivered 759 in April–September, and management targets 2,500 deliveries in FY27. At that pace the existing backlog takes about 3.2 years, and this order adds about 3.4 months (our sums). Delivering 700 buses in 20 months means 35 a month for this order alone (our sum).",
+      "The strain shows in the half-year results: revenue rose about 26% to ₹1,262.5 crore, profit before tax rose only 5% to ₹107.4 crore, and finance costs rose to ₹45.6 crore from ₹25.8 crore, up about 77% (our sum). More orders help only if each bus leaves the factory faster than the interest bill grows (our reading)."
+     ],
+     "sources": [
+      {
+       "t": "Kotak Neo (₹800 crore order, 700 buses)",
+       "u": "https://www.kotakneo.com/news/stocks/olectra-greentech-bags-rs-800-crore-order-for-700-electric-buses-from-bengaluru-metropolitan-transportation-corporation/"
+      },
+      {
+       "t": "StockWatch (Evey Trans award, 12-year GCC, 20-month delivery)",
+       "u": "https://www.stockwatch.live/in/news/olectra-arm-evey-wins-700-electric-bus-order-from-bmtc-910ec60f-6c83-452e-b204-3ebe8e692f08"
+      },
+      {
+       "t": "Free Press Journal (order book above 8,000, 759 delivered in H1)",
+       "u": "https://www.freepressjournal.in/business/olectra-greentech-bags-800-crore-order-700-electric-buses-to-power-bengalurus-green-mobility"
+      },
+      {
+       "t": "Deccan Herald (₹41.01 per km for the 1,779-bus contract)",
+       "u": "https://www.deccanherald.com/india/karnataka/bengaluru/bmtc-set-to-have-1779-e-buses-by-year-end-3625715"
+      },
+      {
+       "t": "Sahi (FY27 target of 2,500 deliveries)",
+       "u": "https://www.sahi.com/news/olectra-greentech-targets-2-500-vehicle-deliveries-in-fy27-to-surpass-previous-results-3291-PE1_COR"
+      },
+      {
+       "t": "Multibagg (H1 FY27 revenue, profit before tax, finance costs)",
+       "u": "https://www.multibagg.ai/market-pulse/articles/olectra-h1-revenue-profit-gap-ppt-cmwde8jvt000x2dqpsuh2dvs7"
+      },
+      {
+       "t": "Per-bus value, months of backlog and the 77% rise are our sums"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "case-study",
+   "name": "Business case study",
+   "blurb": "One company each issue: how it won, or where it went wrong.",
+   "items": [
+    {
+     "id": "paytm-payments-bank",
+     "title": "The RBI warned Paytm’s bank in 2018 and again in 2022; the third time, in 2024, it shut the bank and erased about ₹20,500 crore of Paytm’s market value in three days",
+     "dek": "Paytm’s wallet, FASTags and UPI handle all ran through one small payments bank. When the regulator closed it, the parent lost half its UPI share in a year, and then, slowly, rebuilt into its first profitable year.",
+     "stat": {
+      "v": "13% → 6.9%",
+      "l": "Paytm’s share of UPI transactions, January 2024 to December 2024"
+     },
+     "cos": [
+      {
+       "n": "One 97 Communications (Paytm)",
+       "u": "https://www.screener.in/company/PAYTM/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "Paytm Payments Bank was a small bank by deposits and a giant by plumbing. A payments bank can take deposits and move money but cannot lend. Paytm’s listed parent, One 97 Communications, used this one to hold the money in Paytm wallets, issue FASTags for highway tolls and run the UPI handle behind its app’s payments.",
+      "The regulator warned it twice. In August 2018 the RBI acted over breaches of know-your-customer (KYC) rules. On 11 March 2022 it used Section 35A of the Banking Regulation Act to stop the bank taking new customers, citing “material supervisory concerns”, and ordered a full audit of its IT systems. Bloomberg Quint reported then that an RBI inspection had found KYC violations. The bank kept operating for existing users while the audit ran.",
+      "On 31 January 2024 the RBI said the audit and a later compliance check had found “persistent non-compliances and continued material supervisory concerns”. No deposits, wallet top-ups or FASTag recharges after 29 February, later pushed to 15 March. The order did not list the violations. One 97’s shares hit the 20% lower limit on 1 February, at ₹608.80, and again on 2 February, at ₹487.05; Business Standard counted about ₹20,500 crore of market value gone in three sessions.",
+      "The damage spread because everything was wired through the bank. Paytm moved its UPI payments to four partner banks, Axis, HDFC Bank, State Bank of India and Yes Bank, but users drifted to PhonePe and Google Pay anyway. Paytm’s UPI share fell from about 13% in January 2024 to 8.1% in May and 6.88% in December, according to NPCI data compiled by Business Standard and Bloomberg.",
+      "The recovery came from the parts the bank did not touch. In FY26 One 97 reported its first full-year profit, ₹552 crore against a ₹663 crore loss, on revenue up 22% to ₹8,437 crore; payments still made up 55% of revenue, at ₹4,646 crore, but now routed through other banks’ rails. Analysts noted it also missed some government UPI incentives along the way.",
+      "We think the lesson is about concentration, not compliance alone: Paytm built its whole consumer business on an entity it controlled but could not fully govern, and ignored a regulator that had already used its strongest tool once. Two warnings over six years were the cheap version of the bill. The expensive version arrived in three days."
+     ],
+     "sources": [
+      {
+       "t": "RBI press release, 31 January 2024 (order and reasons)",
+       "u": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=57224"
+      },
+      {
+       "t": "RBI press release (deadline extended to 15 March)",
+       "u": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=57345"
+      },
+      {
+       "t": "RBI press release, March 2022 (Section 35A, IT audit)",
+       "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=53405"
+      },
+      {
+       "t": "BQ Prime (KYC violations reported; 2018 action)",
+       "u": "https://www.bloombergquint.com/business/rbi-bars-paytm-payments-bank-from-adding-new-customers"
+      },
+      {
+       "t": "Business Standard (₹20,500 crore erased in three days)",
+       "u": "https://www.business-standard.com/amp/markets/news/paytm-plunges-42-in-3-days-erodes-nearly-rs-20-500-crore-in-market-value-124020500190_1.html"
+      },
+      {
+       "t": "Business Today (lower circuits and prices, 1–2 February 2024)",
+       "u": "https://www.businesstoday.in/amp/markets/stocks/story/khatam-tata-bye-bye-netizens-share-hilarious-memes-as-paytm-stock-crashes-20-after-rbis-action-415695-2024-02-01"
+      },
+      {
+       "t": "Bloomberg (UPI share 13% to 8.1%)",
+       "u": "https://www.bloomberg.com/news/articles/2024-06-06/paytm-s-upi-market-share-continues-to-slide-after-rbi-crackdown"
+      },
+      {
+       "t": "Business Standard (6.88% in December 2024)",
+       "u": "https://www.business-standard.com/amp/companies/news/navi-crosses-1-market-share-in-upi-transactions-in-december-2024-125010801052_1.html"
+      },
+      {
+       "t": "Inc42 (four partner banks)",
+       "u": "https://inc42.com/?p=451544"
+      },
+      {
+       "t": "Indian Television (FY26 profit and revenue)",
+       "u": "https://indiantelevision.com/mam/paytm-swings-to-profit-in-fy26-as-revenue-jumps-22-per-cent/"
+      },
+      {
+       "t": "Entrackr (Q4 FY26, payments revenue)",
+       "u": "https://entrackr.com/fintrackr/paytm-reports-rs-2264-cr-revenue-and-rs-183-cr-profit-in-q4-fy26-11807473"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "teardown",
+   "name": "Business model teardown",
+   "blurb": "One company a day, taken apart: who pays whom, what one unit earns, and what could break it.",
+   "item": {
+    "id": "trent",
+    "company": "Trent (Westside and Zudio)",
+    "ticker": "NSE: TRENT",
+    "cos": [
+     {
+      "n": "Trent",
+      "u": "https://www.screener.in/company/TRENT/",
+      "k": "screener"
+     }
+    ],
+    "title": "Trent grew revenue 23% last quarter while sales at its existing stores grew in mid-single digits: Zudio is now mostly a machine for opening shops",
+    "dek": "Tata’s fashion retailer earned ₹1,968 crore on ₹19,701 crore of standalone revenue in FY26. Almost all its growth now comes from new floor space, and the market has noticed.",
+    "stat": {
+     "v": "23% vs ~5%",
+     "l": "standalone revenue growth in July–September 2026 against like-for-like growth in “mid-single digits”"
+    },
+    "facts": [
+     {
+      "l": "Revenue",
+      "v": "₹19,701 cr",
+      "n": "FY26 standalone, up about 18%"
+     },
+     {
+      "l": "Net profit",
+      "v": "₹1,968 cr",
+      "n": "FY26 standalone, up about 24%"
+     },
+     {
+      "l": "Stores",
+      "v": "999 Zudio, 311 Westside",
+      "n": "at 30 September 2026, plus 32 others; 339 cities"
+     },
+     {
+      "l": "Retail area",
+      "v": "18.57 mn sq ft",
+      "n": "at 30 September 2026"
+     },
+     {
+      "l": "Gross margin",
+      "v": "44.5%",
+      "n": "July–September 2026, up 121 basis points"
+     },
+     {
+      "l": "Inventory",
+      "v": "42 days",
+      "n": "FY26, against 44 in FY25 (Business Standard)"
+     }
+    ],
+    "money": {
+     "title": "Follow ₹100 a shopper spends at Westside or Zudio (FY26, standalone)",
+     "rows": [
+      {
+       "l": "The clothes themselves (cost of goods)",
+       "v": 55.5
+      },
+      {
+       "l": "Staff, store running, marketing and overheads",
+       "v": 26.0
+      },
+      {
+       "l": "Rent (estimated)",
+       "v": 4.85
+      },
+      {
+       "l": "Depreciation, interest and tax, net of other income",
+       "v": 3.65
+      },
+      {
+       "l": "Profit kept by Trent",
+       "v": 10.0
+      }
+     ],
+     "note": "All rows are our sums from reported FY26 standalone ratios: gross margin 44.5% gives goods 55.5; EBITDA margin of 18.5% under Ind AS leaves 26.0 for operating costs other than rent; the gap between that and the 13.65% pre-Ind AS margin, about 4.85, approximates rent; net profit of ₹1,968 crore on ₹19,701 crore revenue is 10.0; the remainder, 3.65, is depreciation, interest and tax net of other income."
+    },
+    "parts": [
+     {
+      "h": "The short version",
+      "body": [
+       "Trent runs fashion stores that sell almost entirely its own labels: Westside for the mid-market and Zudio for the value end, plus Star supermarkets through a joint venture with Tesco. Shoppers pay Trent at the till; Trent pays contract manufacturers, mostly in India, and landlords. Because there is no brand in between taking a cut, Trent keeps a gross margin of about 44.5% on what it sells.",
+       "Zudio is the engine. It had 999 stores at 30 September 2026 against 311 Westsides, more than three to one, and it accounted for 198 net new stores in FY26 alone."
+      ]
+     },
+     {
+      "h": "Where it came from",
+      "body": [
+       "In 1998 the Tatas sold their 50% of Lakmé to Hindustan Lever for ₹200 crore and used the money to create Trent. Its first store was the single Littlewoods outlet in Bengaluru, renamed Westside. For years it was a modest, often loss-making business while Noel Tata built it up.",
+       "The bet that worked came in September 2016: Zudio, a no-frills format in Bengaluru selling cheap, fast-turning own-label basics. It took the Westside model of owning the brand and the supply chain and pointed it at a much bigger, poorer customer base."
+      ]
+     },
+     {
+      "h": "How the money moves",
+      "body": [
+       "Of every ₹100 a shopper spends, about ₹55.50 goes to make the clothes and about ₹26 to staff, power, store upkeep and overheads; rent takes roughly ₹4.85, and Trent keeps about ₹10 as profit after tax (our sums from FY26 ratios). There is no franchise fee and no wholesale margin: Trent buys from factories and sells to the end customer.",
+       "Speed of stock is what funds the expansion. Inventory sat for 42 days in FY26, down from 44, and working capital needs were 33 days, according to Business Standard. Selling stock before the supplier bill falls due means much of the growth is paid for by the supply chain rather than by new capital (our reading)."
+      ]
+     },
+     {
+      "h": "The store as a unit",
+      "body": [
+       "An average Trent store is about 13,800 sq ft (our sum: 18.57 million sq ft over 1,342 stores). Doubling April–September standalone revenue of ₹11,454 crore gives about ₹22,900 crore a year, or roughly ₹17 crore per store and ₹12,300 per sq ft (our sums; rough, because new stores are not yet a year old). One analyst estimate puts Zudio’s fit-out at about ₹1,800 per sq ft against ₹5,500 for Zara, which is why a store can pay back quickly.",
+       "The worrying number is like-for-like growth: sales at stores open more than a year. It was “mid-single digits” in July–September, against 23% revenue growth. Several analysts estimate that Zudio’s revenue per sq ft fell by more than 10% in FY26 as new stores cannibalised older ones. One analysis cites Trent as saying newer stores can take two to three years to mature, against nine to 12 months for its early metro and large-city stores."
+      ]
+     },
+     {
+      "h": "The flywheel",
+      "body": [
+       "More stores mean bigger orders, cheaper sourcing and higher gross margin; Q2’s 121 basis point gain was credited to sourcing. Owning the label means Trent decides the price, so it can price below a branded retailer and still make its margin. And fast stock turns let new stores be funded partly by suppliers.",
+       "The hard-to-copy part is the supply chain, not the shop: matching Trent’s order volumes, its pricing power with factories and its 42-day stock turn takes years of scale that a new rival does not have (our reading)."
+      ]
+     },
+     {
+      "h": "What could break it",
+      "body": [
+       "Saturation. If like-for-like growth stays in single digits, every new store adds revenue but lowers productivity per sq ft. One brokerage once modelled Zudio at 5% of India’s apparel market by FY35; it was about 1.5% at the end of FY25.",
+       "Valuation. The shares fell 11% on 7 July 2026 when the April–June update showed 19% revenue growth, and still traded above 90 times earnings, according to Business Today. A business priced for 25–30% growth that delivers 20% gets re-rated even while it is still growing fast (our reading). Competition in value fashion from Reliance and others, which brokerages flag, raises the same risk."
+      ]
+     }
+    ],
+    "verdict": "Trent is a superb retailer whose growth has quietly changed source: it now comes from opening stores, not from selling more in the ones it has. That is fine as long as new stores pay back fast and gross margin keeps rising, both of which held in July–September. But the price assumes the old Zudio, the one that grew like-for-like in double digits. We would watch same-store growth before store count; when it re-accelerates, the story is back, and until then, the expansion is buying growth rather than earning it.",
+    "watch": [
+     "Like-for-like growth for fashion stores each quarter (mid-single digits in Q2 FY27)",
+     "Revenue per sq ft: annualised revenue over retail area (about ₹12,300 by our rough sum)",
+     "Net Zudio additions against the 36 in April–September 2026",
+     "Gross margin, 44.5% in Q2 FY27, as the test of sourcing scale"
+    ],
+    "sources": [
+     {
+      "t": "Sahi (Q2 FY27 standalone revenue, 1,000th Zudio store)",
+      "u": "https://www.sahi.com/news/trent-q2-standalone-revenue-up-23-to-5-788-crore-opens-1-000th-zudio-store"
+     },
+     {
+      "t": "Indian Retailer (store counts at 30 September 2026)",
+      "u": "https://indianretailer.com/news/trent-q2-revenue-grows-23-pc-zudio-crosses-1000-stores"
+     },
+     {
+      "t": "ICICI Securities (Q2 FY27 gross margin, LFL, Star revenue)",
+      "u": "https://mailcontent.icicidirect.com/mailcontent/idirect_trent_q2fy27.pdf"
+     },
+     {
+      "t": "Quartr (retail area, store total, cities)",
+      "u": "https://quartr.com/companies/trent-limited_15556"
+     },
+     {
+      "t": "Equitybulls (FY26 revenue and profit)",
+      "u": "https://www.equitybulls.com/category.php?id=369388"
+     },
+     {
+      "t": "Business Standard (FY26 margins, working capital and inventory days)",
+      "u": "https://www.business-standard.com/companies/quarterly-results/trent-posts-strong-q4-with-lfl-recovery-margin-expansion-store-additions-126042401018_1.html"
+     },
+     {
+      "t": "Datum Intelligence (Zudio net additions in FY26)",
+      "u": "https://daily.datumintell.com/daily-content/charts/trent-zudio-store-count-fy26.html"
+     },
+     {
+      "t": "Wikipedia and Tata.com (1998 origins, Littlewoods store, Zudio 2016)",
+      "u": "https://en.wikipedia.org/wiki/Trent_Limited"
+     },
+     {
+      "t": "CapitalVia (own-label model)",
+      "u": "https://www.capitalvia.com/explained/how-trent-makes-money-zudio-westside-explained/"
+     },
+     {
+      "t": "Writobrata Paul’s Substack (fit-out cost estimate, sales density)",
+      "u": "https://writobratapaulfinanceatoz.substack.com/p/the-999-store-that-quietly-became"
+     },
+     {
+      "t": "Paterson (revenue per sq ft decline estimates)",
+      "u": "https://takeonebypaterson.substack.com/p/trent-down-and-out"
+     },
+     {
+      "t": "Business Today (7 July 2026 fall, valuation)",
+      "u": "https://www.businesstoday.in/markets/stocks/story/trent-shares-fall-10-as-q1-biz-update-disappoints-heres-why-541322-2026-07-07"
+     },
+     {
+      "t": "Business Standard (Zudio market-share assumption)",
+      "u": "https://www.business-standard.com/amp/markets/capital-market-news/trent-drops-after-brokerage-downgrade-125072400863_1.html"
+     },
+     {
+      "t": "The ₹100 split, store size, revenue per store and per sq ft are our sums"
+     }
+    ]
+   }
+  },
+  {
+   "key": "hidden-giant",
+   "name": "Hidden giant",
+   "blurb": "A company you’ve probably never heard of that makes serious money.",
+   "items": [
+    {
+     "id": "cumi",
+     "title": "Carborundum Universal earned ₹416 crore in India last year making the grit inside grinding wheels, and took ₹135 crore of charges closing businesses abroad",
+     "dek": "The Murugappa group company makes abrasives, industrial ceramics and the minerals that go into both. Its Indian business made a 13.8% net margin in FY26 (our sum); the group figure is half that.",
+     "stat": {
+      "v": "₹416 cr",
+      "l": "standalone profit in FY26 on ₹3,024 crore revenue, up from ₹322 crore"
+     },
+     "cos": [
+      {
+       "n": "Carborundum Universal",
+       "u": "https://www.screener.in/company/CARBORUNIV/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "Carborundum Universal (CUMI) was founded in Chennai in 1954 as a three-way venture between the Murugappa group, Carborundum Inc of the US and Universal Grinding Wheel of the UK. It sells three things: abrasives (grinding wheels, sandpaper, cutting discs), electrominerals (the silicon carbide and alumina grains that abrasives and refractories are made from) and industrial ceramics and refractories for steel plants, power and engineering.",
+      "The Indian business is the money-maker. Standalone revenue rose about 9% to ₹3,024 crore in FY26 and profit after tax to ₹416 crore from ₹322 crore, a net margin of about 13.8% (our sum). Electrominerals grew fastest, 11.1%, against 6.5% for ceramics and 6.2% for abrasives.",
+      "The group picture is messier. Consolidated revenue was about ₹5,149 crore, so roughly ₹2,100 crore came from subsidiaries (our sum), but consolidated profit fell 33.5% to ₹194.7 crore after about ₹135 crore of charges for closing overseas subsidiaries, and the March quarter showed a ₹40 crore loss. The biggest foreign asset is Volzhsky Abrasive Works in Russia, in which CUMI bought 84.14% in 2007; it is Russia’s largest maker of silicon carbide abrasives, with capacity of 65,000 tonnes a year.",
+      "Why it is hard to copy: CUMI makes its own grains and then turns them into finished products, so it controls the raw material that a pure wheel-maker has to buy (our reading). That integration, plus seven decades of approvals with steel, auto and engineering customers who do not switch abrasive suppliers lightly, is the moat (our reading). The risk is that the overseas businesses keep eating what India earns."
+     ],
+     "sources": [
+      {
+       "t": "Whalesbook (FY26 standalone revenue, segment growth, overseas write-offs)",
+       "u": "https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/Carborundum-FY26-Standalone-Revenue-Up-86percent-Overseas-Write-offs-Hit-Profit/6a05f1a0335e73ece27c5cf0"
+      },
+      {
+       "t": "Investywise (FY26 standalone revenue ₹3,024 crore)",
+       "u": "https://www.investywise.com/carborundum-universal-fy26-financial-results-and-dividend-declaration/"
+      },
+      {
+       "t": "Whalesbook (consolidated revenue and PAT)",
+       "u": "https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/Carborundum-Universal-Posts-7percent-Revenue-Growth-Consolidated-PAT-Falls-335percent/6a58fd860037f0717262a874"
+      },
+      {
+       "t": "Goodreturns (1954 founding partners)",
+       "u": "https://www.goodreturns.in/company/carborundum-universal/history.html"
+      },
+      {
+       "t": "CUMI (product portfolio)",
+       "u": "https://cumi-murugappa.com/?p=8"
+      },
+      {
+       "t": "domain-b (Volzhsky stake, 2007)",
+       "u": "https://www.domain-b.com/companies/companies_c/carborundum_universal/20070611_abrasives.htm"
+      },
+      {
+       "t": "AZoM (Volzhsky capacity)",
+       "u": "https://www.azom.com/news.aspx?newsID=8857"
+      },
+      {
+       "t": "Net margin and subsidiary revenue are our sums"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vc-desk",
+   "name": "VC desk",
+   "blurb": "What investors are saying and doing, summed up, with links to the original.",
+   "items": [
+    {
+     "id": "hdfc-amc-private-credit",
+     "title": "HDFC AMC’s first private credit fund promised mid-teen returns, drew the IFC and seven insurers, and closed at ₹1,800 crore, short of the ₹2,500 crore it launched with",
+     "dek": "The fund lends to profitable mid-sized companies and avoids real estate, the sector that took 35% of India’s private credit in the first half of 2026. It has committed ₹380 crore across three deals.",
+     "stat": {
+      "v": "₹1,800 cr",
+      "l": "final close of HDFC AMC Structured Credit Fund – I, 20% above its ₹1,500 crore base target"
+     },
+     "cos": [
+      {
+       "n": "HDFC AMC",
+       "u": "https://www.screener.in/company/HDFCAMC/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "HDFC Asset Management told the exchanges on 18 December that its first private credit fund had reached a final close above ₹1,800 crore on 30 November. Private credit means loans made by funds rather than banks, usually to companies that want bespoke terms. The fund is a Category II alternative investment fund (AIF) that offers secured, customised debt to “performing” mid-market companies, sector-agnostic but excluding real estate, and targets mid-teen returns over a six-year life.",
+      "Who put money in: the International Finance Corporation (IFC), the World Bank Group’s private-sector arm, as anchor with up to ₹220 crore, seven insurance companies and several family offices. HDFC AMC itself committed up to 14% of the fund. The base target was ₹1,500 crore; when it launched, the fund was reported as a ₹2,500 crore vehicle including its greenshoe (the option to take extra money), and HDFC AMC says it closed without fully using that option.",
+      "It has committed ₹380 crore across three deals so far, about ₹127 crore each (our sum). For context, EY counted $3.5 billion of private credit deals in India in January–June 2026 across 102 transactions, with domestic funds providing 74% of the value and real estate the largest sector at 35%. A fund that rules out property is choosing the harder-to-source part of the market (our reading).",
+      "Why it matters to founders and investors: insurers are long-term money, and their arrival in private credit gives mid-sized companies an alternative to bank loans and to selling equity. For HDFC AMC, a listed company whose income is mostly mutual fund fees, private credit is a higher-fee product line built on the same distribution (our reading)."
+     ],
+     "sources": [
+      {
+       "t": "BSE filing, HDFC AMC, 18 December 2026 (final close)",
+       "u": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/56292931-241c-4a2a-9c5e-a771a8fb7d81.pdf"
+      },
+      {
+       "t": "Angel One (IFC anchor, insurers, family offices, greenshoe)",
+       "u": "https://www.angelone.in/news/stocks/hdfc-amc-structured-credit-fund-i-closes-fundraising-at-over-1-800-crore"
+      },
+      {
+       "t": "HDFC Fund (strategy, tenor, return target)",
+       "u": "https://hdfcfund.com/alternatives/private-credit"
+      },
+      {
+       "t": "Outlook Business (₹2,500 crore launch figure, 4–6 year horizon)",
+       "u": "https://www.outlookbusiness.com/news/hdfc-amc-enters-private-credit-market-launches-2500-cr-fund"
+      },
+      {
+       "t": "PSU Connect (₹380 crore across three deals, sponsor commitment)",
+       "u": "https://www.psuconnect.in/corporate-news/hdfc-amcs-first-private-credit-fund-closes-at-over-1800-crore/69620"
+      },
+      {
+       "t": "EY (private credit in India, H1 2026)",
+       "u": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/insights/strategy-transactions/documents/2026/ey-private-credit-in-india-h1-2026-update.pdf"
+      },
+      {
+       "t": "Outlook Business (EY H1 2026 figures)",
+       "u": "https://www.outlookbusiness.com/industry/india-private-credit-deals-fall-61-to-35-bn-in-first-half-of-2026"
+      },
+      {
+       "t": "“About ₹127 crore each” is our sum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "not-in-india-yet",
+   "name": "Not in India yet",
+   "blurb": "A business that is big abroad but doesn’t exist in India yet.",
+   "items": [
+    {
+     "id": "aldi",
+     "title": "Aldi stocks about 1,300 products where an American supermarket carries 30,000, nine in ten under its own labels, and it is opening a US store every two days",
+     "dek": "The German hard discounter had 2,614 US stores at the end of 2025 and plans 3,200 by 2028. India’s rules on foreign supermarkets are the main reason there is no Indian equivalent.",
+     "stat": {
+      "v": "1,300 vs 30,000",
+      "l": "items in a typical Aldi store against a typical US supermarket (Kiplinger)"
+     },
+     "cos": [
+      {
+       "n": "Aldi",
+       "u": "https://www.aldi.us/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Aldi is two family-owned German companies, Aldi Süd and Aldi Nord. Together they had €112 billion of sales in 2023, up 8.7%, according to RetailDetail; Aldi Nord alone reported more than €31 billion in 2025 from 5,526 stores. The American chain had 2,614 stores at the end of 2025, planned more than 180 openings in 2026, about one every two days (our sum), and targets 3,200 by the end of 2028.",
+      "The model is subtraction. A typical store carries about 1,300 items against roughly 30,000 at a US supermarket, and Aldi says more than 90% of what it sells is its own exclusive brands. Fewer products mean each one sells in huge volume, which gives Aldi leverage over the contract manufacturers that make its labels, and a smaller range means smaller stores and fewer staff per store (our reading). It is a business of saying no to choice.",
+      "Why it isn’t here: India allows foreign investment in multi-brand retail, meaning supermarkets selling many brands, only up to 51%, with government approval, and only if 30% of what the retailer buys comes from small Indian industries, averaged over five years. Foreign retailers told the US government these conditions remove the commercial case for investing. Aldi’s whole system depends on owning its stores and its supply chain outright (our reading).",
+      "The gap it leaves is a store built around a short list of own-label products at the lowest possible price. Under today’s rules, an Indian company would have to build that, not Aldi (our reading)."
+     ],
+     "sources": [
+      {
+       "t": "Kiplinger (about 1,300 items vs 30,000)",
+       "u": "https://www.kiplinger.com/slideshow/spending/t050-s001-tips-and-tricks-aldi-shoppers-need-to-know/index.html?rss_source=rss"
+      },
+      {
+       "t": "Aldi US (more than 90% exclusive brands)",
+       "u": "https://aldi.us/en/about-aldi"
+      },
+      {
+       "t": "Expanded Ramblings (2,614 US stores, 180 openings, 3,200 by 2028)",
+       "u": "https://expandedramblings.com/index.php/aldi-statistics-facts/"
+      },
+      {
+       "t": "RetailDetail (€112 billion combined sales in 2023)",
+       "u": "https://www.retaildetail.eu/news/food/international-expansion-pushes-aldi-to-record-sales/"
+      },
+      {
+       "t": "ESM Magazine (Aldi Nord FY2025)",
+       "u": "https://www.esmmagazine.com/retail/aldi-nord-sees-revenue-market-share-and-customer-growth-in-fy-2025-311108"
+      },
+      {
+       "t": "Nishith Desai Associates (51% cap, 30% sourcing, five-year average)",
+       "u": "https://nishithdesai.com/research-and-articles/hotline/other-hotline/india-notifies-51-fdi-in-multi-brand-retail-trading-5101"
+      },
+      {
+       "t": "USTR 2019 National Trade Estimate via CFR (foreign retailers’ view)",
+       "u": "https://cfr.org/sites/default/files/pdf/Page%20from%202019%20National%20Trade%20Estimate%20%28252%29.pdf"
+      },
+      {
+       "t": "“One every two days” is our sum. We skipped Rollins (Orkin operates in India through a franchise), Lemonade (loss-making), Carvana (Cars24 and Spinny run the model), Trader Joe’s (no reliable figures) and Hims & Hers (Indian equivalents exist)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "opportunities",
+   "name": "Opportunities",
+   "blurb": "Business ideas hiding in this week’s news.",
+   "items": [
+    {
+     "id": "opp-challan-clearance",
+     "title": "From 1 January a car with unpaid traffic fines cannot change hands, and 64% of India’s fines go unpaid: a clearance desk for small used-car dealers",
+     "dek": "New motor-vehicle rules also make a dealer the legal owner of any car left unsold with it for six months. Around 50,000 small dealers now carry the cost of every pending challan on their lots.",
+     "stat": {
+      "v": "64%",
+      "l": "share of the 5.16 crore traffic challans issued in 2025 that remain unpaid"
+     },
+     "cos": [],
+     "body": [
+      "Why now: the Central Motor Vehicles (Eighteenth Amendment) Rules, 2026, take effect on 1 January 2027. Reports on the rules say an ownership transfer will be blocked until every pending traffic challan is cleared and the registration, insurance and pollution certificates are valid. Dealers must log cars handed to them on the VAHAN portal, sellers get a 10-day window to change their minds, and a car left with a dealer for six months passes to the dealer automatically.",
+      "Specific pain, specific payer: India sold about 6 million used cars in FY26 and nearly 80% of transactions went through the unorganised market, which Redseer puts at 47,000–52,000 dealers. Each now needs every car on its lot clean before it can be sold, and owns the problem if it is not. Of 5.16 crore challans issued in 2025, 64% are unpaid, and about 60% of pending penalty value sits in courts, where it cannot simply be paid in an app. India has 31 virtual courts for traffic cases, each run by its state.",
+      "Why the dealer won’t do it alone: a small dealer can check a challan online, but a car bought in one state may carry fines from three others, some referred to court, some disputed. Chasing them is low-value clerical work that a five-person dealership does badly and slowly, and every week a car waits is interest on the stock (our reading). Unlike the regulatory duties we rejected before, this is not an obligation the dealer must own: paying a fine on someone’s behalf is a service.",
+      "Why existing fixes fall short: RTO agents handle paperwork but mostly in their own district; organised platforms such as Cars24 and Spinny clear challans for their own inventory and publish do-it-yourself guides, but do not sell the service to the 50,000 dealers they compete with.",
+      "Rough economics: if a dealer paid ₹500–1,000 per car cleared (our assumption, not a market price), one selling 15 cars a month is worth ₹7,500–15,000 a month (our sum). Reaching 2,000 dealers would mean ₹1.8–3.6 crore of annual revenue (our sum). The cost is mostly people who know each state’s virtual court process; distribution runs through dealer associations and the lenders who finance dealer stock (our reading).",
+      "The strongest objection: the fine is the customer’s money and the fee is small, so dealers may simply knock the challan off the price and let the buyer deal with it. We think that fails after 1 January, because the transfer itself is now blocked; the objection caps the business at a modest services company rather than killing it."
+     ],
+     "sources": [
+      {
+       "t": "DriveSpark (rules from January 2027: 10-day window, six-month rule)",
+       "u": "https://www.drivespark.com/four-wheelers/2026/new-used-car-transfer-rules-india-january-2027-088727.html"
+      },
+      {
+       "t": "Motorbeam (Form 29CA on VAHAN, dealer obligations)",
+       "u": "https://www.motorbeam.com/used-car-ownership-transfer-rules-2027/"
+      },
+      {
+       "t": "AIR News (pending challans block sales from January 2027)",
+       "u": "https://www.airnews.in/articles/2cae551a65-morth-rules-block-car-sales-with-pending-challans-from-january-2027"
+      },
+      {
+       "t": "Cars24 (5.16 crore challans in 2025, 64% unpaid)",
+       "u": "https://www.cars24.com/article/why-64-of-indias-traffic-challans-go-unpaid/"
+      },
+      {
+       "t": "Business Standard (60% of pending penalty value in courts)",
+       "u": "https://www.business-standard.com/industry/auto/e-challan-backlog-swells-beyond-courts-125081801112_1.html"
+      },
+      {
+       "t": "Spinny (31 virtual courts, 11.33 crore challans received)",
+       "u": "https://www.spinny.com/blog/virtual-court-challan-how-to-check-pay-or-contest-traffic-challans-step-by-step/"
+      },
+      {
+       "t": "Autocar Pro, citing Redseer (6 million used cars, 80% unorganised, dealer count)",
+       "u": "https://www.autocarpro.in/news/india-used-car-market-to-hit-$70-bn-by-fy31-redseer-report-132625"
+      },
+      {
+       "t": "The per-car fee is our assumption; the revenue figures are our sums"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "shut-down",
+   "name": "Shut down",
+   "blurb": "Startups that closed, and why.",
+   "items": [
+    {
+     "id": "gomechanic-archive",
+     "title": "GoMechanic told investors it had ₹194 crore of gross revenue when the real figure was about ₹100 crore, and the SoftBank round meant to fund it became the audit that ended it",
+     "dek": "From the archive: no new Indian startup shutdown in the last 30 days that we have not already covered (Rocket, Flash, Shoffr), so we revisit January 2023, when a car-repair startup valued at $285 million admitted to “grave errors” in its accounts.",
+     "stat": {
+      "v": "~2×",
+      "l": "Inc42’s estimate of how far GoMechanic’s claimed gross revenue exceeded the real figure by November 2022"
+     },
+     "cos": [],
+     "body": [
+      "GoMechanic ran a network of branded car-service garages, more than 1,000 of them, booked through an app. It raised $42 million in 2021 from investors including Tiger Global and Sequoia Capital India, at a valuation that peaked at $285 million in June 2021. By late 2022 it was negotiating a $75–80 million round led by SoftBank.",
+      "That round required due diligence by EY, and EY found the problem. Bloomberg reported that about 60 of the service centres may have broken accounting norms to overstate revenue and divert funds. Inc42 later reported that by November 2022 the company had claimed ₹194.11 crore of gross revenue against actual revenue of about ₹100 crore. In January 2023 co-founder Amit Bhasin wrote that the company had made “grave errors of judgement” chasing growth, including in financial reporting, and cut about 70% of its roughly 1,000 staff.",
+      "Its existing investors appointed a forensic auditor and said the founders had knowingly misstated facts. Within weeks the business was being sold for parts: Business Today reported in March 2023 that a Lifelong Group-led consortium had acquired it, at a reported valuation of about $30 million, though some reports said the talks had faltered over valuation.",
+      "The lesson for today: garage networks are hard to audit from the centre, because revenue is earned in hundreds of franchise-like locations and reported up the chain (our reading). The fraud surfaced only when a new investor paid for proper diligence, which is an argument for checking the boring numbers before the round, not after."
+     ],
+     "sources": [
+      {
+       "t": "TechCrunch (GoMechanic crisis, January 2023)",
+       "u": "https://techcrunch.com/2023/01/17/sequoia-india-backed-gomechanic-faces-severe-trouble"
+      },
+      {
+       "t": "Bloomberg (EY allegations on about 60 centres)",
+       "u": "https://www.bloomberg.com/news/articles/2023-01-18/ey-is-said-to-allege-sequoia-backed-gomechanic-inflated-revenue"
+      },
+      {
+       "t": "Inc42 (₹194.11 crore claimed vs about ₹100 crore actual)",
+       "u": "https://inc42.com/?p=378889"
+      },
+      {
+       "t": "Entrepreneur India (founder statement, 70% layoffs, $42 million, valuations)",
+       "u": "https://india.entrepreneur.com/news-and-trends/gomechanic-founder-admits-to-financial-reporting-errors-and/443204"
+      },
+      {
+       "t": "Entrackr (layoffs and admission)",
+       "u": "https://entrackr.com/2023/01/gomechanic-lays-off-70-of-workforce-co-founder-admits-financial-irregularities/"
+      },
+      {
+       "t": "Business Today (Lifelong Group-led consortium, March 2023)",
+       "u": "https://www.businesstoday.in/amp/entrepreneurship/story/sequoia-backed-car-repair-start-up-gomechanic-acquired-by-lifelong-group-led-consortium-375251-2023-03-29"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "just-launched",
+   "name": "Just launched",
+   "blurb": "New products and apps that just came out.",
+   "items": [
+    {
+     "id": "hoka-india",
+     "title": "HOKA’s running shoes are now sold in India from ₹12,999, through a new multi-brand chain whose first store opens in Jaipur this week",
+     "dek": "Agilitas Sports has an exclusive, multi-year deal with HOKA’s owner, Deckers. Online early access began on 15 December; the first THE:KIT store is due in Jaipur by the end of December.",
+     "stat": {
+      "v": "₹12,999–25,000",
+      "l": "launch price range for HOKA shoes in India"
+     },
+     "cos": [
+      {
+       "n": "HOKA India",
+       "u": "https://in.hoka.com/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "What it is: HOKA, the American running-shoe brand, has entered India through Agilitas Sports, which signed an exclusive multi-year partnership with HOKA’s parent, Deckers Brands. The launch range includes the Clifton and Bondi road shoes and the Speedgoat and Mafate trail shoes; the women’s Clifton 11 is listed at ₹14,999 and the Bondi 9 at ₹16,999.",
+      "Price and availability: ₹12,999 to ₹25,000. Early access opened on 15 December through HOKA’s India website. The first store of Agilitas’s new multi-brand format, THE:KIT, which will also stock Nike, Adidas, Lotto and one8, is due in Jaipur by the end of December, followed by Hyderabad and Bengaluru. Selling a premium foreign brand next to Nike and Adidas in its own stores, rather than through department stores, lets Agilitas keep the retail margin as well as the distribution one (our reading)."
+     ],
+     "sources": [
+      {
+       "t": "NextBigWhat (₹12,999 starting price)",
+       "u": "https://nextbigwhat.com/hoka-running-shoes-to-start-at-%E2%82%B912999-in-india-under-agilitas-deal/"
+      },
+      {
+       "t": "India Retailing (THE:KIT format, HOKA, Deckers partnership)",
+       "u": "https://www.indiaretailing.com/agilitas-sports-launches-multibrand-performance-retail-format-thekit-to-bring-hoka-to-india-"
+      },
+      {
+       "t": "Indian Television (price range, models, Jaipur store)",
+       "u": "https://indiantelevision.com/mam/agilitas-launches-thekit-brings-hoka-running-shoes-to-india/"
+      },
+      {
+       "t": "Fat Marathoner (model prices, brands in THE:KIT, early access)",
+       "u": "https://fatmarathoner.com/hoka-india-launch/"
+      },
+      {
+       "t": "RetailBoss (online shopping live on the India site)",
+       "u": "https://retailboss.co/hoka-adds-online-shopping-in-india-ahead-of-agilitas-store-rollout/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fun-corner",
+   "name": "Fun corner",
+   "blurb": "Two games. Guess the company from five clues, then see how much of today’s paper stuck.",
+   "guess": {
+    "answer": "TVS Motor",
+    "aliases": [
+     "tvs motor",
+     "tvs",
+     "tvs motor company",
+     "tvs motors",
+     "tvs motor co"
+    ],
+    "clues": [
+     "The group it belongs to began in 1911, when its founder started the first organised bus service in Madurai.",
+     "In 1980 its factory at Hosur rolled out what is described as India’s first two-seater moped.",
+     "In April 2020 it paid £16 million in cash for the assets of a British motorcycle maker that had gone into administration.",
+     "That British brand is Norton.",
+     "It makes the Jupiter scooter, the Apache motorcycle and the iQube electric scooter."
+    ],
+    "reveal": "TVS Motor Company, flagship of the TVS group founded by T. V. Sundram Iyengar. The TVS 50 moped of 1980 put it on India’s roads, and buying Norton in 2020 gave it a famous British badge for its premium plans."
+   },
+   "quiz": [
+    {
+     "q": "What share of Newtap Finance’s ₹4,582 crore of loans sat off its own balance sheet in FY26?",
+     "o": [
+      "19%",
+      "48%",
+      "81%",
+      "100%"
+     ],
+     "a": 2,
+     "why": "81% was off-book, held by partner banks; only about ₹870 crore sat on Newtap’s own books (our sum).",
+     "ref": "cred-newtap"
+    },
+    {
+     "q": "Tradomate’s subsidiary got which licence effective 30 November 2026?",
+     "o": [
+      "SEBI stockbroker registration",
+      "RBI payment aggregator licence",
+      "SEBI research analyst licence",
+      "IRDAI broker licence"
+     ],
+     "a": 0,
+     "why": "Tradomate Broking’s stockbroker registration lets it execute trades, not just analyse them.",
+     "ref": "tradomate"
+    },
+    {
+     "q": "In July–September 2026, Trent’s standalone revenue grew 23%. How fast did like-for-like sales grow?",
+     "o": [
+      "About 23%",
+      "Mid-single digits",
+      "Double digits",
+      "They fell"
+     ],
+     "a": 1,
+     "why": "Like-for-like growth was in mid-single digits, so most growth came from new stores.",
+     "ref": "trent"
+    },
+    {
+     "q": "Under India’s multi-brand retail rules, what share of a foreign-backed supermarket’s purchases must come from small Indian industries?",
+     "o": [
+      "10%",
+      "20%",
+      "51%",
+      "30%"
+     ],
+     "a": 3,
+     "why": "30%, averaged over five years, alongside a 51% cap on foreign ownership.",
+     "ref": "aldi"
+    },
+    {
+     "q": "When did the RBI first stop Paytm Payments Bank from taking new customers under Section 35A?",
+     "o": [
+      "August 2018",
+      "March 2022",
+      "January 2024",
+      "March 2024"
+     ],
+     "a": 1,
+     "why": "On 11 March 2022 it barred new customers and ordered an IT audit; the 2024 order then stopped deposits.",
+     "ref": "paytm-payments-bank"
+    }
+   ]
+  }
+ ]
+}

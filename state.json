@@ -1,7 +1,7 @@
 {
  "lastEdition": {
-  "no": 12,
-  "date": "2026-12-27"
+  "no": 13,
+  "date": "2026-12-28"
  },
  "lastMarketSession": "2026-12-24",
  "teardownDone": [
@@ -52,10 +52,13 @@
   {
    "company": "IndiGo (InterGlobe Aviation)",
    "date": "2026-12-27"
+  },
+  {
+   "company": "Trent (Westside and Zudio)",
+   "date": "2026-12-28"
   }
  ],
  "teardownQueue": [
-  "Trent (Westside and Zudio)",
   "Paytm (One97 Communications)",
   "Groww",
   "Info Edge (Naukri)",
@@ -133,6 +136,10 @@
   {
    "answer": "Infosys",
    "date": "2026-12-27"
+  },
+  {
+   "answer": "TVS Motor",
+   "date": "2026-12-28"
   }
  ],
  "recent": [
@@ -619,10 +626,46 @@
     "Shoffr founder account: Hyderabad launch, forfeited deposit, 115 customer-investors",
     "Vivo V80 FE ₹52,999"
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "ids": [
+    "tradomate",
+    "meine-electric",
+    "yu-foods",
+    "mkt-iip-base",
+    "mkt-fed-minutes",
+    "cred-newtap",
+    "olectra-bmtc",
+    "paytm-payments-bank",
+    "trent",
+    "cumi",
+    "hdfc-amc-private-credit",
+    "aldi",
+    "opp-challan-clearance",
+    "gomechanic-archive",
+    "hoka-india"
+   ],
+   "topics": [
+    "Tradomate $2.5M seed Roots Ventures, SEBI broker licence 30 Nov",
+    "Meine Electric ₹25 cr RDI iron-air, FY25 revenue ₹15.5 lakh",
+    "Yu Foods ₹65 cr Capitar (catch-up, 21 Dec), ₹180 cr FY27 target",
+    "Week ahead 28 Dec: November IIP base effect (Oct 2025 −0.9%, Nov 2025 +6.7%)",
+    "Fed minutes 30 Dec, 12–0 hike to 4–4.25%, 2027 median 4.6%",
+    "CRED gets RBI nod for 100% of Newtap Finance, 81% off-book AUM ₹4,582 cr",
+    "Olectra 700 e-buses BMTC via Evey Trans ₹800 cr, 8,000 backlog",
+    "Case study: Paytm Payments Bank and the RBI",
+    "Trent teardown",
+    "Hidden giant: Carborundum Universal",
+    "HDFC AMC Structured Credit Fund I ₹1,800 cr final close, IFC, seven insurers",
+    "Not in India yet: Aldi (skipped Rollins, Lemonade, Carvana, Trader Joe's, Hims & Hers)",
+    "Opportunity: challan clearance desk for used-car dealers (CMV 18th amendment, 1 Jan 2027)",
+    "From the archive: GoMechanic 2023 revenue inflation",
+    "HOKA India launch via Agilitas THE:KIT ₹12,999–25,000"
+   ]
   }
  ],
  "caseStudyQueue": [
-  "Paytm Payments Bank and the RBI",
   "Hero and Honda's split",
   "Bisleri's near-sale to Tata",
   "Lijjat Papad's co-operative model",
@@ -635,7 +678,6 @@
   "Paper Boat and the packaged-drinks shelf"
  ],
  "hiddenGiantQueue": [
-  "Carborundum Universal",
   "Alkyl Amines Chemicals",
   "Suprajit Engineering (control cables)",
   "Sansera Engineering",
@@ -653,7 +695,6 @@
   "Carvana (used cars online)",
   "Trader Joe's (private-label grocer)",
   "Hims & Hers (telehealth brands)",
-  "Aldi (hard-discount grocer)",
   "Opendoor (instant home buying)",
   "Rocket Mortgage",
   "Venmo",
