@@ -1,9 +1,9 @@
 {
  "lastEdition": {
-  "no": 13,
-  "date": "2026-12-28"
+  "no": 14,
+  "date": "2026-12-29"
  },
- "lastMarketSession": "2026-12-24",
+ "lastMarketSession": "2026-12-28",
  "teardownDone": [
   {
    "company": "DMart (Avenue Supermarts)",
@@ -56,10 +56,17 @@
   {
    "company": "Trent (Westside and Zudio)",
    "date": "2026-12-28"
+  },
+  {
+   "company": "Paytm (One97 Communications)",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Paytm (One97 Communications)",
+   "date": "2026-12-29"
   }
  ],
  "teardownQueue": [
-  "Paytm (One97 Communications)",
   "Groww",
   "Info Edge (Naukri)",
   "HDFC Bank",
@@ -140,6 +147,14 @@
   {
    "answer": "TVS Motor",
    "date": "2026-12-28"
+  },
+  {
+   "answer": "Biocon",
+   "date": "2026-12-29"
+  },
+  {
+   "answer": "Biocon",
+   "date": "2026-12-29"
   }
  ],
  "recent": [
@@ -663,10 +678,85 @@
     "From the archive: GoMechanic 2023 revenue inflation",
     "HOKA India launch via Agilitas THE:KIT ₹12,999–25,000"
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "ids": [
+    "akasa-air-451-crore",
+    "kleenest-sharrp",
+    "unmannd-confirms",
+    "mkt-iip-november",
+    "mkt-cyient-dlm",
+    "upi-mdr-deferred",
+    "model-bit-2026",
+    "hero-honda-split",
+    "paytm",
+    "alkyl-amines",
+    "acko-ipo-solvency",
+    "tractor-supply",
+    "opp-ucb-alerts",
+    "blusmart-archive",
+    "nothing-phone-4c"
+   ],
+   "topics": [
+    "Akasa Air ₹451 cr CCPS (Amansa ₹260 cr, MITIMCo ₹140 cr, 360 ONE ₹50 cr, Pramit Jhaveri), ₹900 cr total CCPS",
+    "Kleenest $2.4M seed Sharrp Ventures, Sauce",
+    "Unmannd $5M seed confirmed (filings covered 17 Dec), Fury in service 12–24 months",
+    "November IIP 2.8% 14-month low, consumer durables −0.9% vs +22% October",
+    "Cyient DLM 20% lower circuit, FY27 guidance cut, component shortages, Syrma SGS −7.5%",
+    "UPI MDR 0.4% deferred indefinitely, Paytm 2.5 bps, payment stocks fall 24 Dec",
+    "Cabinet approves new model BIT 24 Dec, local remedies 5 to 1 year, sunset 10 years",
+    "Case study: Hero Honda split, ₹3,841.83 cr buyout, royalties",
+    "Paytm teardown",
+    "Hidden giant: Alkyl Amines Chemicals",
+    "Acko DRHP ₹1,250 cr fresh issue, solvency 1.66x, OFS by Lightspeed, Accel, Amazon",
+    "Not in India yet: Tractor Supply (skipped Rollins, Lemonade, Carvana, Trader Joe's, Hims & Hers, Opendoor, Rocket Mortgage, Venmo, Robinhood, Zillow)",
+    "Opportunity: alert-channel service for co-operative banks (RBI ₹500 SMS rule, 1 Jan 2027)",
+    "From the archive: BluSmart and Gensol, April 2025",
+    "Nothing Phone (4c) ₹23,999",
+    "Guess: Biocon"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "ids": [
+    "akasa-air-451-crore",
+    "kleenest-sharrp",
+    "unmannd-confirms",
+    "mkt-iip-november",
+    "mkt-cyient-dlm",
+    "upi-mdr-deferred",
+    "model-bit-2026",
+    "hero-honda-split",
+    "paytm",
+    "alkyl-amines",
+    "acko-ipo-solvency",
+    "tractor-supply",
+    "opp-ucb-alerts",
+    "blusmart-archive",
+    "nothing-phone-4c"
+   ],
+   "topics": [
+    "Akasa Air ₹451 cr CCPS (Amansa ₹260 cr, MITIMCo ₹140 cr, 360 ONE ₹50 cr, Pramit Jhaveri), ₹900 cr total CCPS",
+    "Kleenest $2.4M seed Sharrp Ventures, Sauce",
+    "Unmannd $5M seed confirmed (filings covered 17 Dec), Fury in service 12–24 months",
+    "November IIP 2.8% 14-month low, consumer durables −0.9% vs +22% October",
+    "Cyient DLM 20% lower circuit, FY27 guidance cut, component shortages, Syrma SGS −7.5%",
+    "UPI MDR 0.4% deferred indefinitely, Paytm 2.5 bps, payment stocks fall 24 Dec",
+    "Cabinet approves new model BIT 24 Dec, local remedies 5 to 1 year, sunset 10 years",
+    "Case study: Hero Honda split, ₹3,841.83 cr buyout, royalties",
+    "Paytm teardown",
+    "Hidden giant: Alkyl Amines Chemicals",
+    "Acko DRHP ₹1,250 cr fresh issue, solvency 1.66x, OFS by Lightspeed, Accel, Amazon",
+    "Not in India yet: Tractor Supply (skipped Rollins, Lemonade, Carvana, Trader Joe's, Hims & Hers, Opendoor, Rocket Mortgage, Venmo, Robinhood, Zillow)",
+    "Opportunity: alert-channel service for co-operative banks (RBI ₹500 SMS rule, 1 Jan 2027)",
+    "From the archive: BluSmart and Gensol, April 2025",
+    "Nothing Phone (4c) ₹23,999",
+    "Guess: Biocon"
+   ]
   }
  ],
  "caseStudyQueue": [
-  "Hero and Honda's split",
   "Bisleri's near-sale to Tata",
   "Lijjat Papad's co-operative model",
   "Satyam's fraud and rescue",
@@ -678,7 +768,6 @@
   "Paper Boat and the packaged-drinks shelf"
  ],
  "hiddenGiantQueue": [
-  "Alkyl Amines Chemicals",
   "Suprajit Engineering (control cables)",
   "Sansera Engineering",
   "Craftsman Automation",
@@ -699,6 +788,26 @@
   "Rocket Mortgage",
   "Venmo",
   "Robinhood",
-  "Zillow"
+  "Zillow",
+  "AutoZone (auto parts retail)",
+  "Fastenal (industrial supplies and vending)",
+  "The Home Depot (home-improvement superstores)",
+  "Pool Corporation (pool supplies distribution)",
+  "Floor & Decor (hard-surface flooring superstores)",
+  "Casey's General Stores (small-town convenience and fuel)",
+  "U-Haul (self-move truck rental)",
+  "RB Global (Ritchie Bros heavy-equipment auctions)",
+  "Watsco (HVAC equipment distribution)",
+  "Uline (packaging and warehouse supplies by catalogue)",
+  "AutoZone (auto parts retail)",
+  "Fastenal (industrial supplies and vending)",
+  "The Home Depot (home-improvement superstores)",
+  "Pool Corporation (pool supplies distribution)",
+  "Floor & Decor (hard-surface flooring superstores)",
+  "Casey's General Stores (small-town convenience and fuel)",
+  "U-Haul (self-move truck rental)",
+  "RB Global (Ritchie Bros heavy-equipment auctions)",
+  "Watsco (HVAC equipment distribution)",
+  "Uline (packaging and warehouse supplies by catalogue)"
  ]
 }
