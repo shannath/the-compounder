@@ -1,9 +1,9 @@
 {
  "lastEdition": {
-  "no": 14,
-  "date": "2026-12-29"
+  "no": 15,
+  "date": "2026-12-30"
  },
- "lastMarketSession": "2026-12-28",
+ "lastMarketSession": "2026-12-29",
  "teardownDone": [
   {
    "company": "DMart (Avenue Supermarts)",
@@ -62,12 +62,11 @@
    "date": "2026-12-29"
   },
   {
-   "company": "Paytm (One97 Communications)",
-   "date": "2026-12-29"
+   "company": "Groww",
+   "date": "2026-12-30"
   }
  ],
  "teardownQueue": [
-  "Groww",
   "Info Edge (Naukri)",
   "HDFC Bank",
   "Pidilite (Fevicol)",
@@ -153,8 +152,8 @@
    "date": "2026-12-29"
   },
   {
-   "answer": "Biocon",
-   "date": "2026-12-29"
+   "answer": "Royal Enfield",
+   "date": "2026-12-30"
   }
  ],
  "recent": [
@@ -718,46 +717,47 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "ids": [
-    "akasa-air-451-crore",
-    "kleenest-sharrp",
-    "unmannd-confirms",
-    "mkt-iip-november",
-    "mkt-cyient-dlm",
-    "upi-mdr-deferred",
-    "model-bit-2026",
-    "hero-honda-split",
-    "paytm",
-    "alkyl-amines",
-    "acko-ipo-solvency",
-    "tractor-supply",
-    "opp-ucb-alerts",
-    "blusmart-archive",
-    "nothing-phone-4c"
+    "masai-school-1050-crore",
+    "uppercase-series-b",
+    "atomberg-innovation-series-a",
+    "mkt-hal-outlook",
+    "mkt-rupee-ninth-day",
+    "tracxn-2026-fewer-cheques",
+    "rdi-second-cohort",
+    "bisleri-tata",
+    "groww",
+    "suprajit-engineering",
+    "longshot-capital",
+    "autozone",
+    "opp-appliance-test-lab",
+    "minus-zero",
+    "electricpe-scooters",
+    "gov-in-appstore",
+    "cider-myntra"
    ],
    "topics": [
-    "Akasa Air ₹451 cr CCPS (Amansa ₹260 cr, MITIMCo ₹140 cr, 360 ONE ₹50 cr, Pramit Jhaveri), ₹900 cr total CCPS",
-    "Kleenest $2.4M seed Sharrp Ventures, Sauce",
-    "Unmannd $5M seed confirmed (filings covered 17 Dec), Fury in service 12–24 months",
-    "November IIP 2.8% 14-month low, consumer durables −0.9% vs +22% October",
-    "Cyient DLM 20% lower circuit, FY27 guidance cut, component shortages, Syrma SGS −7.5%",
-    "UPI MDR 0.4% deferred indefinitely, Paytm 2.5 bps, payment stocks fall 24 Dec",
-    "Cabinet approves new model BIT 24 Dec, local remedies 5 to 1 year, sunset 10 years",
-    "Case study: Hero Honda split, ₹3,841.83 cr buyout, royalties",
-    "Paytm teardown",
-    "Hidden giant: Alkyl Amines Chemicals",
-    "Acko DRHP ₹1,250 cr fresh issue, solvency 1.66x, OFS by Lightspeed, Accel, Amazon",
-    "Not in India yet: Tractor Supply (skipped Rollins, Lemonade, Carvana, Trader Joe's, Hims & Hers, Opendoor, Rocket Mortgage, Venmo, Robinhood, Zillow)",
-    "Opportunity: alert-channel service for co-operative banks (RBI ₹500 SMS rule, 1 Jan 2027)",
-    "From the archive: BluSmart and Gensol, April 2025",
-    "Nothing Phone (4c) ₹23,999",
-    "Guess: Biocon"
+    "Masai School ₹37.22 cr at ₹1,050 cr valuation (Saral Incorporated VCC), FY26 revenue ₹129.5 cr vs ₹195–220 cr forecast",
+    "Uppercase ₹29.06 cr Series B (Equentis), ₹575 cr valuation vs ₹534 cr April",
+    "Atomberg Innovation ₹81.99 cr Series A Mirae and Jungle (catch-up, 24 Dec)",
+    "HAL investor-meet notes: FY27 revenue growth 10–12%, margins 28–30%, defence fourth day down",
+    "FIIs +₹4,731 cr but rupee 9th straight fall to 93.57, month-end oil dollar demand",
+    "Tracxn 2026: $11.9B flat, rounds 2,609 to 1,623, average round +62%",
+    "RDI second cohort ₹1,214 cr, 23 projects, Sarvam/Axonwise and Lohum ₹250 cr each",
+    "Case study: Bisleri's near-sale to Tata",
+    "Groww teardown",
+    "Hidden giant: Suprajit Engineering",
+    "VC desk: Longshot Capital ₹700 cr fund by Unacademy founders",
+    "Not in India yet: AutoZone (skipped Rollins, Lemonade, Carvana, Trader Joe's, Hims & Hers, Opendoor, Rocket Mortgage, Venmo, Robinhood, Zillow)",
+    "Opportunity: shared BIS test lab for small appliance makers (DPIIT order 3 Dec, 120 categories, 1 Jan 2027)",
+    "Shut down: Minus Zero wind-down 29 Dec",
+    "ElectricPe scooters ₹38,300; Gov.in AppStore; CIDER on Myntra ₹299",
+    "Guess: Royal Enfield"
    ]
   }
  ],
  "caseStudyQueue": [
-  "Bisleri's near-sale to Tata",
   "Lijjat Papad's co-operative model",
   "Satyam's fraud and rescue",
   "Nokia's rise and fall in India",
@@ -768,7 +768,6 @@
   "Paper Boat and the packaged-drinks shelf"
  ],
  "hiddenGiantQueue": [
-  "Suprajit Engineering (control cables)",
   "Sansera Engineering",
   "Craftsman Automation",
   "Praj Industries",
@@ -789,17 +788,6 @@
   "Venmo",
   "Robinhood",
   "Zillow",
-  "AutoZone (auto parts retail)",
-  "Fastenal (industrial supplies and vending)",
-  "The Home Depot (home-improvement superstores)",
-  "Pool Corporation (pool supplies distribution)",
-  "Floor & Decor (hard-surface flooring superstores)",
-  "Casey's General Stores (small-town convenience and fuel)",
-  "U-Haul (self-move truck rental)",
-  "RB Global (Ritchie Bros heavy-equipment auctions)",
-  "Watsco (HVAC equipment distribution)",
-  "Uline (packaging and warehouse supplies by catalogue)",
-  "AutoZone (auto parts retail)",
   "Fastenal (industrial supplies and vending)",
   "The Home Depot (home-improvement superstores)",
   "Pool Corporation (pool supplies distribution)",
