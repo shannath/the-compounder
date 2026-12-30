@@ -1,9 +1,9 @@
 {
  "lastEdition": {
-  "no": 15,
-  "date": "2026-12-30"
+  "no": 16,
+  "date": "2026-12-31"
  },
- "lastMarketSession": "2026-12-29",
+ "lastMarketSession": "2026-12-30",
  "teardownDone": [
   {
    "company": "DMart (Avenue Supermarts)",
@@ -64,10 +64,13 @@
   {
    "company": "Groww",
    "date": "2026-12-30"
+  },
+  {
+   "company": "Info Edge (Naukri)",
+   "date": "2026-12-31"
   }
  ],
  "teardownQueue": [
-  "Info Edge (Naukri)",
   "HDFC Bank",
   "Pidilite (Fevicol)",
   "Urban Company",
@@ -154,6 +157,10 @@
   {
    "answer": "Royal Enfield",
    "date": "2026-12-30"
+  },
+  {
+   "answer": "Bajaj Auto",
+   "date": "2026-12-31"
   }
  ],
  "recent": [
@@ -755,10 +762,48 @@
     "ElectricPe scooters ₹38,300; Gov.in AppStore; CIDER on Myntra ₹299",
     "Guess: Royal Enfield"
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "ids": [
+    "dvar-ai-pre-seed",
+    "fang-oral-honasa",
+    "smartschool-physicswallah",
+    "mkt-1475-point-swing",
+    "mkt-sagar-defence-listing",
+    "fsr-gold-loans",
+    "pw-noida-subsidy",
+    "lijjat-papad",
+    "info-edge",
+    "sansera-engineering",
+    "pe-exits-56000-crore",
+    "fastenal",
+    "opp-gold-auction-desk",
+    "june-gaming-supergaming",
+    "exp-realty-india",
+    "ojanvu-planck-2"
+   ],
+   "topics": [
+    "Dvar AI ₹47.31 cr pre-seed General Catalyst, Picus, ~₹210 cr valuation",
+    "Honasa buys 26% more of Fang Oral for ₹85 cr, to 51%, ~₹327 cr implied value",
+    "PhysicsWallah to buy up to 65.85% of SmartSchool Education in six tranches, first ≤₹43.72 cr",
+    "30 Dec: Sensex 1,475-point intraday swing, metals −2.24%, FII −₹369 cr, DII +₹2,479 cr",
+    "Sagar Defence listing at ₹105 vs ₹98, fades to ~₹99",
+    "RBI FSR Dec 2026: gold loans above ₹5 lakh 38.8% vs 17.1%, NBFC gold GNPA nearly doubled",
+    "PhysicsWallah ₹329.89 cr UP subsidy vs ₹272.55 cr Noida land payments",
+    "Case study: Lijjat Papad co-operative model",
+    "Info Edge teardown",
+    "Hidden giant: Sansera Engineering",
+    "VC desk: ₹56,000 cr PE/VC stake sales in 27 listed startups Jan–Nov 2026 (CNBC-TV18)",
+    "Not in India yet: Fastenal (skipped Rollins, Lemonade, Carvana, Trader Joe's, Hims & Hers, Opendoor, Rocket Mortgage, Venmo, Robinhood, Zillow)",
+    "Opportunity: gold-loan auction desk for small lenders (RBI 2025 auction rules, FSR stress)",
+    "Shut down: SuperGaming closes June Gaming India entity 31 Dec; eXp Realty exits India 30 Nov",
+    "Ojanvu Quantum Labs Planck 2 336-qubit cloud launch 29 Dec",
+    "Guess: Bajaj Auto"
+   ]
   }
  ],
  "caseStudyQueue": [
-  "Lijjat Papad's co-operative model",
   "Satyam's fraud and rescue",
   "Nokia's rise and fall in India",
   "Ola Electric's slide",
@@ -768,7 +813,6 @@
   "Paper Boat and the packaged-drinks shelf"
  ],
  "hiddenGiantQueue": [
-  "Sansera Engineering",
   "Craftsman Automation",
   "Praj Industries",
   "Grindwell Norton",
@@ -788,7 +832,6 @@
   "Venmo",
   "Robinhood",
   "Zillow",
-  "Fastenal (industrial supplies and vending)",
   "The Home Depot (home-improvement superstores)",
   "Pool Corporation (pool supplies distribution)",
   "Floor & Decor (hard-surface flooring superstores)",
