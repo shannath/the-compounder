@@ -1,9 +1,9 @@
 {
  "lastEdition": {
-  "no": 16,
-  "date": "2026-12-31"
+  "no": 17,
+  "date": "2027-01-01"
  },
- "lastMarketSession": "2026-12-30",
+ "lastMarketSession": "2026-12-31",
  "teardownDone": [
   {
    "company": "DMart (Avenue Supermarts)",
@@ -68,10 +68,13 @@
   {
    "company": "Info Edge (Naukri)",
    "date": "2026-12-31"
+  },
+  {
+   "company": "HDFC Bank",
+   "date": "2027-01-01"
   }
  ],
  "teardownQueue": [
-  "HDFC Bank",
   "Pidilite (Fevicol)",
   "Urban Company",
   "Meesho",
@@ -161,6 +164,10 @@
   {
    "answer": "Bajaj Auto",
    "date": "2026-12-31"
+  },
+  {
+   "answer": "Hindustan Unilever",
+   "date": "2027-01-01"
   }
  ],
  "recent": [
@@ -801,10 +808,47 @@
     "Ojanvu Quantum Labs Planck 2 336-qubit cloud launch 29 Dec",
     "Guess: Bajaj Auto"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "ids": [
+    "procmart-50-crore",
+    "drivers4me-pre-series-a",
+    "kairus-energies-seed",
+    "mkt-first-annual-loss",
+    "mkt-copper-tariff-metals",
+    "rbi-fraud-compensation",
+    "sim-binding-messaging",
+    "satyam",
+    "hdfc-bank",
+    "craftsman-automation",
+    "funding-trackers-disagree",
+    "home-depot",
+    "opp-copper-fixed-price",
+    "koo-archive",
+    "madras-hc-arattai"
+   ],
+   "topics": [
+    "ProcMart ₹50 cr (₹35 cr equity Fundamentum, ₹15 cr debt Alteria) at ₹1,235 cr reported valuation, FY26 revenue ₹772 cr",
+    "Drivers4Me $2M pre-Series A IPV, Firstport, 888VC, VC Grid",
+    "Kairus Energies ₹2.41 cr Campus Angels Network (catch-up, 28 Dec)",
+    "31 Dec: Nifty +0.92% to 25,309.90 but 2026 −3.14%, first annual loss since 2015; rupee ninth annual drop",
+    "US 15% refined copper tariff: Hindustan Copper, Hindalco rally; India refined copper exports to US ~$2M",
+    "RBI digital fraud compensation from 1 Jan 2027: RBI 65%, banks 10% each, beneficiary bank pays",
+    "SIM binding for eight messaging apps from 1 Jan 2027",
+    "Case study: Satyam fraud and 96-day rescue",
+    "HDFC Bank teardown",
+    "Hidden giant: Craftsman Automation",
+    "VC desk: Entrackr $12.9bn vs Inc42 $11.1bn vs Tracxn $11.9bn 2026 funding totals",
+    "Not in India yet: The Home Depot (skipped Rollins, Lemonade, Carvana, Trader Joe's, Hims & Hers, Opendoor, Rocket Mortgage, Venmo, Robinhood, Zillow)",
+    "Opportunity: fixed-price copper supply contracts for small wire and winding units (US copper tariff)",
+    "From the archive: Koo shutdown July 2024",
+    "Madras High Court e-services on Zoho Arattai, 21 Dec",
+    "Guess: Hindustan Unilever"
+   ]
   }
  ],
  "caseStudyQueue": [
-  "Satyam's fraud and rescue",
   "Nokia's rise and fall in India",
   "Ola Electric's slide",
   "Patanjali's rise and slowdown",
@@ -813,7 +857,6 @@
   "Paper Boat and the packaged-drinks shelf"
  ],
  "hiddenGiantQueue": [
-  "Craftsman Automation",
   "Praj Industries",
   "Grindwell Norton",
   "Kirloskar Oil Engines",
@@ -832,7 +875,6 @@
   "Venmo",
   "Robinhood",
   "Zillow",
-  "The Home Depot (home-improvement superstores)",
   "Pool Corporation (pool supplies distribution)",
   "Floor & Decor (hard-surface flooring superstores)",
   "Casey's General Stores (small-town convenience and fuel)",

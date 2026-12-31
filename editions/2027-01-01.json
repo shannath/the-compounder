@@ -1,0 +1,1154 @@
+{
+ "no": 17,
+ "date": "2027-01-01",
+ "dateLabel": "Friday 1 January 2027",
+ "lead": "rbi-fraud-compensation",
+ "alsoIn": [
+  "hdfc-bank",
+  "mkt-first-annual-loss",
+  "procmart-50-crore",
+  "satyam",
+  "home-depot",
+  "funding-trackers-disagree"
+ ],
+ "sections": [
+  {
+   "key": "who-raised",
+   "name": "Who raised",
+   "blurb": "Startups that just raised money, and what they actually do.",
+   "items": [
+    {
+     "id": "procmart-50-crore",
+     "amount": "₹50 crore (₹35 crore equity, ₹15 crore debt)",
+     "title": "ProcMart sells ₹772 crore a year of factory spares and still loses money on it; its existing investors just priced it 36% higher anyway",
+     "dek": "The Noida B2B procurement company raised ₹35 crore of equity from Fundamentum and ₹15 crore of debt from Alteria Capital, reportedly at a ₹1,235 crore post-money valuation, up from ₹910 crore. FY26 revenue rose 57% and losses rose 58%.",
+     "stat": {
+      "v": "1.6x",
+      "l": "ProcMart’s reported ₹1,235 crore valuation as a multiple of its FY26 revenue of ₹772 crore (our sum)"
+     },
+     "cos": [
+      {
+       "n": "ProcMart",
+       "u": "https://www.procmart.com/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "ProcMart buys the things factories need to keep running but rarely plan for: bearings, tools, safety gear, electricals and other maintenance, repair and operations (MRO) supplies. A plant manager orders through one platform instead of chasing dozens of local dealers, and ProcMart handles supplier selection, purchase orders and invoicing. Regulatory filings reported by Entrackr on 31 December show it allotted 3,617 Series B1 compulsorily convertible preference shares to Fundamentum at ₹96,776 each, which is the ₹35 crore of equity, plus ₹15 crore of non-convertible debentures to Alteria Capital.",
+      "The numbers behind it: operating revenue rose 57.2% to ₹772 crore in FY26 from ₹491 crore, while the loss widened 57.7% to ₹41 crore from ₹26 crore. So the loss is about 5.3% of revenue, almost exactly where it was a year earlier (our sum). Both cheques come from existing backers; Fundamentum also co-led ProcMart’s earlier $30 million Series B with Edelweiss Discovery Fund.",
+      "What makes the round interesting is who is not in it. When only insiders write the cheque and part of it is venture debt, it usually means the company wanted runway without a new lead setting the price (our reading). The 36% step-up in valuation, from ₹910 crore to ₹1,235 crore, is therefore an insider mark. MRO distribution is a thin-margin, working-capital-heavy trade, and the test for ProcMart is whether a loss that scales one-for-one with revenue ever turns, not how fast revenue grows.",
+      "One discrepancy: Dealroom lists the round as ₹35 crore (about $3.74 million), which matches the equity part only."
+     ],
+     "extra": {
+      "title": "Who puts in what",
+      "items": [
+       "Fundamentum Partnership Fund: ₹35 crore in Series B1 preference shares (existing investor)",
+       "Alteria Capital: ₹15 crore in non-convertible debentures (existing lender)"
+      ],
+      "note": "From filings as reported by Entrackr and carried by bharat.digital and The Unicorn Magazine. The valuation is reported, not disclosed by the company; the 1.6x multiple and 5.3% loss ratio are our sums."
+     },
+     "sources": [
+      {
+       "t": "Entrackr via bharat.digital (first reported the round from filings; share allotment, revenue, losses)",
+       "u": "https://bharat.digital/originals/procmart-rs-50-crore-fundamentum-alteria-series-b1-noida-dec-2026/"
+      },
+      {
+       "t": "The Unicorn Magazine (₹1,235 crore valuation, ₹910 crore previous round)",
+       "u": "https://theunicornmagazine.com/index.php/article/procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-at-rs-1-235-cr-valuation"
+      },
+      {
+       "t": "StartupFox (losses growing in step with revenue)",
+       "u": "https://startupfox.in/article/procmart-raises-50-crore-from-fundamentum-and-alteria-as-losses-grow-in-step-with-revenue"
+      },
+      {
+       "t": "Entrepreneur India (earlier $30 million Series B co-led by Fundamentum and Edelweiss Discovery Fund)",
+       "u": "https://entrepreneur.com/en-in/news-and-trends/b2b-procurement-marketplace-procmart-raises-usd-30-mn-in/472744"
+      },
+      {
+       "t": "Dealroom (lists the round as ₹35 crore, about $3.74 million)",
+       "u": "https://dealroom.co/news/185917-procmart-raises-3-74m-series-b-extension-led-by-fundamentum/"
+      },
+      {
+       "t": "ProcMart (what it sells)",
+       "u": "https://www.procmart.com/"
+      },
+      {
+       "t": "1.6x revenue multiple, 5.3% loss ratio and 36% step-up are our sums"
+      }
+     ]
+    },
+    {
+     "id": "drivers4me-pre-series-a",
+     "amount": "$2 million (about ₹18 crore)",
+     "title": "Drivers4Me raised ₹18 crore to rent out drivers, not cars, with Senco Gold and DTDC family money in the round",
+     "dek": "The Kolkata startup sends a vetted driver to drive your own car. Its pre-Series A was co-led by IPV, Firstport Capital, 888VC and VC Grid; before this it had raised only about ₹4.3 crore in eight years.",
+     "stat": {
+      "v": "~4x",
+      "l": "this round as a multiple of everything Drivers4Me raised before it (₹10.5 lakh pre-seed and ₹4.2 crore seed) (our sum)"
+     },
+     "cos": [
+      {
+       "n": "Drivers4Me (Tracxn)",
+       "u": "https://tracxn.com/d/companies/drivers4me/__P-w065-pEvkdl-J-h3unlKmenZCgupr4kinAM-CH_8g",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Drivers4Me is an app that books a background-checked driver for a car you already own, by the hour, for a daily commute or for an outstation trip. Inc42 first reported on 31 December that it raised $2 million in an all-equity pre-Series A co-led by Inflection Point Ventures, Firstport Capital, 888VC Fund and VC Grid, with family offices linked to the Goenka, JAC, Senco Gold and DTDC groups also investing. Founded in 2018 by Rajarshi Nag and Paramartha Saha, it had earlier raised ₹10.5 lakh in pre-seed money and ₹4.2 crore in seed.",
+      "The money goes to new cities, marketing, hiring and technology, and to an instant-booking product now piloting in parts of Kolkata, Hyderabad and Mangaluru; it also plans to add insurance, cleaning and servicing through partners. The company did not disclose revenue or valuation. The interesting part is the investor list: Kolkata business families backing a Kolkata consumer app is rare, and the closest funded rival, Bengaluru’s DriveU, has had the category largely to itself (our reading). The open question is supply: a driver marketplace is only as good as the number of trusted drivers free at 9 pm on a Saturday, and instant booking is exactly where that gets tested."
+     ],
+     "extra": {
+      "title": "Who puts in what",
+      "items": [
+       "Inflection Point Ventures, Firstport Capital, 888VC Fund, VC Grid: co-leads",
+       "Family offices linked to the Goenka, JAC, Senco Gold and DTDC groups: participants"
+      ],
+      "note": "Individual amounts were not disclosed. We could not confirm an official homepage for Drivers4Me from search results, so the link is its Tracxn profile."
+     },
+     "sources": [
+      {
+       "t": "Inc42 (first reported the round; co-leads, family offices, use of funds)",
+       "u": "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/"
+      },
+      {
+       "t": "Bharat Fast (all-equity round, earlier pre-seed and seed amounts, no revenue or valuation disclosed)",
+       "u": "https://bharatfast.com/english/start-up/funding/drivers4me-raises-2-million-pre-series/39633/"
+      },
+      {
+       "t": "Tracxn (founders, 2018 founding, competitors including DriveU)",
+       "u": "https://tracxn.com/d/companies/drivers4me/__P-w065-pEvkdl-J-h3unlKmenZCgupr4kinAM-CH_8g"
+      },
+      {
+       "t": "App Store listing (what the app does)",
+       "u": "https://apps.apple.com/in/app/drivers4me/id1481211328"
+      },
+      {
+       "t": "The ~4x multiple is our sum"
+      }
+     ]
+    },
+    {
+     "id": "kairus-energies-seed",
+     "amount": "₹2.41 crore",
+     "title": "Kairus Energies raised ₹2.41 crore to build battery packs that put out their own fires",
+     "dek": "The Pune company, founded in 2023, builds battery storage with thermal management and fire suppression inside the module. Campus Angels Network investors funded the whole round (catch-up: announced 28 December).",
+     "stat": {
+      "v": "₹66.6 lakh",
+      "l": "Kairus Energies’ revenue in the year to March 2025, per Tracxn"
+     },
+     "cos": [
+      {
+       "n": "Kairus Energies (Tracxn)",
+       "u": "https://tracxn.com/d/companies/kairusenergies/__K24TeOQ_-Y7uY6pKbHjmOwHSol-lbvfN_YaZaWa9gjw",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "Kairus Energies makes battery energy-storage systems for places where a battery fire is expensive or dangerous: renewable plants, factories, electric vehicles, boats and defence. Its HITCHTECH platform builds thermal management and fire suppression into the battery module itself rather than bolting them on. Founded in 2023 by Kshitij Naik, Shail Pathak and Ashay Ghogare, it raised ₹2.41 crore entirely from Campus Angels Network investors, for R&D, manufacturing and testing capacity, and certifications.",
+      "Why it made the list: small as it is, the round goes to the unglamorous part of storage, safety certification, which is what decides whether a buyer such as a solar developer or a navy contractor can use the pack at all (our reading). Tracxn shows revenue of ₹66.6 lakh for FY25, though another Tracxn page shows ₹3.49 lakh for FY24, so treat the trajectory with care. Certification, not chemistry, is the expensive step, and ₹2.41 crore will not stretch far."
+     ],
+     "extra": {
+      "title": "Who puts in what",
+      "items": [
+       "Campus Angels Network investors: the full ₹2.41 crore"
+      ],
+      "note": "We could not confirm an official homepage for Kairus Energies from search results, so the link is its Tracxn profile."
+     },
+     "sources": [
+      {
+       "t": "The Week (PTI wire; round size, founders, HITCHTECH, use of funds)",
+       "u": "https://www.theweek.in/wire-updates/business/2026/12/28/kairus-energies-raises-inr-2-41-crore-from-campus-angels-network-to-scale-advanced-battery-and-energy-storage-technologies.html"
+      },
+      {
+       "t": "SolarQuarter (round details, 29 December)",
+       "u": "https://solarquarter.com/2026/12/29/kairus-energies-raises-%e2%82%b92-41-crore-to-scale-advanced-battery-and-energy-storage-solutions/"
+      },
+      {
+       "t": "Tracxn (FY25 revenue, incorporation in 2023)",
+       "u": "https://tracxn.com/d/companies/kairusenergies/__K24TeOQ_-Y7uY6pKbHjmOwHSol-lbvfN_YaZaWa9gjw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "markets",
+   "name": "Markets desk",
+   "blurb": "Yesterday on Dalal Street: what actually moved, and why it matters.",
+   "session": "Thursday 31 December",
+   "headline": "The Nifty rose 0.9% on the last day of 2026 and still ended the year down 3.1%, its first annual loss since 2015",
+   "dek": "A US tariff on refined copper lifted metal stocks 2.2% even though India barely sells refined copper to America. Underneath the rally, mid and small caps closed lower.",
+   "strip": [
+    {
+     "n": "Nifty 50",
+     "v": "25,309.90",
+     "c": 0.92
+    },
+    {
+     "n": "Sensex",
+     "v": "82,249.19",
+     "c": 0.86
+    },
+    {
+     "n": "Nifty Midcap 100",
+     "v": "",
+     "c": -0.34
+    },
+    {
+     "n": "Nifty Smallcap 100",
+     "v": "",
+     "c": -0.89
+    },
+    {
+     "n": "Foreign investors (cash)",
+     "v": "+₹1,493 cr",
+     "flow": 1
+    },
+    {
+     "n": "Indian institutions (cash)",
+     "v": "+₹1,283 cr",
+     "flow": 1
+    },
+    {
+     "n": "Bank Nifty",
+     "v": "",
+     "c": 0.49
+    },
+    {
+     "n": "USD/INR",
+     "v": "93.45"
+    }
+   ],
+   "sectors": [
+    {
+     "n": "Metal",
+     "c": 2.15
+    },
+    {
+     "n": "Realty",
+     "c": 1.98
+    },
+    {
+     "n": "Auto",
+     "c": 1.46
+    },
+    {
+     "n": "Financial Services",
+     "c": 1.29
+    },
+    {
+     "n": "Bank",
+     "c": 0.49
+    },
+    {
+     "n": "Pharma",
+     "c": -1.05
+    }
+   ],
+   "sectorNote": "Index closes from Zee Business and DSIJ, which agree; Business Today’s year-end piece gives a lower Nifty close (25,260.40), which we think is an intraday figure. Midcap and Smallcap from Business Standard’s closing report; an ANI report has both up slightly, so treat their direction with care. Metal, Realty, Auto and Financial Services from DSIJ; Bank Nifty and Pharma from Univest. Flows are provisional NSE figures from Quantsapp, a single source we could not cross-check. The rupee close is from PTI.",
+   "stories": [
+    {
+     "id": "mkt-first-annual-loss",
+     "title": "2026 broke a ten-year run: the Nifty fell 3.1% for the year after peaking at 26,373 on 5 January",
+     "dek": "The year’s best close came in its first week. The Sensex lost 2,971 points, or 3.5%, for the year, and the rupee fell 3.9%, its ninth annual drop in a row.",
+     "stat": {
+      "v": "−3.14%",
+      "l": "Nifty 50’s change in calendar 2026, its first yearly fall since 2015"
+     },
+     "cos": [],
+     "body": [
+      "The last session was a good one: the Sensex rose 702.77 points to 82,249.19 and the Nifty 231.25 points to 25,309.90. It did not rescue the year. The Nifty ended 2026 down 3.14% and the Sensex down 3.48%, both their first annual loss since 2015, after ten straight years of gains. The Nifty’s record high of 26,373.20 came on 5 January, so investors who bought in the first week of the year are about 4% under water on the index (our arithmetic).",
+      "The main drag was foreign money. SEBI’s own annual data show foreign portfolio investors pulled a record ₹1,80,832 crore out of Indian equities in the year to March 2026 alone. Calendar-year tallies from different trackers range widely, from about ₹1 lakh crore to well over ₹2 lakh crore, so we are not picking one. Kotak Neo’s year-end wrap blames foreign selling and crude prices; the rupee ended the year at 93.45 to the dollar, down 3.9%, after touching nearly 97.",
+      "Why an Indian investor should care: domestic institutions bought heavily all year, which is why a record foreign exit produced a 3% fall rather than a crash (our reading). The flip side is that Indian savings, mostly SIP money, now set the floor under the market. 2027 starts with foreign funds as small buyers again, a provisional +₹1,493 crore on 31 December, so the December-quarter results due from mid-January matter more than flows (our reading)."
+     ],
+     "sources": [
+      {
+       "t": "Free Press Journal (2026 finale, first annual loss in 11 years, Sensex −2,971.41 points)",
+       "u": "https://www.freepressjournal.in/business/sensex-surges-703-points-in-2026-finale-benchmark-indices-suffer-first-annual-loss-in-11-years"
+      },
+      {
+       "t": "Multibagg (Nifty −3.14% for 2026, record high 26,373.20 on 5 January)",
+       "u": "https://www.multibagg.ai/market-pulse/articles/nifty-ends-winning-streak-2026"
+      },
+      {
+       "t": "Zee Business (31 December closing figures)",
+       "u": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-jumps-703-points-nifty-reclaims-25300-on-2026s-last-trading-day-407955"
+      },
+      {
+       "t": "SEBI annual report, chapter 6 (record ₹1,80,832 crore FPI equity outflow in FY26)",
+       "u": "https://www.sebi.gov.in/reports-and-statistics/publications/aug-2026/Chapter%2006.pdf"
+      },
+      {
+       "t": "Kotak Neo (foreign selling and crude as the year’s drags)",
+       "u": "https://www.kotakneo.com/news/market-news/nifty-worst-calendar-year-in-15-years-as-foreign-selling-rises-crude-prices/"
+      },
+      {
+       "t": "ThePrint (PTI; rupee ends 2026 at 93.46, ninth annual drop)",
+       "u": "https://theprint.in/economy/rupee-ends-2026-at-93-46-us-dollar-registers-ninth-annual-drop/3141387/"
+      },
+      {
+       "t": "Deccan Herald (rupee at 93.45, down 3.90%, range from about 89 to nearly 97)",
+       "u": "https://www.deccanherald.com/business/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop-4273415"
+      },
+      {
+       "t": "Business Today (lower close of 25,260.40, likely intraday; decade-long streak ends)",
+       "u": "https://www.businesstoday.in/markets/stocks/story/nifty-sensex-end-decade-long-winning-streak-in-2026-what-went-wrong-whats-ahead-576620-2026-12-31"
+      },
+      {
+       "t": "Quantsapp (provisional flows for 31 December)",
+       "u": "https://www.quantsapp.com/fii-dii"
+      },
+      {
+       "t": "The ~4% gap from the January peak is our arithmetic"
+      }
+     ]
+    },
+    {
+     "id": "mkt-copper-tariff-metals",
+     "title": "A US copper tariff that barely touches Indian exports lifted Hindustan Copper as much as 10% and Hindalco 4%",
+     "dek": "The US will charge 15% on refined copper imports from 1 January and 30% from 2028. India sold the US only about $2 million of refined copper in 2024; the rally was about the global price, not Indian sales.",
+     "stat": {
+      "v": "$2 million",
+      "l": "India’s refined copper and alloy exports to the US in 2024, out of $329 million of copper exports to the US"
+     },
+     "cos": [
+      {
+       "n": "Hindustan Copper",
+       "u": "https://www.screener.in/company/HINDCOPPER/",
+       "k": "screener"
+      },
+      {
+       "n": "Hindalco",
+       "u": "https://www.screener.in/company/HINDALCO/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "A US proclamation puts a 15% duty on refined copper, cathodes, wire bars, billets and some unwrought alloys from 1 January 2027, doubling to 30% from 1 January 2028. Copper jumped on the news; Gujarat Samachar reported MCX copper up as much as 6%. The Nifty Metal index rose 2.15%, Hindustan Copper as much as 10% during the day, and Hindalco closed up 3.87%, making it the third-best Nifty stock of the day.",
+      "The mechanism: the think tank GTRI says the direct hit to India is minimal, because India’s refined copper exports to the US are negligible, about $2 million of $329 million of copper exports in 2024 by UN data. What a tariff does do is pull metal into the US ahead of each step-up and lift prices elsewhere, which helps a miner like Hindustan Copper, whose ore is worth more at a higher price, more than a smelter, whose margin is the gap between ore and metal (our reading). One analyst note made the same point about Hindalco, whose copper arm mainly smelts and refines.",
+      "Who loses: Indian users of copper, cable and wire makers, appliance and motor makers, pay more for their main input. Big cable makers pass costs on within weeks; small ones often cannot, which is the idea in today’s Opportunities."
+     ],
+     "sources": [
+      {
+       "t": "Gujarat Samachar (US 15% refined copper tariff; MCX copper up as much as 6%; metal and cable stocks surge)",
+       "u": "https://english.gujaratsamachar.com/news/business/us-copper-tariff-triggers-global-price-rally-mcx-copper-jumps-6percent-indian-metal-and-cable-stocks-surge-39958144044"
+      },
+      {
+       "t": "National Herald (15% from January 2027, doubling in 2028; products covered)",
+       "u": "https://www.nationalheraldindia.com/business/trump-imposes-15-tariff-on-refined-copper-imports-to-double-duty-in-2028"
+      },
+      {
+       "t": "Kashmir Reader (GTRI: India impact likely minimal)",
+       "u": "https://kashmirreader.com/2027/01/01/trump-imposes-15-tariff-on-refined-copper-imports-from-jan-2027-india-impact-likely-minimal/"
+      },
+      {
+       "t": "Trading Economics (UN COMTRADE: $329.43 million of copper exports to the US in 2024)",
+       "u": "https://tradingeconomics.com/india/exports/united-states/copper"
+      },
+      {
+       "t": "Moneycontrol via TradingView (Hindustan Copper and Hindalco moves; Hindalco’s copper arm is smelting and refining)",
+       "u": "https://www.tradingview.com/news/moneycontrol:322653ffc094b:0-hindustan-copper-shares-surge-10-hindalco-jumps-5-as-trump-s-tariffs-send-copper-prices-soaring/"
+      },
+      {
+       "t": "Angel One (Hindalco +3.87% at close)",
+       "u": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-31-2026-bse-and-bajaj-auto-gain-while-ultratech-drops-over-3"
+      },
+      {
+       "t": "DSIJ (Nifty Metal +2.15%)",
+       "u": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-sensex-gains-nearly-1-metal-realty-and-auto-stocks-lead-rally-61311"
+      }
+     ]
+    }
+   ],
+   "tidbits": [
+    {
+     "t": "Breadth was weaker than the headline: Business Standard reports the Nifty Midcap 100 down 0.34% and Smallcap 100 down 0.89% while the Nifty rose 0.92%. An ANI report has both slightly up; we use Business Standard’s.",
+     "s": {
+      "t": "Business Standard (closing report, 31 December)",
+      "u": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+     }
+    },
+    {
+     "t": "BSE (+4.64%) and Bajaj Auto (+4.23%) led the Nifty and Sensex gainers; we found no company-specific news for either. UltraTech Cement fell 3.38%, the worst Nifty stock; we found no company news to explain it.",
+     "s": {
+      "t": "Angel One (top gainers and losers; UltraTech’s fall)",
+      "u": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-31-2026-bse-and-bajaj-auto-gain-while-ultratech-drops-over-3"
+     }
+    },
+    {
+     "t": "The rupee gained 26 paise on the day to 93.45 but finished 2026 down 3.9%, its ninth straight annual fall.",
+     "s": {
+      "t": "Deccan Herald (PTI)",
+      "u": "https://www.deccanherald.com/business/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop-4273415"
+     }
+    },
+    {
+     "t": "Coming up: from 1 January, SIM binding for messaging apps, the RBI’s digital-fraud compensation scheme and the revised Kisan Credit Card rules take effect (see Explained). Markets are open on Friday 1 January.",
+     "s": {
+      "t": "ETV Bharat (new rules from January 2027)",
+      "u": "https://www.etvbharat.com/en/business/new-rules-from-january-2027-income-tax-act-bank-sms-alerts-fraud-compensation-and-more-enn26123104114"
+     }
+    }
+   ],
+   "sources": []
+  },
+  {
+   "key": "explained",
+   "name": "Explained",
+   "blurb": "The week’s business news, and the hidden reason behind it.",
+   "items": [
+    {
+     "id": "rbi-fraud-compensation",
+     "title": "From today the RBI pays 65% of a digital-fraud victim’s compensation, and the bank that received the stolen money pays 10%",
+     "dek": "Victims of small online frauds can get 85% of their loss back, up to ₹25,000, once in a lifetime, if they report within five days. The detail that matters is the 10% charged to the beneficiary bank, the one holding the mule account.",
+     "stat": {
+      "v": "₹2,941",
+      "l": "what the beneficiary bank pays on a maximum ₹25,000 claim; the RBI pays ₹19,118 and the victim’s bank ₹2,941"
+     },
+     "cos": [],
+     "body": [
+      "The rules, finalised by the RBI in June and deferred to 1 January 2027: an individual or sole proprietor who loses up to ₹50,000 to a digital banking fraud gets 85% of the net loss or ₹25,000, whichever is lower, once in their lifetime. They must report it within five calendar days to both their bank and the national cyber-crime helpline (1930) or portal, and must not have been grossly negligent. The scheme covers frauds in the year from 1 January 2027 only. Losses above ₹50,000 are not covered at all.",
+      "Who pays is the interesting part. The RBI bears 65% of the compensation, the victim’s own bank 10% and the beneficiary bank, where the stolen money landed, 10%. At the cap, that is ₹19,118, ₹2,941 and ₹2,941; any money later recovered is shared back in the same proportions. The ₹29,412 threshold you may see quoted is simply the loss at which 85% hits ₹25,000 (our arithmetic).",
+      "The hidden reason: charging the receiving bank turns every fraud into a small bill for whoever opened the mule account the money passed through (our reading). Most of the cost still sits with the RBI, so the per-case sting is small, but it is recurring and traceable by bank. It lands just as the RBI says its own mule-detection tool, MuleHunter.ai, is running in 31 banks as of 11 December, with co-operative banks next. Expect banks that score badly on beneficiary-side payouts to tighten account opening for exactly the low-balance customers financial inclusion wanted in (our reading)."
+     ],
+     "sources": [
+      {
+       "t": "Business Standard (RBI finalises framework; ₹25,000 cap; June 2026)",
+       "u": "https://www.business-standard.com/industry/banking/rbi-finalises-fraud-compensation-framework-for-victims-of-digital-fraud-126062401240_1.html"
+      },
+      {
+       "t": "Moneylife (rollout deferred to 1 January 2027; one-year window)",
+       "u": "https://www.moneylife.in/article/rbi-notifies-digital-fraud-compensation-rules-gives-banks-more-time-delays-rollout/80882.html"
+      },
+      {
+       "t": "Upstox (cost split: RBI 65%, customer’s bank 10%, beneficiary bank 10%; ₹19,118 and ₹2,941 at the cap)",
+       "u": "https://upstox.com/news/personal-finance/latest-updates/rbi-s-digital-fraud-compensation-rules-2026-how-will-bank-customers-get-25-000-or-more-explained/article-195942/"
+      },
+      {
+       "t": "Daily Financial (five-day reporting to bank and 1930)",
+       "u": "https://dailyfinancial.in/rbi-digital-fraud-rules-from-january-1-2027-how-much-compensation-can-you-claim-and-what-must-you-do-within-5-days/"
+      },
+      {
+       "t": "Business Standard (MuleHunter.ai deployed in 31 banks as of 11 December)",
+       "u": "https://www.business-standard.com/finance/news/rbi-s-ai-tool-to-detect-mule-accounts-deployed-in-31-banks-says-report-126122800932_1.html"
+      },
+      {
+       "t": "The ₹29,412 threshold check is our arithmetic"
+      }
+     ]
+    },
+    {
+     "id": "sim-binding-messaging",
+     "title": "WhatsApp accounts used to keep working after the SIM was thrown away. From today, new accounts on eight apps cannot",
+     "dek": "The telecom department’s SIM-binding rule ties new messaging accounts to a SIM that must stay in the phone. Existing accounts face automated checks, and laptops keep working through a linked phone.",
+     "stat": {
+      "v": "8",
+      "l": "messaging apps covered: WhatsApp, Telegram, Signal, Snapchat, ShareChat, Josh, JioChat and Zoho’s Arattai"
+     },
+     "cos": [],
+     "body": [
+      "The rule: from 1 January 2027, new accounts on the eight apps must be created with SIM binding, meaning the account works only while the SIM it was registered with is in the device. For accounts that existed on 31 December, the telecom department’s 12 December statement says platforms will run automated checks and can restrict accounts in phases if checks fail, with notices and support. An earlier report in Business Standard said compliance would be voluntary for existing users, so the exact treatment of old accounts is still muddy. Web versions on laptops keep working once linked to the SIM-bound phone; the computer needs no SIM.",
+      "The hidden reason is in the government’s own justification: an app account kept working after its SIM was removed, deactivated or taken abroad. That let scam call centres operate Indian-looking WhatsApp numbers from outside India long after the SIM, and its KYC, had gone, powering ‘digital arrest’ and impersonation frauds. Binding the account to a live SIM makes the telecom operator’s identity check do the work the apps never did (our reading).",
+      "Who bears the cost: travellers and Indians abroad who swap SIMs, and small businesses that run WhatsApp on a shop tablet with no SIM (our reading). The original 2025 order demanded a web logout every six hours; that was later replaced by risk-based logouts, which is the concession that keeps office use workable."
+     ],
+     "sources": [
+      {
+       "t": "Business Standard (DoT: SIM binding for new accounts from 1 January)",
+       "u": "https://www.business-standard.com/india-news/whatsapp-telegram-to-enforce-sim-binding-for-new-accounts-from-jan-1-dot-126121200831_1.html"
+      },
+      {
+       "t": "Daily Excelsior (phased rollout and automated checks for existing users; web access rule)",
+       "u": "https://www.dailyexcelsior.com/dot-mandates-sim-binding-for-new-messaging-app-accounts-from-jan-1-existing-users-get-phased-rollout/"
+      },
+      {
+       "t": "Business Standard explainer (earlier report of voluntary compliance for existing users)",
+       "u": "https://www.business-standard.com/technology/tech-news/explained-what-is-sim-binding-and-what-does-it-mean-for-consumers-126121100757_1.html"
+      },
+      {
+       "t": "AIR News (2025 order)",
+       "u": "https://www.newsonair.gov.in/dot-mandates-sim-binding-for-messaging-apps-to-curb-digital-fraud"
+      },
+      {
+       "t": "Greater Kashmir (the eight apps; government’s reason: accounts working after the SIM is removed, deactivated or taken abroad; digital-arrest frauds)",
+       "u": "https://www.greaterkashmir.com/national/dot-mandates-sim-binding-for-new-messaging-app-accounts-from-jan-1-12903538"
+      },
+      {
+       "t": "Outlook Money (six-hour logout replaced by risk-based logouts)",
+       "u": "https://www.outlookmoney.com/personal-finance/sim-binding-for-whatsapp-telegram-mandatory-from-january-1-2027-to-curb-cyber-fraud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "case-study",
+   "name": "Business case study",
+   "blurb": "One company each issue: how it won, or where it went wrong.",
+   "items": [
+    {
+     "id": "satyam",
+     "title": "Satyam’s ₹7,000 crore fraud was exposed by shareholders who hated a family deal, and the company was sold 96 days after the confession",
+     "dek": "On 16 December 2008 Satyam’s board approved a $1.6 billion purchase of two companies run by its founder’s family. Investors forced it back within hours. Three weeks later Ramalinga Raju confessed that most of the cash on the books did not exist.",
+     "stat": {
+      "v": "96 days",
+      "l": "from Raju’s confession on 7 January 2009 to the auction that gave Tech Mahindra control on 13 April 2009 (our arithmetic)"
+     },
+     "cos": [
+      {
+       "n": "Tech Mahindra",
+       "u": "https://www.screener.in/company/TECHM/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "In 2008 Satyam Computer Services was one of India’s best-known IT services companies. On 16 December its board approved buying Maytas Properties for about $1.3 billion and Maytas Infra for about $300 million, both controlled by the family of founder B. Ramalinga Raju. Institutional shareholders revolted, the share price collapsed, and the deal was cancelled within about 12 hours.",
+      "The deal made sense only in hindsight. On 7 January 2009 Raju resigned with a letter admitting the accounts had been inflated by roughly ₹7,000 crore, largely through cash and bank balances that did not exist; estimates of the total vary up to about ₹7,800 crore. The Maytas purchase, he wrote, was a last attempt to “fill the fictitious assets with real ones”, swapping imaginary cash for real land and projects owned by his family.",
+      "What failed: the auditors signed off on bank balances that did not exist, and the independent directors approved a related-party deal worth more than the company’s real cash. The director who had served longest resigned on 25 December, taking moral responsibility for not objecting. The alarm came not from any of the paid watchdogs but from shareholders who simply did not want their company buying a property developer.",
+      "What worked was the rescue. The government dissolved the board on 11 January and appointed its own directors, who ran an open auction. Tech Mahindra bid ₹58 a share against Larsen & Toubro’s ₹49.50 and Wilbur Ross’s ₹20, and on 13 April took a 31% stake for about $351 million, 96 days after the confession (our arithmetic).",
+      "Satyam was renamed Mahindra Satyam in June 2009 and merged into Tech Mahindra on 24 June 2013. Raju and ten others were convicted on 10 April 2015. We read the Companies Act 2013’s tighter rules on independent directors, auditor rotation and minority-shareholder approval of related-party deals as Satyam’s direct legacy.",
+      "We think the lesson is about where fraud gets caught. The safeguards built after Satyam lean on auditors and independent directors, the two groups that missed it. What actually broke the fraud open was a vote of no confidence by ordinary shareholders against a related-party deal, which is why today’s rule that minority shareholders approve such deals is the most valuable thing Satyam left behind. And the speed of the sale, three months from confession to new owner, is a big reason there was still a business left to buy (our reading)."
+     ],
+     "sources": [
+      {
+       "t": "Wikipedia, Satyam scandal (timeline, confession, board dissolved, Tech Mahindra 31% on 13 April 2009, conviction)",
+       "u": "https://www.wikipedia.org/wiki/Satyam_scandal"
+      },
+      {
+       "t": "Wikipedia, Maytas (deal values of about $1.3 billion and $300 million)",
+       "u": "https://en.wikipedia.org/wiki/Maytas"
+      },
+      {
+       "t": "Dawn (deal called off after shareholder opposition)",
+       "u": "https://www.dawn.com/news/335217/acquisition-deal-called-off-on-shareholders"
+      },
+      {
+       "t": "Knowledge at Wharton (governance failures; confession letter)",
+       "u": "https://knowledge.wharton.upenn.edu/article/scandal-at-satyam-truth-lies-and-corporate-governance/"
+      },
+      {
+       "t": "Business Standard (Tech Mahindra ₹58, L&T ₹49.50, Wilbur Ross ₹20)",
+       "u": "https://www.business-standard.com/article/companies/-satyam-saga-ends-on-a-happy-note-109041400007_1.html"
+      },
+      {
+       "t": "Business Standard (independent directors’ role under the lens)",
+       "u": "https://www.business-standard.com/article/economy-policy/independent-directors-role-under-lens-post-satyam-109010501104_1.html"
+      },
+      {
+       "t": "Computerworld (Mahindra Satyam merged into Tech Mahindra)",
+       "u": "https://www.computerworld.com/article/1404606/revived-satyam-merged-into-parent-tech-mahindra.html"
+      },
+      {
+       "t": "PCWorld (Raju found guilty, April 2015)",
+       "u": "https://www.pcworld.com/article/426858/indian-outsourcer-satyams-founder-guilty-of-accounting-fraud-court-rules.html"
+      },
+      {
+       "t": "The 96-day count is our arithmetic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "teardown",
+   "name": "Business model teardown",
+   "blurb": "One company a day, taken apart: who pays whom, what one unit earns, and what could break it.",
+   "item": {
+    "id": "hdfc-bank",
+    "company": "HDFC Bank",
+    "ticker": "NSE: HDFCBANK",
+    "cos": [
+     {
+      "n": "HDFC Bank",
+      "u": "https://www.screener.in/company/HDFCBANK/",
+      "k": "screener"
+     }
+    ],
+    "title": "HDFC Bank keeps ₹40 of every ₹100 it earns as profit, but three years after swallowing HDFC Ltd it is still paying up for deposits",
+    "dek": "India’s largest private bank made ₹19,510 crore in July–September 2026. Deposits grew 18.8% and loans 16.3%, yet profit rose only 4.7%, because the merger left it short of cheap money and margins fell to 3.16%.",
+    "stat": {
+     "v": "3.16%",
+     "l": "net interest margin on total assets in July–September 2026, against 3.38% in January–March 2026"
+    },
+    "facts": [
+     {
+      "l": "Net profit (standalone)",
+      "v": "₹19,510 cr",
+      "n": "Q2 FY27, up 4.7%; FY26 about ₹74,671 cr, up about 10.9%"
+     },
+     {
+      "l": "Net interest income",
+      "v": "₹34,619 cr",
+      "n": "Q2 FY27, up 9.7%"
+     },
+     {
+      "l": "Deposits",
+      "v": "₹33.27 lakh cr",
+      "n": "September 2026, up 18.8%; current and savings share 31.6%"
+     },
+     {
+      "l": "Gross advances",
+      "v": "₹32.2 lakh cr",
+      "n": "September 2026, up 16.3%"
+     },
+     {
+      "l": "Cost-to-income",
+      "v": "39.1%",
+      "n": "Q2 FY27; credit cost 0.44%; gross bad loans 1.11%"
+     },
+     {
+      "l": "Credit-to-deposit ratio",
+      "v": "~96%",
+      "n": "September 2026, down from about 110% after the July 2023 merger"
+     }
+    ],
+    "money": {
+     "title": "Follow ₹100 of HDFC Bank’s operating income (July–September 2026): where it goes",
+     "rows": [
+      {
+       "l": "Staff, branches and other operating costs",
+       "v": 39.1
+      },
+      {
+       "l": "Provisions for bad loans",
+       "v": 7.4
+      },
+      {
+       "l": "Tax",
+       "v": 13.3
+      },
+      {
+       "l": "Net profit",
+       "v": 40.2
+      }
+     ],
+     "note": "Our sums from reported figures. Operating income of about ₹48,517 crore is operating expenses of ₹18,970 crore divided by the 39.1% cost-to-income ratio; it is about 71% net interest income (₹34,619 crore) and 29% fees, treasury and other income (about ₹13,898 crore, the remainder). Provisions are ₹3,570 crore and profit ₹19,510 crore; tax (about ₹6,467 crore) is the remainder. The rows add to 100."
+    },
+    "parts": [
+     {
+      "h": "The short version",
+      "body": [
+       "HDFC Bank borrows from about 10 crore customers through deposits and lends the money to households and companies: home loans, car loans, credit cards, personal loans, working capital. It earns the gap between what it charges borrowers and what it pays depositors, plus fees from cards, payments and distributing insurance and funds. In July–September 2026 that gap, net interest income, was ₹34,619 crore and made up about 71% of operating income (our sum).",
+       "It runs 9,694 branches, about half of them in semi-urban and rural towns, and earns about ₹1.8 of profit a year on every ₹100 of assets, a return on assets that still beats most of its peers."
+      ]
+     },
+     {
+      "h": "Where it came from",
+      "body": [
+       "HDFC Bank was set up in 1994 as the banking arm of HDFC Ltd, India’s biggest mortgage lender. For 25 years it compounded on one formula: gather cheap current and savings deposits through branches, lend mostly to retail customers and salaried employees at good spreads, and keep bad loans near 1%.",
+       "The big bet came on 1 July 2023, when the parent merged into the bank in a deal valued at about $40 billion. The bank gained the country’s best mortgage book overnight, and the chance to sell cards, deposits and car loans to millions of home-loan customers. It also inherited HDFC Ltd’s funding, which was bonds and borrowings rather than deposits."
+      ]
+     },
+     {
+      "h": "How the money moves",
+      "body": [
+       "Depositors are paid about 4.4% on average for funds (the cost of funds), and the bank earns about 7.7% on its assets. The difference, after the share of assets that earns nothing, is the net interest margin: 3.16% of total assets, or 3.32% of interest-earning assets, in the September quarter. Fees, treasury gains and other income add the rest of revenue; treasury income fell about 67% that quarter, one reason profit lagged.",
+       "On the cost side, every ₹100 of operating income pays about ₹39 for staff, branches and technology, ₹7 for bad-loan provisions and ₹13 in tax, leaving ₹40 of profit (our sums)."
+      ]
+     },
+     {
+      "h": "One ₹100 of assets",
+      "body": [
+       "Take ₹100 of the bank’s average assets for a year. It earns about ₹3.16 in net interest and about ₹1.27 in other income, ₹4.43 in all. Operating costs take about ₹1.73, provisions about ₹0.33 and tax about ₹0.59, leaving about ₹1.78 of profit (all our arithmetic from the quarter’s ratios, annualised). That is close to the 1.85% return on assets reported for April–June.",
+       "The lever that moved most since the merger is the first number. Its margin on interest-earning assets was 3.53% in January–March 2026 and 3.32% by September; the inherited HDFC Ltd book came funded with bonds at higher cost, and the bank has been replacing them with deposits, often term deposits that cost more than savings accounts. Term deposits grew 22.8% in the year to September, while current and savings deposits grew only 10.8%."
+      ]
+     },
+     {
+      "h": "The flywheel",
+      "body": [
+       "What compounds is the deposit franchise: about 10 crore customers, a branch in 4,175 towns and cities, and a brand that savers trust, which lets HDFC Bank raise money more cheaply than most rivals (our reading). Cheap money funds safe retail loans; safe loans keep credit costs near 0.4%; low credit costs let it price competitively and still earn a high return, which funds more branches.",
+       "It is hard to copy because deposits are sticky and slow: a rival cannot buy ten crore salary accounts. The merger was a bet that the mortgage customer is the best entry point for everything else, and management says retail deposits under ₹3 crore rose from 31% to about 47% of new deposits in FY26."
+      ]
+     },
+     {
+      "h": "What could break it",
+      "body": [
+       "The cost of funds. The credit-to-deposit ratio peaked at about 110% after the merger and is about 96% now; management once spoke of getting below 90%, and S&P estimates about 94% by March 2027. Every month that ratio stays high, the bank competes for term deposits at higher rates, and the share of cheap current and savings money has slipped from 34% to 31.6% in a year.",
+       "Second, return on equity: S&P puts it at about 14% in FY26 against about 17% before the merger, and a new chief executive is under pressure to restore it. Third, the shift of household savings into mutual funds and stocks makes every bank’s deposits dearer, and HDFC Bank, with the largest gap to close, feels it most (our reading)."
+      ]
+     }
+    ],
+    "verdict": "HDFC Bank is still a superb lender: bad loans at 1.11%, credit costs at 0.44% and costs under 40% of income. What it is not, yet, is the cheap-money machine it was before July 2023. Profit growth of 4.7% on 16% loan growth is the price of funding a mortgage book with term deposits. We think the stock’s next leg depends on one number, the share of current and savings deposits, and until that turns back up from 31.6%, the bank is a 14% return-on-equity business priced on its 17% past.",
+    "watch": [
+     "Current and savings deposit share: 31.6% in September 2026; a turn back towards 34% would mean cheaper money",
+     "Net interest margin on total assets: management called 3.16% the bottom; anything lower breaks that claim",
+     "Credit-to-deposit ratio against S&P’s 94% estimate for March 2027",
+     "Credit cost: 0.44% now; unsecured retail and card losses would show up here first"
+    ],
+    "sources": [
+     {
+      "t": "Business Standard (Q2 FY27: profit ₹19,510 crore, NII ₹34,619 crore)",
+      "u": "https://www.business-standard.com/companies/quarterly-results/hdfc-bank-q2fy27-result-net-profit-rises-4-7-to-19-510-cr-nii-up-9-7-126101700465_1.html"
+     },
+     {
+      "t": "HDFC Bank Q2 FY27 earnings presentation (primary)",
+      "u": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-2/q2fy27-earnings-presentation.pdf"
+     },
+     {
+      "t": "AlgoFinders (deposits ₹33.27 lakh crore, term deposits +22.8%, CASA +10.8% at 31.6%, advances ₹32.2 lakh crore, NIM 3.16%/3.32%, CD ratio about 96%)",
+      "u": "https://algofinders.com/hdfc-bank-q2-fy27-results-profit-rises-4-7-deposits-jump-19-as-asset-quality-improves/"
+     },
+     {
+      "t": "Way2Wealth research note (cost-to-income 39.1%, opex ₹18,970 crore, provisions ₹3,570 crore)",
+      "u": "https://www.way2wealth.com/Reports/RR21102026fdd06.pdf"
+     },
+     {
+      "t": "Wealthstar (credit cost 0.44%; treasury income)",
+      "u": "https://wealthstar.in/news/hdfc-bank-q2-fy27-net-profit-rs-19510-crore-up-4-7-percent-nii-up-9-7-percent/"
+     },
+     {
+      "t": "Investing.com (CASA 32% against 34% a year earlier; margins stabilising)",
+      "u": "https://www.investing.com/news/company-news/hdfc-bank-q2-fy27-slides-deposits-surge-19-margins-stabilize-93CH-4955409"
+     },
+     {
+      "t": "Multibagg (FY26 profit and deposit growth; Q4 NIM 3.38%)",
+      "u": "https://www.multibagg.ai/market-pulse/articles/hdfc-bank-fy26-results-deposits-cmr5uo2q4eg1xmr0jpy4bicfv"
+     },
+     {
+      "t": "Cofacto (Q1 FY27: RoA 1.85%, yield on assets 7.7%, cost of funds 4.4%)",
+      "u": "https://cofacto.ai/market-news/hdfcbank-q1-fy27-earnings-preview"
+     },
+     {
+      "t": "ICRA rating rationale (CD ratio 95% in March 2026; margin compression)",
+      "u": "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/143772"
+     },
+     {
+      "t": "HDFC Bank press release (merger effective 1 July 2023)",
+      "u": "https://www.hdfc.bank.in/press-release/2023/q2/hdfc-ltd-to-merge-into-hdfc-bank-effective-july-1-2023"
+     },
+     {
+      "t": "CNBC (about $40 billion merger)",
+      "u": "https://www.cnbc.com/2023/07/03/indias-hdfc-bank-completes-40-billion-merger-with-mortgage-lender-hdfc.html"
+     },
+     {
+      "t": "Business Standard (CD ratio surged to 110% after merger)",
+      "u": "https://www.business-standard.com/amp/finance/news/hdfc-bank-lower-cd-ratio-strong-deposit-growth-jagdishan-125071400793_1.html"
+     },
+     {
+      "t": "S&P Global (new CEO; RoE about 14% in FY26 against about 17% pre-merger; CD ratio estimate 94.24%)",
+      "u": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/10/hdfc-bank-s-new-ceo-faces-test-of-restoring-investor-confidence-107315722"
+     },
+     {
+      "t": "Business Today (9,694 branches across 4,175 cities and towns, June 2026)",
+      "u": "https://www.businesstoday.in/markets/stocks/story/hdfc-bank-q1-results-net-profit-rises-5-to-rs-19060-crore-nii-up-6-7-key-takeaways-543764-2026-07-18"
+     },
+     {
+      "t": "HDFC Bank earnings call transcript, April 2026 (about 100 million customers; retail deposit share of accretion)",
+      "u": "https://nsearchives.nseindia.com/corporate/HDFCBANK_24042026154113_SEintimationTranscriptofearningscall18April2026.pdf"
+     },
+     {
+      "t": "Wikipedia (founded 1994 as a subsidiary of HDFC Ltd)",
+      "u": "https://wikipedia.com/wiki/HDFC_Bank"
+     },
+     {
+      "t": "Follow ₹100 rows, operating income split and the per-₹100-of-assets figures are our sums"
+     }
+    ]
+   }
+  },
+  {
+   "key": "hidden-giant",
+   "name": "Hidden giant",
+   "blurb": "A company you’ve probably never heard of that makes serious money.",
+   "items": [
+    {
+     "id": "craftsman-automation",
+     "title": "Craftsman Automation casts 95,000 tonnes of aluminium car and bike parts a year, and its FY26 profit nearly doubled to ₹384 crore",
+     "dek": "A Coimbatore engineering company that machines engine and gearbox parts and casts aluminium components grew revenue 42% to ₹8,069 crore in FY26. Its smallest business is the old machining line, and it earns the best margin.",
+     "stat": {
+      "v": "₹384 cr",
+      "l": "Craftsman Automation’s FY26 consolidated profit after tax, up 91%, on revenue of ₹8,069 crore"
+     },
+     "cos": [
+      {
+       "n": "Craftsman Automation",
+       "u": "https://www.screener.in/company/CRAFTSMAN/",
+       "k": "screener"
+      }
+     ],
+     "body": [
+      "Craftsman makes the metal parts nobody sees: machined engine and transmission parts (its powertrain business), aluminium die-cast parts for cars and two-wheelers, and industrial products such as storage systems and gears. FY26 consolidated revenue was ₹8,069 crore, up 42%, EBITDA ₹1,300 crore, up 51%, and profit after tax ₹384 crore, up 91%.",
+      "The mix tells the story. Aluminium products brought in ₹4,789 crore, 59% of revenue, after the acquisitions of DR Axion India and Sunbeam Lightweighting, and shipped 94,904 tonnes. But powertrain, with ₹2,179 crore of revenue, earned ₹361 crore of segment profit, a 16.6% margin, against 10.3% for aluminium and 4.4% for industrial and engineering (our sums). Sunbeam alone turned over ₹1,397 crore and still lost ₹40 crore, though less than the ₹53 crore of FY25.",
+      "The run continues: April–September 2026 revenue rose about 42% to roughly ₹5,377 crore and profit about 89%. The wobble is margin: in July–September, revenue rose 47% to ₹2,945 crore but the EBITDA margin fell to 13.3% from 15.8% the quarter before, which one analysis ties to aluminium inventory and energy costs. Shareholders approved raising up to ₹2,000 crore in June to fund capacity.",
+      "Why it is hard to copy: a carmaker that has approved a supplier for a machined engine block tests it for years and rarely switches, and Craftsman does both casting and precision machining under one roof, which most rivals split between two firms (our reading). The risk is the same one: its growth now comes from buying lower-margin casting businesses, and Sunbeam shows how long a turnaround takes."
+     ],
+     "sources": [
+      {
+       "t": "Multibagg (FY26: revenue ₹8,069 crore, PAT +91%)",
+       "u": "https://www.multibagg.ai/market-pulse/articles/craftsman-automation-fy26-record-results-cmp82ot91ncvknv0joeveh6zk"
+      },
+      {
+       "t": "ScanX (FY26 consolidated revenue crosses ₹8,000 crore; segment figures)",
+       "u": "https://scanx.trade/stock-market-news/companies/craftsman-automation-delivers-strong-fy-2025-26-performance-consolidated-revenue-crosses-8-000-crores/44109878"
+      },
+      {
+       "t": "Craftsman Automation investor presentation, March 2026 (NSE filing; segments, tonnage, Sunbeam)",
+       "u": "https://nsearchives.nseindia.com/corporate/CRAFTSMAN_08052026101938_SEintimationInvestorPresentation31032026signed.pdf"
+      },
+      {
+       "t": "Quartr via TradingView (H1 FY27 revenue +42%, growth in all three segments)",
+       "u": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4276764:0-craftsman-fy27-h1-revenue-grew-42-with-growth-across-all-three-business-segments/"
+      },
+      {
+       "t": "Business Upturn (Q2 FY27: revenue ₹2,945 crore, margin 13.3%)",
+       "u": "https://businessupturn.com/business/craftsman-automation-q2-revenue-jumps-47-to-rs2-945-crore-profit-up-69-but-below-estimates-ebitda-margin-dips-to-13-3/"
+      },
+      {
+       "t": "ScanX (₹2,000 crore fund raise approval)",
+       "u": "https://scanx.trade/stock-market-news/companies/craftsman-automation-board-approves-fund-raise-of-up-to-2000-crores-egm-scheduled-for-13-june-2026/40458328"
+      },
+      {
+       "t": "Segment margins are our sums"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vc-desk",
+   "name": "VC desk",
+   "blurb": "What investors are saying and doing, summed up, with links to the original.",
+   "items": [
+    {
+     "id": "funding-trackers-disagree",
+     "title": "Three trackers, three 2026s: Indian startup funding was flat at $12.9 billion, flat at $11.9 billion, or a four-year high at $11.1 billion",
+     "dek": "Entrackr’s year-end report, out on 30 December, says funding was flat and AI overtook fintech. Inc42 calls a smaller total a four-year high. The gap is a reminder to read the method before the headline.",
+     "stat": {
+      "v": "$1.8 billion",
+      "l": "gap between Entrackr’s ($12.9 billion) and Inc42’s ($11.1 billion) totals for the same year (our sum)"
+     },
+     "cos": [],
+     "body": [
+      "Entrackr counts $12.9 billion across 1,161 deals in 2026, roughly flat on $13 billion in 2025, with deal volume down 7.3%. Its headline findings: AI funding more than doubled to $3.12 billion from $1.31 billion and overtook fintech as the biggest sector; a record 21 startups listed; 26 shut down; and Bengaluru took $7.25 billion across 550 deals. One round, CRED’s $900 million Series H, was nearly 7% of the year’s money.",
+      "Inc42’s report counts $11.1 billion and calls it a four-year high, up 8% on $10.2 billion in 2025. Yet Inc42’s own report a year ago put 2025 at about $11 billion, so its 2025 base appears to have been revised down; we could not find why. Tracxn, which we covered on 30 December, counts $11.9 billion across 1,623 rounds, flat, with 38% fewer rounds.",
+      "What is new here, and what to take from it: all three agree on direction, fewer deals, bigger cheques, AI up, but disagree by up to $1.8 billion on size (our sum), mostly because of what counts as a startup round (debt, secondaries, late-stage private-equity deals like CRED’s) and when a round is dated, at announcement or in filings (our reading). For a founder or LP, the useful number is not the total but the count of rounds, and every tracker says that fell."
+     ],
+     "sources": [
+      {
+       "t": "Entrackr annual funding report 2026 (primary for its figures)",
+       "u": "https://entrackr.com/report/annual-funding-report/indian-startup-funding-remains-flat-at-129-bn-in-2026-as-ai-overtakes-fintech-ipos-hit-record-21-12962701"
+      },
+      {
+       "t": "Inc42 (2026 at $11.1 billion, four-year high, up 8% from $10.2 billion)",
+       "u": "https://inc42.com/buzz/indian-startup-funding-climbs-to-four-year-high-of-11-1-bn-in-2026"
+      },
+      {
+       "t": "Inc42 (2025 annual report: about $11 billion across 936 deals)",
+       "u": "https://inc42.com/buzz/indian-startup-funding-decline-8-yoy-to-11-bn-in-2025/"
+      },
+      {
+       "t": "Summary of Tracxn data ($11.9 billion across 1,623 rounds)",
+       "u": "https://shattered.io/india-startup-funding-11-9-billion-1623-rounds-ai-fintech-ev-dec-29/"
+      },
+      {
+       "t": "The $1.8 billion gap is our sum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "not-in-india-yet",
+   "name": "Not in India yet",
+   "blurb": "A business that is big abroad but doesn’t exist in India yet.",
+   "items": [
+    {
+     "id": "home-depot",
+     "title": "Home Depot sells $165 billion a year of tiles, timber and tools from 2,359 stores. India has no home-improvement superstore, and its rules point the other way",
+     "dek": "The US chain earned $14.2 billion in the year to January 2026 and spent $18.25 billion buying a roofing distributor to sell to contractors. In India the contractor buys from the local hardware shop on credit, and foreign multi-brand retailers face a 51% cap.",
+     "stat": {
+      "v": "$164.7 bn",
+      "l": "Home Depot’s fiscal 2025 sales, up 3.2%, from 2,359 stores plus more than 1,250 SRS distribution branches"
+     },
+     "cos": [
+      {
+       "n": "The Home Depot",
+       "u": "https://corporate.homedepot.com/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "What it is: warehouse-sized stores selling everything to build, fix or furnish a house, from lumber and plumbing to paint, tools and appliances. Fiscal 2025 sales rose 3.2% to $164.7 billion, comparable sales just 0.3%, and net earnings were $14.2 billion, or $14.23 a share; it ended the year with 2,359 stores and over 1,250 SRS locations.",
+      "The economics: chief executive Ted Decker has described sales as split roughly equally between professional contractors and do-it-yourself homeowners. The professional half is where growth is, which is why Home Depot paid $18.25 billion for SRS Distribution, a roofing and landscaping supplier, and then about $5.5 billion including debt for GMS, a drywall distributor, in September 2025. GMS added about $900 million of sales in its first eight weeks.",
+      "Why it isn’t here: three reasons. First, Indian homes are built and repaired by contractors and masons, not owners, so the DIY half of the model barely exists (our reading). Second, a contractor buys cement, tiles and pipes from a nearby dealer who gives 30–60 days of credit and delivers to site; a superstore that wants cash at the till loses that sale (our reading). Third, the rules: foreign investment in multi-brand retail is capped at 51%, needs government approval, is limited to big cities and requires 30% sourcing from small Indian industries, while single-brand retail, the route IKEA used, is open at 100%.",
+      "What would change it: the opening is the professional half, not the stores. A trade-only distributor that stocks tiles, sanitaryware and electricals and offers contractors credit and site delivery is a wholesale business, which foreign firms can own outright (our reading). Watch whether anyone, Home Depot included, tries that route first."
+     ],
+     "sources": [
+      {
+       "t": "Home Depot Q4 and fiscal 2025 earnings release (primary: sales, earnings, stores)",
+       "u": "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/press-release/q4-2025-earnings-release.pdf"
+      },
+      {
+       "t": "Retail Insider (fiscal 2025 sales above $164 billion)",
+       "u": "https://retail-insider.com/retail-insider/spotlight-articles/2026/02/home-depot-sees-fiscal-2025-sales-surpassing-164-billion-us/"
+      },
+      {
+       "t": "NBC (SRS acquisition at $18.25 billion; pro business)",
+       "u": "https://www.nbcmiami.com/news/business/money-report/why-home-depot-made-an-18-25-billion-bet-on-the-pro-business/3473167/"
+      },
+      {
+       "t": "NBC News (GMS deal about $4.3 billion, $5.5 billion with debt)",
+       "u": "https://www.nbcnews.com/business/business-news/home-depot-buying-gms-4point3-billion-retailer-chases-home-pros-rcna215945"
+      },
+      {
+       "t": "MDM (Decker on the equal split; GMS about $900 million in eight weeks)",
+       "u": "https://www.mdm.com/top-distributor-sectors/building-materials-construction/home-depot-shares-updates-on-srs-gms-growth/"
+      },
+      {
+       "t": "IBEF retail infographic, August 2026 (51% FDI in multi-brand retail)",
+       "u": "https://www.ibef.org/uploads/industry/Infrographics/large/Retail-Infographic-August-2026.pdf"
+      },
+      {
+       "t": "Nishith Desai Associates (multi-brand conditions: approval route, million-plus cities, 30% sourcing)",
+       "u": "https://www.nishithdesai.com/default.aspx?id=5101"
+      },
+      {
+       "t": "IndBiz (100% FDI in single-brand retail)",
+       "u": "https://indbiz.gov.in/?p=3565"
+      },
+      {
+       "t": "The Home Depot (company site)",
+       "u": "https://corporate.homedepot.com/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "opportunities",
+   "name": "Opportunities",
+   "blurb": "Business ideas hiding in this week’s news.",
+   "items": [
+    {
+     "id": "opp-copper-fixed-price",
+     "title": "Copper jumped on a US tariff and small wire makers can’t hedge a ₹29 lakh futures lot. A fixed-price copper supply contract for them is the idea",
+     "dek": "One MCX copper contract is 2,500 kg, about ₹29 lakh of metal at late-December prices. A small winding or wire unit buying two tonnes a month cannot use it. A distributor that sells copper at a price fixed for three months, and hedges in bulk, can.",
+     "stat": {
+      "v": "2,500 kg",
+      "l": "size of one MCX copper futures contract, about ₹29 lakh of copper at ₹1,150 a kilo (our sum)"
+     },
+     "cos": [],
+     "body": [
+      "Why now: on 31 December a US tariff of 15% on refined copper from 1 January, rising to 30% in 2028, sent MCX copper up as much as 6% in a day (see Markets). That is one day’s move; the bigger point is that copper prices will now jump at each US tariff step and each rumour of new product lists, and Indian users carry that risk.",
+      "The pain and the payer: the owner of a small wire-drawing, cable, motor-rewinding or transformer unit that buys a few tonnes of copper a month and sells at prices quoted weeks earlier. A dated but useful count from Business Standard put roughly 10,000 small and medium secondary copper units in India, and industry bodies have run MCX hedging seminars for MSMEs precisely because few hedge. When copper rises 5% between quote and purchase, a unit earning a 6–8% margin loses most of it (our reading).",
+      "Why they can’t do it themselves: they could open a futures account, but one MCX contract is 2,500 kg, about ₹29 lakh of copper at around ₹1,150 a kilo (our sum), with margins and daily mark-to-market cash calls and nobody on staff to manage them. Existing fixes fail in specific ways: passing costs on with a lag works for Polycab-sized firms with pricing power, not for a job-worker; buying a big inventory ties up cash; banks offer commodity hedges mainly to large borrowers (our reading).",
+      "The product: a copper distributor that offers a price fixed for up to three months on a monthly delivery schedule, takes a deposit, and hedges the pooled exposure of many small customers on MCX, where its lots are full. Rough economics: a margin of ₹2–3 a kilo over the hedged price on 5 tonnes a month is ₹10,000–15,000 a month per customer, about ₹1.2–1.8 lakh a year (our sum). Reach them through the rod and cathode dealers they already buy from, in clusters such as Jamnagar, Coimbatore and Rajkot (our reading).",
+      "The strongest objection: credit risk runs one way. If copper falls after a customer locks in a high price, the customer is tempted to walk away and buy spot, leaving the distributor holding a losing hedge. A deposit of 10% or so covers ordinary moves but not a crash, and it is exactly what cash-tight units resist. It must also be a physical supply contract, not a cash-settled bet, or it is an unregulated derivative (our reading). Our honest view: the objection does not kill the idea, but it means this is a feature for an existing metals distributor with credit data, such as OfBusiness-style B2B platforms, more than a standalone startup."
+     ],
+     "sources": [
+      {
+       "t": "Gujarat Samachar (US tariff; MCX copper up as much as 6% on 31 December)",
+       "u": "https://english.gujaratsamachar.com/news/business/us-copper-tariff-triggers-global-price-rally-mcx-copper-jumps-6percent-indian-metal-and-cable-stocks-surge-39958144044"
+      },
+      {
+       "t": "National Herald (15% from January 2027, 30% from 2028)",
+       "u": "https://www.nationalheraldindia.com/business/trump-imposes-15-tariff-on-refined-copper-imports-to-double-duty-in-2028"
+      },
+      {
+       "t": "Dhan (MCX copper contract: 2,500 kg lot)",
+       "u": "https://dhan.co/commodity/copper-futures-summary/"
+      },
+      {
+       "t": "Rupix (MCX copper around ₹1,143–1,150 a kilo in late December)",
+       "u": "https://therupix.in/commodities/copper-mcx"
+      },
+      {
+       "t": "Business Standard, 2008 (about 10,000 small and medium secondary copper units; volatility)",
+       "u": "https://business-standard.com/article/markets/price-volatility-hits-small-copper-units-108032801036_1.html"
+      },
+      {
+       "t": "WTCA (experts urge MSMEs to hedge metal price risk; MCX seminar)",
+       "u": "https://www.wtca.org/news/experts-recommend-msmes-to-hedge-price-risks"
+      },
+      {
+       "t": "The ₹29 lakh lot value and per-customer economics are our sums"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "shut-down",
+   "name": "Shut down",
+   "blurb": "Startups that closed, and why.",
+   "items": [
+    {
+     "id": "koo-archive",
+     "title": "Koo spent ₹202 crore in a year to earn ₹14 lakh, then lost 62% of its users before the buyer walked away",
+     "dek": "From the archive: India’s Twitter rival shut in July 2024 after takeover talks with Dailyhunt failed. With Zoho’s Arattai now a court’s official channel, its numbers are worth rereading. (We found no new shutdown in the last 30 days that we had not already covered.)",
+     "stat": {
+      "v": "₹14 lakh",
+      "l": "Koo’s revenue in FY22, against ₹202 crore of spending and a ₹197 crore loss"
+     },
+     "cos": [],
+     "body": [
+      "Koo was an Indian-language microblogging app pitched as the home-grown answer to Twitter. It raised more than $66 million from investors including Tiger Global, Accel and 3one4 Capital, at a last valuation of about $275 million. Monthly active users peaked at about 9.4 million in July 2022.",
+      "The economics never existed. In FY22 Koo spent about ₹202 crore to earn about ₹14 lakh of revenue, losing ₹197 crore; it never filed audited accounts for FY23. Users then left: from 7.2 million monthly actives in June 2023 to 2.7 million by early 2024, a 62% fall.",
+      "The end: Koo spent early 2024 in share-swap talks with VerSe, owner of Dailyhunt. They collapsed, and in early July 2024 the founders, Aprameya Radhakrishna and Mayank Bidawatka, announced the shutdown, blaming “a prolonged funding winter which hit us at our peak” and high operating costs.",
+      "The lesson for Arattai and every app built on patriotic download spikes: a surge driven by politics brings users with no reason to stay once the moment passes, and a social network with no ad business burns cash at the speed of its growth (our reading). Arattai’s difference is that Zoho funds it from a profitable software business and is selling it to institutions, such as the Madras High Court (see Just launched), rather than waiting for ad revenue."
+     ],
+     "sources": [
+      {
+       "t": "TechCrunch (Koo shutting down as buyout talks collapse)",
+       "u": "https://techcrunch.com/2024/07/02/indian-social-network-koo-to-shut-down"
+      },
+      {
+       "t": "Outlook Business (last valued at $275 million; over $66 million raised from 3one4 Capital, Accel and others)",
+       "u": "https://www.outlookbusiness.com/corporate/koo-to-shut-down-operations-after-failed-acquisition-talks-with-dailyhunt"
+      },
+      {
+       "t": "Entrackr (FY22: spent ₹202 crore, earned ₹14 lakh)",
+       "u": "https://entrackr.com/2023/01/koo-spent-rs-202-cr-to-earn-rs-14-lakh-in-fy22/"
+      },
+      {
+       "t": "Inc42 (Tiger Global-backed Koo; peak 9.4 million MAU in July 2022; FY23 accounts not filed)",
+       "u": "https://inc42.com/features/indian-twitter-rival-koo-growth-struggle-dailyhunt-deal"
+      },
+      {
+       "t": "Free Press Journal (users fell from 7.2 million to 2.7 million, a 62% decline)",
+       "u": "https://www.freepressjournal.in/amp/business/twitters-indian-rival-koo-continues-to-lose-active-users-as-it-cuts-expenses"
+      },
+      {
+       "t": "Business Standard (founders’ statement on the funding winter)",
+       "u": "https://business-standard.com/companies/news/koo-s-flight-cut-short-twitter-challenger-grounded-by-merger-collapse-124070300920_1.html"
+      },
+      {
+       "t": "Analytics India Magazine (Arattai needs to learn from Hike and Koo)",
+       "u": "https://analyticsindiamag.com/ai-features/zohos-arattai-needs-to-learn-from-hike-and-koo-but-not-repeat-the-failure/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "just-launched",
+   "name": "Just launched",
+   "blurb": "New products and apps that just came out.",
+   "items": [
+    {
+     "id": "madras-hc-arattai",
+     "title": "The Madras High Court now answers case-status and cause-list queries on Zoho’s Arattai, not WhatsApp",
+     "dek": "Launched on 21 December, a chatbot on the Arattai messaging app serves cause lists, case status, orders and video-conference links for the Principal Seat and the Madurai Bench. Free, on Android and iOS.",
+     "stat": {
+      "v": "Free",
+      "l": "price of the Madras High Court’s e-services chatbot on Arattai"
+     },
+     "cos": [
+      {
+       "n": "Arattai (Zoho)",
+       "u": "https://www.arattai.in/",
+       "k": "site"
+      }
+     ],
+     "body": [
+      "What it does: after installing Arattai, a lawyer, litigant or anyone else messages the court’s chatbot number (9444924369) and can look up cause lists, case status, orders and judgments, the live display board and video-conference links, with links to e-filing and certified-copy applications. Advocates whose mobile numbers are registered on the court’s AIMS portal can see information on their own cases. The court’s technical team built it with Zoho; Chief Justice Sushrut Arvind Dharmadhikari launched it on 21 December.",
+      "Price and availability: free, on Arattai for Android and iOS. Arattai says personal chats and calls are end-to-end encrypted with the Signal protocol and data is stored in India. The open question, raised by MediaNama, is that the court has not said whether its bot runs as a business account or whether chats with it are end-to-end encrypted, which matters when litigants type case details. Choosing an Indian app over WhatsApp for a court service is the point (our reading), and it gives Arattai the kind of everyday institutional use that Koo never found."
+     ],
+     "sources": [
+      {
+       "t": "LiveLaw (launch on 21 December; services; advocate access; chatbot number)",
+       "u": "https://www.livelaw.in/news-updates/madras-high-court-launches-eservices-through-arattai-mobile-app-563624"
+      },
+      {
+       "t": "MediaNama (data handling not clarified)",
+       "u": "https://www.medianama.com/2026/12/223-madras-high-courts-arattai-chatbot/"
+      },
+      {
+       "t": "Arattai FAQ (free; Signal-protocol encryption; data stored in India)",
+       "u": "https://www.arattai.in/faq.html"
+      },
+      {
+       "t": "Elets eGov (Madras High Court Arattai e-services)",
+       "u": "https://egov.eletsonline.com/2026/12/madras-high-court-arattai-eservices/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fun-corner",
+   "name": "Fun corner",
+   "blurb": "Two games. Guess the company from five clues, then see how much of today’s paper stuck.",
+   "guess": {
+    "answer": "Hindustan Unilever",
+    "aliases": [
+     "hindustan unilever",
+     "hul",
+     "hindustan unilever limited",
+     "hindustan unilever ltd",
+     "hindustan lever",
+     "unilever india"
+    ],
+    "clues": [
+     "It changed its name in 2007, swapping one word for its parent’s full name.",
+     "In 2020 it absorbed GlaxoSmithKline Consumer Healthcare’s Indian business, and with it Horlicks.",
+     "It has since separated its ice-cream business into a company that trades under the Kwality Wall’s name.",
+     "Its Project Shakti signs up rural women as door-to-door sellers of its products.",
+     "Surf Excel, Lifebuoy, Lux and Brooke Bond are among its brands."
+    ],
+    "reveal": "Hindustan Unilever, the Indian arm of Unilever, was called Hindustan Lever until 2007. Its 2020 merger with GSK Consumer Healthcare India brought Horlicks and Boost, and it later split off its ice-cream arm as Kwality Wall’s."
+   },
+   "quiz": [
+    {
+     "q": "What post-money valuation did ProcMart’s new round reportedly carry?",
+     "o": [
+      "₹910 crore",
+      "₹772 crore",
+      "₹1,235 crore",
+      "₹2,400 crore"
+     ],
+     "a": 2,
+     "why": "₹1,235 crore, up from ₹910 crore in the previous round. ₹772 crore is its FY26 revenue.",
+     "ref": "procmart-50-crore"
+    },
+    {
+     "q": "Under the RBI’s digital-fraud compensation scheme, what share of the payout does the RBI itself bear?",
+     "o": [
+      "65%",
+      "85%",
+      "10%",
+      "50%"
+     ],
+     "a": 0,
+     "why": "65%. The victim’s bank and the beneficiary bank pay 10% each; 85% is the share of the loss the victim gets back.",
+     "ref": "rbi-fraud-compensation"
+    },
+    {
+     "q": "How high did HDFC Bank’s credit-to-deposit ratio go after its 2023 merger with HDFC Ltd?",
+     "o": [
+      "About 85%",
+      "About 96%",
+      "About 94%",
+      "About 110%"
+     ],
+     "a": 3,
+     "why": "About 110%. It is about 96% now, and S&P estimates about 94% by March 2027.",
+     "ref": "hdfc-bank"
+    },
+    {
+     "q": "Who won the 2009 auction for control of Satyam, and at what price per share?",
+     "o": [
+      "Larsen & Toubro at ₹49.50",
+      "Tech Mahindra at ₹58",
+      "Wilbur Ross at ₹20",
+      "Infosys at ₹62"
+     ],
+     "a": 1,
+     "why": "Tech Mahindra bid ₹58 against L&T’s ₹49.50 and Wilbur Ross’s ₹20.",
+     "ref": "satyam"
+    },
+    {
+     "q": "Roughly how much refined copper did India export to the US in 2024?",
+     "o": [
+      "$329 million",
+      "$55 million",
+      "$2 million",
+      "$1.5 billion"
+     ],
+     "a": 2,
+     "why": "About $2 million, out of $329 million of all copper exports to the US, which is why GTRI expects little direct impact.",
+     "ref": "mkt-copper-tariff-metals"
+    }
+   ]
+  }
+ ]
+}
