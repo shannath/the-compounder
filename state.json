@@ -1,9 +1,9 @@
 {
  "lastEdition": {
-  "no": 17,
-  "date": "2027-01-01"
+  "no": 18,
+  "date": "2027-01-02"
  },
- "lastMarketSession": "2026-12-31",
+ "lastMarketSession": "2027-01-01",
  "teardownDone": [
   {
    "company": "DMart (Avenue Supermarts)",
@@ -72,10 +72,13 @@
   {
    "company": "HDFC Bank",
    "date": "2027-01-01"
+  },
+  {
+   "company": "Pidilite (Fevicol)",
+   "date": "2027-01-02"
   }
  ],
  "teardownQueue": [
-  "Pidilite (Fevicol)",
   "Urban Company",
   "Meesho",
   "Ather Energy",
@@ -168,6 +171,10 @@
   {
    "answer": "Hindustan Unilever",
    "date": "2027-01-01"
+  },
+  {
+   "answer": "Nirma",
+   "date": "2027-01-02"
   }
  ],
  "recent": [
@@ -846,10 +853,47 @@
     "Madras High Court e-services on Zoho Arattai, 21 Dec",
     "Guess: Hindustan Unilever"
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "ids": [
+    "zepto-pre-ipo",
+    "moneyboxx-debt",
+    "five-lasercut",
+    "mkt-oil-spike",
+    "mkt-royal-enfield-record",
+    "gst-december-imports",
+    "trai-outage-compensation",
+    "nokia-india",
+    "pidilite",
+    "grindwell-norton",
+    "vc-60-funds",
+    "pool-corp",
+    "opp-ids-service-refunds",
+    "askme-archive",
+    "innova-hycross-limo"
+   ],
+   "topics": [
+    "Zepto ₹444.36 cr pre-IPO first tranche at ₹30.63/share, ~19% below Oct 2025, Glade Brook ₹238.90 cr, fresh issue to ₹7,565.64 cr",
+    "Moneyboxx Finance ₹168.6 cr debt and direct assignment in December, ICICI Bank, SIDBI, Muthoot Microfin",
+    "Five Lasercut ₹20 cr Negen Undiscovered Value Fund (catch-up, ~24 Dec)",
+    "1 Jan: Brent +7% to $90.33 on US–Iran strike reports, Nifty −0.14%, rupee 93.56",
+    "Royal Enfield December 1,51,474 units +46%, >350cc +96%, Eicher +4%",
+    "December GST ₹2.16 lakh cr +24%, imports +38.3%, refunds +44%, two-year growth ~10.5% a year",
+    "TRAI outage compensation from 1 Jan 2027: >24 hours, disclosure rules",
+    "Case study: Nokia's rise and fall in India (58% share 2007, Chennai plant 2014)",
+    "Pidilite teardown",
+    "Hidden giant: Grindwell Norton (skipped Praj: FY26 profit −89%)",
+    "VC desk: Inc42 60 funds $10.2bn in 2026, only $3bn final closes",
+    "Not in India yet: Pool Corporation (skipped Rollins, Lemonade, Carvana, Trader Joe's, Hims & Hers, Opendoor, Rocket Mortgage, Venmo, Robinhood, Zillow)",
+    "Opportunity: refund desk for inverted-duty input-service GST refunds (from 1 Nov 2026)",
+    "From the archive: AskMe/Getit shutdown 2016, Astro 98.5%",
+    "Toyota Innova Hycross Limo ₹19.99 lakh fleet launch (late Dec)",
+    "Guess: Nirma"
+   ]
   }
  ],
  "caseStudyQueue": [
-  "Nokia's rise and fall in India",
   "Ola Electric's slide",
   "Patanjali's rise and slowdown",
   "Parle-G and the ₹5 pack",
@@ -858,7 +902,6 @@
  ],
  "hiddenGiantQueue": [
   "Praj Industries",
-  "Grindwell Norton",
   "Kirloskar Oil Engines",
   "Rossari Biotech",
   "Ami Organics",
@@ -875,7 +918,6 @@
   "Venmo",
   "Robinhood",
   "Zillow",
-  "Pool Corporation (pool supplies distribution)",
   "Floor & Decor (hard-surface flooring superstores)",
   "Casey's General Stores (small-town convenience and fuel)",
   "U-Haul (self-move truck rental)",
